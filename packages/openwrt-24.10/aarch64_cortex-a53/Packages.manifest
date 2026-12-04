@@ -436,13 +436,13 @@ Depends: libc, luci-base, curl, ucode-mod-socket, daed
 Source: feeds/base/custom_packages/luci-app-daede
 SourceName: luci-app-daede
 Section: luci
-SourceDateEpoch: 1795991521
+SourceDateEpoch: 1796378869
 Maintainer: kenzok8
 Architecture: all
 Installed-Size: 471040
 Filename: luci-app-daede_1.16.1-r2_all.ipk
-Size: 126976
-SHA256sum: d47dd929c721ddb0d5d1321a6d49f9ded86fbbee82de3ef4e6fa2d4ee3bb33dc
+Size: 127046
+SHA256sum: 6023d9773ee966def9a7be80290b8f31bcf0861d3c7efad01d964c1f9d6ad7f5
 Description:  LuCI web interface for managing dae or daed backends.
 
 Package: luci-app-homeproxy
@@ -496,20 +496,20 @@ Description:  LuCI real-time status and settings page for lanspeedd. Displays pe
  concise plugin, backend and BPF health with only actionable alerts.
 
 Package: luci-app-lucky
-Version: 1.0.4-r5
-Depends: libc, lucky
+Version: 3.0.0-r6
+Depends: libc, lucky, rpcd-mod-file, lua, libubus-lua, libuci-lua, luci-lib-nixio, luci-lib-jsonc, luci-lib-ip
 Source: feeds/base/custom_packages/luci-app-lucky
 SourceName: luci-app-lucky
 Section: luci
-SourceDateEpoch: 1796320499
+SourceDateEpoch: 1796378869
 URL: https://github.com/openwrt/luci
 Maintainer: OpenWrt LuCI community
 Architecture: all
-Installed-Size: 40960
-Filename: luci-app-lucky_1.0.4-r5_all.ipk
-Size: 8125
-SHA256sum: 525c6e1a234b77e25c12a5b68e10904bce256ea1a462430c1b046f4a62041a2a
-Description:  LuCI Support for lucky 
+Installed-Size: 184320
+Filename: luci-app-lucky_3.0.0-r6_all.ipk
+Size: 44595
+SHA256sum: 90c8ae09e14044615193ce496d1561e9aa795b11d328c6883951e36fc407b454
+Description:  Manage the Lucky service and its basic web settings.
 
 Package: luci-app-momo
 Version: 1.2.2-r1
@@ -973,17 +973,17 @@ SHA256sum: c38a096a8c08b3414100b2c174e73ebb8ea6ac4c47886844eabf473640b58443
 Description:  Translation for luci-app-kucat-config - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-lucky-zh-cn
-Version: 26.337.64499~5e2d801
+Version: 26.338.36469~fd9ef2d
 Depends: libc, luci-app-lucky
 Source: feeds/base/custom_packages/luci-app-lucky
 SourceName: luci-app-lucky
 Section: luci
-SourceDateEpoch: 1796320499
+SourceDateEpoch: 1796378869
 Architecture: all
-Installed-Size: 10240
-Filename: luci-i18n-lucky-zh-cn_26.337.64499~5e2d801_all.ipk
-Size: 2216
-SHA256sum: c9f931444df2718fe02a0be480ac618fc36902d1d0be0a0b93de46684166f6f1
+Installed-Size: 20480
+Filename: luci-i18n-lucky-zh-cn_26.338.36469~fd9ef2d_all.ipk
+Size: 6171
+SHA256sum: 278d72ea589a9ca03a32d46c1fe5f55f333520d7185049ce873fceb5cae189ad
 Description:  Translation for luci-app-lucky - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-momo-zh-cn
@@ -1240,21 +1240,21 @@ SHA256sum: 59060e1a8c3be8422b049272001c028c3ef589aa3efadc6d55b496464e86ec14
 Description:  Fluent Theme for LuCI
 
 Package: luci-theme-footstrap
-Version: 26.337.64499~5e2d801
+Version: 26.338.36469~fd9ef2d
 Depends: libc, luci-base
 Source: feeds/base/custom_packages/luci-theme-footstrap/luci-theme-footstrap
 SourceName: luci-theme-footstrap
 License: Apache-2.0
 LicenseFiles: LICENSE
 Section: luci
-SourceDateEpoch: 1796320499
+SourceDateEpoch: 1796378869
 URL: https://github.com/VizzleTF/luci-theme-footstrap
 Maintainer: Ivan Kvashonkin <vizzlef@gmail.com>
 Architecture: all
 Installed-Size: 307200
-Filename: luci-theme-footstrap_26.337.64499~5e2d801_all.ipk
-Size: 74332
-SHA256sum: 865e42c9286c8f9e22d47656be37bbf9100fb2cdbaf57c3b440b4a6b9cb33502
+Filename: luci-theme-footstrap_26.338.36469~fd9ef2d_all.ipk
+Size: 74335
+SHA256sum: cb2e90b59ac8029d7bcc4be2a5174f683ebb8cc8986b9e8c8d4c7c9d72c86e8e
 Description:  Footstrap Theme
 
 Package: luci-theme-glass
@@ -1341,22 +1341,23 @@ SHA256sum: af1a81b02c37d41c5a97ad7f56139ffcd80b70e755a8b901155c155561d0727d
 Description:  TP-Link Classic Theme
 
 Package: lucky
-Version: 3.5.0-r6
+Version: 3.5.0-r7
 Depends: libc
 Source: feeds/base/custom_packages/lucky
 SourceName: lucky
-License: GPL-3.0-only
+License: MIT
 LicenseFiles: LICENSE
 Section: net
-SourceDateEpoch: 1796320499
+SourceDateEpoch: 1796378869
 URL: https://github.com/gdy666/lucky
 Maintainer: GDY666 <gdy666@foxmail.com>
 Architecture: aarch64_cortex-a53
-Installed-Size: 14325760
-Filename: lucky_3.5.0-r6_aarch64_cortex-a53.ipk
-Size: 14315609
-SHA256sum: 65943412a9c20efa386433fbb2fc662f91a20cc3317eca313063445d56f8f47a
-Description:  Main functions of Lucky: ipv4/ipv6 portforward,ddns,IOT wake on lan ,reverse proxy and more...
+Installed-Size: 14336000
+Filename: lucky_3.5.0-r7_aarch64_cortex-a53.ipk
+Size: 14318816
+SHA256sum: e1684763f35daa4dc4d91e93f6d0e940ee3e6c21afe5fa9c3387dad99a754bb6
+Description:  Lucky provides IPv4/IPv6 port forwarding, DDNS, Wake-on-LAN,
+ reverse proxy, ACME automation and related network services.
 
 Package: microsocks
 Version: 1.0.5-r2
@@ -2118,14 +2119,14 @@ SourceName: v2ray-geodata
 License: CC-BY-SA-4.0
 LicenseFiles: LICENSE
 Section: net
-SourceDateEpoch: 1796320499
+SourceDateEpoch: 1796378869
 URL: https://www.v2fly.org
 Maintainer: Tianling Shen <cnsztl@immortalwrt.org>
 Architecture: all
 Installed-Size: 16680960
 Filename: v2ray-geoip_202611260018.1_all.ipk
-Size: 3465381
-SHA256sum: d34e4cedd54f898844c99d6f2e7a1051840ab2543f1f0708696f37ee13fc77bf
+Size: 3465968
+SHA256sum: 9f59bb5618f965940613e82727c0deef53d925dc2ff94aeecdd80a1a58c9bd8c
 Description:  GeoIP List for V2Ray
 
 Package: v2ray-geosite
@@ -2136,14 +2137,14 @@ SourceName: v2ray-geodata
 License: MIT
 LicenseFiles: LICENSE
 Section: net
-SourceDateEpoch: 1796320499
+SourceDateEpoch: 1796378869
 URL: https://www.v2fly.org
 Maintainer: Tianling Shen <cnsztl@immortalwrt.org>
 Architecture: all
 Installed-Size: 11571200
 Filename: v2ray-geosite_202611262204.1_all.ipk
-Size: 3798823
-SHA256sum: 459729127558d9071a297d2950834d29855f900e6ddbc354138548c89f8e16eb
+Size: 3798815
+SHA256sum: 249e93d2c48078a195193b525aa1e21f1fcfbb3652632f9070291b22db3a786a
 Description:  Geosite List for V2Ray
 
 Package: v2ray-plugin
@@ -2165,17 +2166,17 @@ SHA256sum: a48101fd6d80329cdbcc063c05d5f20d71309df11b0d1ee851e485e8ccc6cdfa
 Description:  SIP003 plugin for shadowsocks, based on v2ray
 
 Package: vmlinux-btf
-Version: 6.6.119-r9
+Version: 6.6.119-r10
 Depends: libc
 Source: feeds/base/custom_packages/vmlinux-btf
 SourceName: vmlinux-btf
 Section: kernel
-SourceDateEpoch: 1796072072
+SourceDateEpoch: 1796378869
 Architecture: aarch64_cortex-a53
-Installed-Size: 614400
-Filename: vmlinux-btf_6.6.119-r9_aarch64_cortex-a53.ipk
-Size: 217507
-SHA256sum: b25b5a0bd8dce5ed69afc1e024daed367e184342a2682d918e79897e4cecf9c4
+Installed-Size: 962560
+Filename: vmlinux-btf_6.6.119-r10_aarch64_cortex-a53.ipk
+Size: 332412
+SHA256sum: 626dbf9c3fa0dd79f90bd5677e389aef0599585a01328a7d1242c936e42a293d
 Description:  Generates detached kernel BTF from target kernel headers and config,
  enabling CO-RE eBPF programs on OpenWrt without rebuilding the kernel.
 

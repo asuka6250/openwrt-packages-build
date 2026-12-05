@@ -952,16 +952,16 @@ SHA256sum: 59060e1a8c3be8422b049272001c028c3ef589aa3efadc6d55b496464e86ec14
 Description:  Fluent Theme for LuCI
 
 Package: luci-theme-footstrap
-Version: 26.338.73616~3a25d9d
+Version: 26.339.23562~6ec2b8a
 Depends: libc, luci-base
 License: Apache-2.0
 Section: luci
 URL: https://github.com/VizzleTF/luci-theme-footstrap
 Architecture: all
 Installed-Size: 307200
-Filename: luci-theme-footstrap_26.338.73616~3a25d9d_all.ipk
-Size: 74331
-SHA256sum: 94f262645bf122575d0d0b89c05b8e706ccbccc081793aeb395a3a8b6d0f7e8f
+Filename: luci-theme-footstrap_26.339.23562~6ec2b8a_all.ipk
+Size: 74578
+SHA256sum: b3fe7075f32ac84ebbd0931bdf031d9067c2d59f269e0477b2d68b2b5a770e88
 Description:  Footstrap Theme
 
 Package: luci-theme-glass

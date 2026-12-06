@@ -116,7 +116,7 @@ Architecture: aarch64_cortex-a72
 Installed-Size: 71680
 Filename: dns2tcp_1.1.2-r1_aarch64_cortex-a72.ipk
 Size: 11409
-SHA256sum: 86c2ddb6c19dada11b204da79f62bcc0b25d9b7cbe891e650fd87ecb7e296da4
+SHA256sum: c3efbcf46c5f589606933d32c213da13fd1129a498e21b9cfa6663e18e070371
 Description:  utility to convert dns query from udp to tcp
 
 Package: flock
@@ -185,8 +185,8 @@ URL: https://github.com/zfl9/ipt2socks
 Architecture: aarch64_cortex-a72
 Installed-Size: 143360
 Filename: ipt2socks_1.1.4-r3_aarch64_cortex-a72.ipk
-Size: 26148
-SHA256sum: d8dc362cdfe7e2840e956de3575d4d15c10b2b6b543fc80511d048711fba4046
+Size: 26141
+SHA256sum: f624bd8d57833919c7289b63d933be913788fb83982eb9524b30d9e30d51e52e
 Description:  Utility for converting iptables (redirect/tproxy) to socks5.
 
 Package: lanspeedd-bpf
@@ -224,8 +224,8 @@ URL: https://github.com/golgote/neturl
 Architecture: all
 Installed-Size: 20480
 Filename: lua-neturl_1.2.1-r1_all.ipk
-Size: 5344
-SHA256sum: a9b41e34286dce0634bb9ffecc3e2a1baf946e1412041fe2f0578e8bb92e3ddc
+Size: 5349
+SHA256sum: 560aa3fe533ea5c227206d749bc0e0e4411b84e54f4304a61a6555b86138f5e7
 Description:  This small Lua library provides a few functions to parse URL with
  querystring and build new URL easily.
 
@@ -506,10 +506,10 @@ Depends: libc, libuci-lua, lua, luci-compat, dns2tcp, dnsmasq-full, ip-full, lua
 Section: luci
 URL: https://github.com/openwrt/luci
 Architecture: all
-Installed-Size: 2560000
+Installed-Size: 2580480
 Filename: luci-app-ssr-plus_198-r6_all.ipk
-Size: 519197
-SHA256sum: 6d266622d6ae58a2aa41160b80150c8f406c7649914219089460e64fd54d057b
+Size: 524483
+SHA256sum: c9690ff1d5327ec53b79917b194e035cd102a9a2b2bb053946ee13ade2351cbf
 Description:  LuCI support for SSR-Plus (Multi-protocol Proxy)
 
 Package: luci-app-ua2f
@@ -837,14 +837,14 @@ SHA256sum: a38bb7c3f995e4b8a39e51b201e11ea0918479550731c7197da229aa78ec4f0d
 Description:  Translation for luci-app-smartdns - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-ssr-plus-zh-cn
-Version: 26.340.46641~b400774
+Version: 26.340.81641~3768d98
 Depends: libc, luci-app-ssr-plus
 Section: luci
 Architecture: all
 Installed-Size: 40960
-Filename: luci-i18n-ssr-plus-zh-cn_26.340.46641~b400774_all.ipk
-Size: 14865
-SHA256sum: a8d4fe153ee3aa2d688b4f076aed0bb2980fe57df44667b6736ce0e6e778b87f
+Filename: luci-i18n-ssr-plus-zh-cn_26.340.81641~3768d98_all.ipk
+Size: 15152
+SHA256sum: dbe313fa1535c8d69eae11cae15f6055b9c56a5447b951a76b1caf96ba8a1798
 Description:  Translation for luci-app-ssr-plus - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-ua2f-zh-cn
@@ -913,16 +913,16 @@ SHA256sum: 588f205e94444006cc41ce392b233920592680f98771ec96bd6d3d2d7f5be992
 Description:  Aurora Theme (A modern browser theme built with Vite and Tailwind CSS)
 
 Package: luci-theme-design
-Version: 7.1-r20261126
+Version: 7.1-r20261207
 Depends: libc
 License: Apache-2.0
 Section: luci
 URL: https://github.com/openwrt/luci
 Architecture: all
 Installed-Size: 645120
-Filename: luci-theme-design_7.1-r20261126_all.ipk
-Size: 315816
-SHA256sum: 621421707331135614201aeee2d4ad1bac49edcccb352c277b5609d4c16d27e1
+Filename: luci-theme-design_7.1-r20261207_all.ipk
+Size: 316460
+SHA256sum: 8aba5138741182a144a0758079e68d428c87c5cbefabf9ea21b9cedf7e61c055
 Description:  Design Theme
 
 Package: luci-theme-fluent-lite
@@ -1050,8 +1050,8 @@ URL: https://github.com/rofl0r/microsocks
 Architecture: aarch64_cortex-a72
 Installed-Size: 71680
 Filename: microsocks_1.0.5-r2_aarch64_cortex-a72.ipk
-Size: 7209
-SHA256sum: 4f6b64bb0fedde49ccd9ab0eacde88e6cfd0560d79f408bb75277d089f4e6b97
+Size: 7213
+SHA256sum: d91d3880d25128309b7afa2a4720f91599e222331824c82e794450d40c73275b
 Description:  A SOCKS5 service that you can run on your remote boxes to tunnel connections
  through them, if for some reason SSH doesn't cut it for you.
  This version supports forwarding rules.

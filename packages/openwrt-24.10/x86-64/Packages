@@ -104,8 +104,8 @@ URL: https://github.com/zfl9/dns2tcp
 Architecture: x86_64
 Installed-Size: 40960
 Filename: dns2tcp_1.1.2-r1_x86_64.ipk
-Size: 11101
-SHA256sum: b3f86d81196d0dc9d34e042cf0d9dccf9fb70fdb721f20f50c26ac65a90a3981
+Size: 11106
+SHA256sum: 21864c98755738cc9f8e9136e4fa9c759e3e6823bc91fdc2065034e15a347a08
 Description:  utility to convert dns query from udp to tcp
 
 Package: flock
@@ -174,8 +174,8 @@ URL: https://github.com/zfl9/ipt2socks
 Architecture: x86_64
 Installed-Size: 81920
 Filename: ipt2socks_1.1.4-r3_x86_64.ipk
-Size: 27266
-SHA256sum: 9bf879fb61676910e629ba61351049bd810bd3e5fbe39d03d5b3393a467e3b65
+Size: 27264
+SHA256sum: 6a926d637f37bfe5ae4809713fecce0e8791bee41fc9c4a34dc458e34d71e085
 Description:  Utility for converting iptables (redirect/tproxy) to socks5.
 
 Package: lanspeedd-bpf
@@ -213,8 +213,8 @@ URL: https://github.com/golgote/neturl
 Architecture: all
 Installed-Size: 20480
 Filename: lua-neturl_1.2.1-r1_all.ipk
-Size: 5344
-SHA256sum: a9b41e34286dce0634bb9ffecc3e2a1baf946e1412041fe2f0578e8bb92e3ddc
+Size: 5349
+SHA256sum: 560aa3fe533ea5c227206d749bc0e0e4411b84e54f4304a61a6555b86138f5e7
 Description:  This small Lua library provides a few functions to parse URL with
  querystring and build new URL easily.
 
@@ -483,10 +483,10 @@ Depends: libc, libuci-lua, lua, luci-compat, dns2tcp, dnsmasq-full, ip-full, lua
 Section: luci
 URL: https://github.com/openwrt/luci
 Architecture: all
-Installed-Size: 2560000
+Installed-Size: 2580480
 Filename: luci-app-ssr-plus_198-r6_all.ipk
-Size: 519217
-SHA256sum: fd7380d3cbbc6fe1b1f42579b0685bb2f2a7c7e24a2097781e5db41878ac20b9
+Size: 524501
+SHA256sum: 95a521ddd75fedfa304e7ac78b46dad5f9d25cb6b5424c1663e703723b1536b5
 Description:  LuCI support for SSR-Plus (Multi-protocol Proxy)
 
 Package: luci-app-ua2f
@@ -803,14 +803,14 @@ SHA256sum: a38bb7c3f995e4b8a39e51b201e11ea0918479550731c7197da229aa78ec4f0d
 Description:  Translation for luci-app-smartdns - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-ssr-plus-zh-cn
-Version: 26.340.46641~b400774
+Version: 26.340.81641~3768d98
 Depends: libc, luci-app-ssr-plus
 Section: luci
 Architecture: all
 Installed-Size: 40960
-Filename: luci-i18n-ssr-plus-zh-cn_26.340.46641~b400774_all.ipk
-Size: 14865
-SHA256sum: a8d4fe153ee3aa2d688b4f076aed0bb2980fe57df44667b6736ce0e6e778b87f
+Filename: luci-i18n-ssr-plus-zh-cn_26.340.81641~3768d98_all.ipk
+Size: 15152
+SHA256sum: dbe313fa1535c8d69eae11cae15f6055b9c56a5447b951a76b1caf96ba8a1798
 Description:  Translation for luci-app-ssr-plus - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-ua2f-zh-cn
@@ -879,16 +879,16 @@ SHA256sum: 588f205e94444006cc41ce392b233920592680f98771ec96bd6d3d2d7f5be992
 Description:  Aurora Theme (A modern browser theme built with Vite and Tailwind CSS)
 
 Package: luci-theme-design
-Version: 7.1-r20261126
+Version: 7.1-r20261207
 Depends: libc
 License: Apache-2.0
 Section: luci
 URL: https://github.com/openwrt/luci
 Architecture: all
 Installed-Size: 645120
-Filename: luci-theme-design_7.1-r20261126_all.ipk
-Size: 315816
-SHA256sum: 621421707331135614201aeee2d4ad1bac49edcccb352c277b5609d4c16d27e1
+Filename: luci-theme-design_7.1-r20261207_all.ipk
+Size: 316460
+SHA256sum: 8aba5138741182a144a0758079e68d428c87c5cbefabf9ea21b9cedf7e61c055
 Description:  Design Theme
 
 Package: luci-theme-fluent-lite
@@ -1016,8 +1016,8 @@ URL: https://github.com/rofl0r/microsocks
 Architecture: x86_64
 Installed-Size: 30720
 Filename: microsocks_1.0.5-r2_x86_64.ipk
-Size: 6745
-SHA256sum: 0fdcf58bc465393ba7aa6c7f8573c03f650e661c7e5b7c937e1a4e1a82f60bfc
+Size: 6747
+SHA256sum: 0c2e508b446ee8193e088c42e5652d93e84241eb2bcff742819ab0b90eaad53e
 Description:  A SOCKS5 service that you can run on your remote boxes to tunnel connections
  through them, if for some reason SSH doesn't cut it for you.
  This version supports forwarding rules.
@@ -1050,8 +1050,8 @@ URL: https://wiki.metacubex.one
 Architecture: x86_64
 Installed-Size: 61829120
 Filename: mihomo-meta_1.19.34_x86_64.ipk
-Size: 22622822
-SHA256sum: ad96b2ea452a55a4c790cd17057066957ec13d49d7130e8c3c3a64f22a6eb8c7
+Size: 22622427
+SHA256sum: ae470addcac93a2b90f00ff4277d43d84a18c91215a8aab501a4d1047080ff52
 Description:  A rule based proxy in Go.
 
 Package: momo
@@ -1591,8 +1591,8 @@ URL: https://www.v2fly.org
 Architecture: all
 Installed-Size: 16762880
 Filename: v2ray-geoip_202612030025.1_all.ipk
-Size: 3474328
-SHA256sum: 355fb989615fdb69c71c6a5660c4fe899d2ea75e8150f68e371e705f92342f79
+Size: 3474859
+SHA256sum: 8df1589870114fa3abb7739d32baee87f51a9c23c10e28ae349866458a5175fd
 Description:  GeoIP List for V2Ray
 
 Package: v2ray-geosite
@@ -1604,8 +1604,8 @@ URL: https://www.v2fly.org
 Architecture: all
 Installed-Size: 11714560
 Filename: v2ray-geosite_202612052203.1_all.ipk
-Size: 3849111
-SHA256sum: db7e0667c9188515aad31a79708f100009c36d8cf471fe57502b089890afd519
+Size: 3849126
+SHA256sum: 9ef40d94c2d4a71f2edf216b6f2d3ab06f24f84cb6cc75909220cf8510376b58
 Description:  Geosite List for V2Ray
 
 Package: v2ray-plugin

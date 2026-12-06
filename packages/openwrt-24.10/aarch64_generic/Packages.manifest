@@ -149,14 +149,14 @@ SourceName: dns2tcp
 License: AGPL-3.0-only
 LicenseFiles: LICENSE
 Section: net
-SourceDateEpoch: 1796561841
+SourceDateEpoch: 1796596841
 URL: https://github.com/zfl9/dns2tcp
 Maintainer: Tianling Shen <cnsztl@immortalwrt.org>
 Architecture: aarch64_generic
 Installed-Size: 71680
 Filename: dns2tcp_1.1.2-r1_aarch64_generic.ipk
 Size: 11406
-SHA256sum: b4139291581c9779bcf4bea9e2542f4370eaad4b3a50ad90d0004297ea5a35ac
+SHA256sum: f3ec7dc0340e3f64e5f64814c094c5f2b1bc2c809a09795fa30e9288bcd3441a
 Description:  utility to convert dns query from udp to tcp
 
 Package: flock
@@ -240,13 +240,13 @@ Source: feeds/base/custom_packages/ipt2socks
 SourceName: ipt2socks
 License: AGPL-3.0
 Section: net
-SourceDateEpoch: 1796561841
+SourceDateEpoch: 1796596841
 URL: https://github.com/zfl9/ipt2socks
 Architecture: aarch64_generic
 Installed-Size: 143360
 Filename: ipt2socks_1.1.4-r3_aarch64_generic.ipk
-Size: 26148
-SHA256sum: d89cb742e80b08513cd013a406956a968f4d97d68a29baf949a522c190b669bf
+Size: 26139
+SHA256sum: 359cfc37ff283043e6087e41d4ec3f13630f9823e273ad4c9a3bf964dd50e349
 Description:  Utility for converting iptables (redirect/tproxy) to socks5.
 
 Package: lanspeedd-bpf
@@ -288,14 +288,14 @@ Source: feeds/base/custom_packages/lua-neturl
 SourceName: neturl
 License: MIT
 Section: lang
-SourceDateEpoch: 1796561841
+SourceDateEpoch: 1796596841
 URL: https://github.com/golgote/neturl
 Maintainer: Tianling Shen <cnsztl@immortalwrt.org>
 Architecture: all
 Installed-Size: 20480
 Filename: lua-neturl_1.2.1-r1_all.ipk
-Size: 5344
-SHA256sum: a9b41e34286dce0634bb9ffecc3e2a1baf946e1412041fe2f0578e8bb92e3ddc
+Size: 5349
+SHA256sum: 560aa3fe533ea5c227206d749bc0e0e4411b84e54f4304a61a6555b86138f5e7
 Description:  This small Lua library provides a few functions to parse URL with
  querystring and build new URL easily.
 
@@ -663,14 +663,14 @@ Depends: libc, libuci-lua, lua, luci-compat, dns2tcp, dnsmasq-full, ip-full, lua
 Source: feeds/base/custom_packages/luci-app-ssr-plus
 SourceName: luci-app-ssr-plus
 Section: luci
-SourceDateEpoch: 1796561841
+SourceDateEpoch: 1796596841
 URL: https://github.com/openwrt/luci
 Maintainer: OpenWrt LuCI community
 Architecture: all
-Installed-Size: 2560000
+Installed-Size: 2580480
 Filename: luci-app-ssr-plus_198-r6_all.ipk
-Size: 519197
-SHA256sum: 6d266622d6ae58a2aa41160b80150c8f406c7649914219089460e64fd54d057b
+Size: 524483
+SHA256sum: c9690ff1d5327ec53b79917b194e035cd102a9a2b2bb053946ee13ade2351cbf
 Description:  LuCI support for SSR-Plus (Multi-protocol Proxy)
 
 Package: luci-app-ua2f
@@ -1090,17 +1090,17 @@ SHA256sum: a38bb7c3f995e4b8a39e51b201e11ea0918479550731c7197da229aa78ec4f0d
 Description:  Translation for luci-app-smartdns - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-ssr-plus-zh-cn
-Version: 26.340.46641~b400774
+Version: 26.340.81641~3768d98
 Depends: libc, luci-app-ssr-plus
 Source: feeds/base/custom_packages/luci-app-ssr-plus
 SourceName: luci-app-ssr-plus
 Section: luci
-SourceDateEpoch: 1796561841
+SourceDateEpoch: 1796596841
 Architecture: all
 Installed-Size: 40960
-Filename: luci-i18n-ssr-plus-zh-cn_26.340.46641~b400774_all.ipk
-Size: 14865
-SHA256sum: a8d4fe153ee3aa2d688b4f076aed0bb2980fe57df44667b6736ce0e6e778b87f
+Filename: luci-i18n-ssr-plus-zh-cn_26.340.81641~3768d98_all.ipk
+Size: 15152
+SHA256sum: dbe313fa1535c8d69eae11cae15f6055b9c56a5447b951a76b1caf96ba8a1798
 Description:  Translation for luci-app-ssr-plus - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-ua2f-zh-cn
@@ -1189,20 +1189,20 @@ SHA256sum: 588f205e94444006cc41ce392b233920592680f98771ec96bd6d3d2d7f5be992
 Description:  Aurora Theme (A modern browser theme built with Vite and Tailwind CSS)
 
 Package: luci-theme-design
-Version: 7.1-r20261126
+Version: 7.1-r20261207
 Depends: libc
 Source: feeds/base/custom_packages/luci-theme-design
 SourceName: luci-theme-design
 License: Apache-2.0
 Section: luci
-SourceDateEpoch: 1795716704
+SourceDateEpoch: 1796596841
 URL: https://github.com/openwrt/luci
 Maintainer: OpenWrt LuCI community
 Architecture: all
 Installed-Size: 645120
-Filename: luci-theme-design_7.1-r20261126_all.ipk
-Size: 315816
-SHA256sum: 621421707331135614201aeee2d4ad1bac49edcccb352c277b5609d4c16d27e1
+Filename: luci-theme-design_7.1-r20261207_all.ipk
+Size: 316460
+SHA256sum: 8aba5138741182a144a0758079e68d428c87c5cbefabf9ea21b9cedf7e61c055
 Description:  Design Theme
 
 Package: luci-theme-fluent-lite
@@ -1367,14 +1367,14 @@ SourceName: microsocks
 License: MIT
 LicenseFiles: COPYING
 Section: net
-SourceDateEpoch: 1796561841
+SourceDateEpoch: 1796596841
 URL: https://github.com/rofl0r/microsocks
 Maintainer: lean
 Architecture: aarch64_generic
 Installed-Size: 71680
 Filename: microsocks_1.0.5-r2_aarch64_generic.ipk
-Size: 7206
-SHA256sum: 91a227d10c5800d1d31d6f815ff38f3e5dde2fe82c5f37e5c63cfa3a03853109
+Size: 7210
+SHA256sum: f81286aeaa0813630d2ed53bb17f03b30dba9c9519151d553ea6935d24a80686
 Description:  A SOCKS5 service that you can run on your remote boxes to tunnel connections
  through them, if for some reason SSH doesn't cut it for you.
  This version supports forwarding rules.

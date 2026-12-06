@@ -149,14 +149,14 @@ SourceName: dns2tcp
 License: AGPL-3.0-only
 LicenseFiles: LICENSE
 Section: net
-SourceDateEpoch: 1796072072
+SourceDateEpoch: 1796561841
 URL: https://github.com/zfl9/dns2tcp
 Maintainer: Tianling Shen <cnsztl@immortalwrt.org>
 Architecture: aarch64_cortex-a72
 Installed-Size: 71680
 Filename: dns2tcp_1.1.2-r1_aarch64_cortex-a72.ipk
-Size: 11397
-SHA256sum: 66079e6fcadf1d6cf443a081dc660e7a4460fb3a61dd964e6840abb3533e6f9e
+Size: 11409
+SHA256sum: 86c2ddb6c19dada11b204da79f62bcc0b25d9b7cbe891e650fd87ecb7e296da4
 Description:  utility to convert dns query from udp to tcp
 
 Package: flock
@@ -240,13 +240,13 @@ Source: feeds/base/custom_packages/ipt2socks
 SourceName: ipt2socks
 License: AGPL-3.0
 Section: net
-SourceDateEpoch: 1796072072
+SourceDateEpoch: 1796561841
 URL: https://github.com/zfl9/ipt2socks
 Architecture: aarch64_cortex-a72
 Installed-Size: 143360
 Filename: ipt2socks_1.1.4-r3_aarch64_cortex-a72.ipk
 Size: 26148
-SHA256sum: e23e9e0faece68aa50a8758334cf92cf48eab22fe74f7e00071a538066dcc4ca
+SHA256sum: d8dc362cdfe7e2840e956de3575d4d15c10b2b6b543fc80511d048711fba4046
 Description:  Utility for converting iptables (redirect/tproxy) to socks5.
 
 Package: lanspeedd-bpf
@@ -288,14 +288,14 @@ Source: feeds/base/custom_packages/lua-neturl
 SourceName: neturl
 License: MIT
 Section: lang
-SourceDateEpoch: 1796072072
+SourceDateEpoch: 1796561841
 URL: https://github.com/golgote/neturl
 Maintainer: Tianling Shen <cnsztl@immortalwrt.org>
 Architecture: all
 Installed-Size: 20480
 Filename: lua-neturl_1.2.1-r1_all.ipk
-Size: 5337
-SHA256sum: f3b14f3ba66253bdfac397534819395e24bf16545ee6c60bd6cd7e945196539f
+Size: 5344
+SHA256sum: a9b41e34286dce0634bb9ffecc3e2a1baf946e1412041fe2f0578e8bb92e3ddc
 Description:  This small Lua library provides a few functions to parse URL with
  querystring and build new URL easily.
 
@@ -658,19 +658,19 @@ SHA256sum: 6ae2e55208ec81d3232699b07e8f3bc4e476df3ae2801090e00fc7cf9cd5bfbf
 Description:  Provides Luci for smartdns
 
 Package: luci-app-ssr-plus
-Version: 198-r5
+Version: 198-r6
 Depends: libc, libuci-lua, lua, luci-compat, dns2tcp, dnsmasq-full, ip-full, lua-neturl, microsocks, ipt2socks, lyaml, resolveip, curl, nping, coreutils, coreutils-timeout, idn2, 3proxy, xray-core, luci-lua-runtime
 Source: feeds/base/custom_packages/luci-app-ssr-plus
 SourceName: luci-app-ssr-plus
 Section: luci
-SourceDateEpoch: 1796072072
+SourceDateEpoch: 1796561841
 URL: https://github.com/openwrt/luci
 Maintainer: OpenWrt LuCI community
 Architecture: all
 Installed-Size: 2560000
-Filename: luci-app-ssr-plus_198-r5_all.ipk
-Size: 519070
-SHA256sum: 515c779e82ade40e18cfcdd669a367ea42fcacf1d5955f135b33449b65e7a477
+Filename: luci-app-ssr-plus_198-r6_all.ipk
+Size: 519197
+SHA256sum: 6d266622d6ae58a2aa41160b80150c8f406c7649914219089460e64fd54d057b
 Description:  LuCI support for SSR-Plus (Multi-protocol Proxy)
 
 Package: luci-app-ua2f
@@ -900,33 +900,33 @@ SHA256sum: 7734702ee909029be64cb1c7c1e2abbaba93b55d9db9fe710d42e4849ee98fa7
 Description:  Translation for luci-app-daed - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-fluent-zh-cn
-Version: 26.327.71735~1294c0a
+Version: 26.340.46641~b400774
 Depends: libc, luci-theme-fluent
 Source: feeds/base/custom_packages/luci-theme-fluent/package/luci-theme-fluent
 SourceName: luci-theme-fluent
 License: Apache-2.0
 Section: luci
-SourceDateEpoch: 1795463735
+SourceDateEpoch: 1796561841
 Architecture: all
 Installed-Size: 20480
-Filename: luci-i18n-fluent-zh-cn_26.327.71735~1294c0a_all.ipk
-Size: 6463
-SHA256sum: 1c5da21c6b68dfee79a7df9365d765001cd9fcfa7cb95b2bda25a9e5d1de0a17
+Filename: luci-i18n-fluent-zh-cn_26.340.46641~b400774_all.ipk
+Size: 6459
+SHA256sum: 9ae940177120b08dba7dff690573a7b9f9137ca9ecd8b8f4a18942005e10cb62
 Description:  Translation for luci-theme-fluent - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-fluentdashboard-zh-cn
-Version: 26.327.71735~1294c0a
+Version: 26.340.46641~b400774
 Depends: libc, luci-mod-fluentdashboard
 Source: feeds/base/custom_packages/luci-theme-fluent/package/luci-mod-fluentdashboard
 SourceName: luci-mod-fluentdashboard
 License: Apache-2.0
 Section: luci
-SourceDateEpoch: 1795463735
+SourceDateEpoch: 1796561841
 Architecture: all
 Installed-Size: 10240
-Filename: luci-i18n-fluentdashboard-zh-cn_26.327.71735~1294c0a_all.ipk
-Size: 2172
-SHA256sum: 7233d998ca5890ac7cffc83711f7976dbe9672b39ed6dbadd21b044d84d58b35
+Filename: luci-i18n-fluentdashboard-zh-cn_26.340.46641~b400774_all.ipk
+Size: 2176
+SHA256sum: b7d41e611c7dfe04b179ff2cf713e5fe0e43c39d4ed42d5e0181b60bfd5bd503
 Description:  Translation for luci-mod-fluentdashboard - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-glass-zh-cn
@@ -1090,17 +1090,17 @@ SHA256sum: a38bb7c3f995e4b8a39e51b201e11ea0918479550731c7197da229aa78ec4f0d
 Description:  Translation for luci-app-smartdns - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-ssr-plus-zh-cn
-Version: 26.334.75272~9e22813
+Version: 26.340.46641~b400774
 Depends: libc, luci-app-ssr-plus
 Source: feeds/base/custom_packages/luci-app-ssr-plus
 SourceName: luci-app-ssr-plus
 Section: luci
-SourceDateEpoch: 1796072072
+SourceDateEpoch: 1796561841
 Architecture: all
 Installed-Size: 40960
-Filename: luci-i18n-ssr-plus-zh-cn_26.334.75272~9e22813_all.ipk
-Size: 14854
-SHA256sum: 7105a2ea9838ec7f5319186d77dd0b6d0cf37c0defa21f141bdb45528808c3bc
+Filename: luci-i18n-ssr-plus-zh-cn_26.340.46641~b400774_all.ipk
+Size: 14865
+SHA256sum: a8d4fe153ee3aa2d688b4f076aed0bb2980fe57df44667b6736ce0e6e778b87f
 Description:  Translation for luci-app-ssr-plus - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-ua2f-zh-cn
@@ -1212,14 +1212,14 @@ Source: feeds/base/custom_packages/luci-theme-fluent/package/luci-theme-fluent-l
 SourceName: luci-theme-fluent-lite
 License: Apache-2.0
 Section: luci
-SourceDateEpoch: 1795463735
+SourceDateEpoch: 1796561841
 URL: https://github.com/openwrt/luci
 Maintainer: OpenWrt LuCI community
 Architecture: all
 Installed-Size: 880640
 Filename: luci-theme-fluent-lite_1.0.9-r1_all.ipk
-Size: 136845
-SHA256sum: 789bbc163542ccf55e9ab4ef8408eaa3fab393b3f01081d925c6509af8fe1a57
+Size: 136848
+SHA256sum: dcaf633b78a944614bf0b2a5194ec83e25062c61ce3143c15aad71475c1b0e79
 Description:  Core FluentUI theme styling for LuCI without optional menu, updater, log, and application enhancements.
 
 Package: luci-theme-fluent
@@ -1229,14 +1229,14 @@ Source: feeds/base/custom_packages/luci-theme-fluent/package/luci-theme-fluent
 SourceName: luci-theme-fluent
 License: Apache-2.0
 Section: luci
-SourceDateEpoch: 1795463735
+SourceDateEpoch: 1796561841
 URL: https://github.com/openwrt/luci
 Maintainer: OpenWrt LuCI community
 Architecture: all
 Installed-Size: 972800
 Filename: luci-theme-fluent_1.0.9-r1_all.ipk
-Size: 161942
-SHA256sum: 59060e1a8c3be8422b049272001c028c3ef589aa3efadc6d55b496464e86ec14
+Size: 161957
+SHA256sum: b0ff86f9fbbe6529d137c8b6708416b3ed73dac8a087cccdefce436cb1c00c6e
 Description:  Fluent Theme for LuCI
 
 Package: luci-theme-footstrap
@@ -1367,14 +1367,14 @@ SourceName: microsocks
 License: MIT
 LicenseFiles: COPYING
 Section: net
-SourceDateEpoch: 1796320499
+SourceDateEpoch: 1796561841
 URL: https://github.com/rofl0r/microsocks
 Maintainer: lean
 Architecture: aarch64_cortex-a72
 Installed-Size: 71680
 Filename: microsocks_1.0.5-r2_aarch64_cortex-a72.ipk
-Size: 7206
-SHA256sum: 0270839b5f01c4690b821ade449f0091dafd1210140781b32fecca36b1016629
+Size: 7209
+SHA256sum: 4f6b64bb0fedde49ccd9ab0eacde88e6cfd0560d79f408bb75277d089f4e6b97
 Description:  A SOCKS5 service that you can run on your remote boxes to tunnel connections
  through them, if for some reason SSH doesn't cut it for you.
  This version supports forwarding rules.
@@ -2002,7 +2002,7 @@ SHA256sum: eb2aa793767a106990c890121a0d45ea2add569e49f983786f95258048c1c6a0
 Description:  Simple-obfs is a simple obfusacting tool, designed as plugin server of shadowsocks.
 
 Package: sing-box
-Version: 1.14.7-r1
+Version: 1.14.8-r1
 Depends: libc, ca-bundle, kmod-inet-diag, kmod-netlink-diag, kmod-tun
 Source: feeds/base/custom_packages/sing-box
 SourceName: sing-box
@@ -2010,14 +2010,14 @@ License: GPL-3.0-or-later
 LicenseFiles: LICENSE
 Section: net
 Require-User: sing-box=5566:sing-box=5566
-SourceDateEpoch: 1796218671
+SourceDateEpoch: 1796561841
 URL: https://sing-box.sagernet.org/
 Maintainer: Tianling Shen <cnsztl@immortalwrt.org>
 Architecture: aarch64_cortex-a72
-Installed-Size: 57886720
-Filename: sing-box_1.14.7-r1_aarch64_cortex-a72.ipk
-Size: 19992209
-SHA256sum: 57c15f781e689c57893ce23524c52fb5f2af0649fa71cc7b5c39b0c69e008bc4
+Installed-Size: 58009600
+Filename: sing-box_1.14.8-r1_aarch64_cortex-a72.ipk
+Size: 20023198
+SHA256sum: f303121d945541c60f5c1f0b0b1514466a7e87e428218e6b0430ceccd0d1fbfa
 Description:  Sing-box is a universal proxy platform which supports hysteria, SOCKS, Shadowsocks,
  ShadowTLS, Tor, trojan, VLess, VMess, WireGuard and so on.
 
@@ -2112,39 +2112,39 @@ SHA256sum: 4eec7b1e8386abf14a437f375d32278081a888b8252d41d5efd7205a51224812
 Description:  V2ray geo/ip data unpack tools
 
 Package: v2ray-geoip
-Version: 202611260018.1
+Version: 202612030025.1
 Depends: libc
 Source: feeds/base/custom_packages/v2ray-geodata
 SourceName: v2ray-geodata
 License: CC-BY-SA-4.0
 LicenseFiles: LICENSE
 Section: net
-SourceDateEpoch: 1796378869
+SourceDateEpoch: 1796561841
 URL: https://www.v2fly.org
 Maintainer: Tianling Shen <cnsztl@immortalwrt.org>
 Architecture: all
-Installed-Size: 16680960
-Filename: v2ray-geoip_202611260018.1_all.ipk
-Size: 3465968
-SHA256sum: 9f59bb5618f965940613e82727c0deef53d925dc2ff94aeecdd80a1a58c9bd8c
+Installed-Size: 16762880
+Filename: v2ray-geoip_202612030025.1_all.ipk
+Size: 3474328
+SHA256sum: 355fb989615fdb69c71c6a5660c4fe899d2ea75e8150f68e371e705f92342f79
 Description:  GeoIP List for V2Ray
 
 Package: v2ray-geosite
-Version: 202611262204.1
+Version: 202612052203.1
 Depends: libc
 Source: feeds/base/custom_packages/v2ray-geodata
 SourceName: v2ray-geodata
 License: MIT
 LicenseFiles: LICENSE
 Section: net
-SourceDateEpoch: 1796378869
+SourceDateEpoch: 1796561841
 URL: https://www.v2fly.org
 Maintainer: Tianling Shen <cnsztl@immortalwrt.org>
 Architecture: all
-Installed-Size: 11571200
-Filename: v2ray-geosite_202611262204.1_all.ipk
-Size: 3798815
-SHA256sum: 249e93d2c48078a195193b525aa1e21f1fcfbb3652632f9070291b22db3a786a
+Installed-Size: 11714560
+Filename: v2ray-geosite_202612052203.1_all.ipk
+Size: 3849111
+SHA256sum: db7e0667c9188515aad31a79708f100009c36d8cf471fe57502b089890afd519
 Description:  Geosite List for V2Ray
 
 Package: v2ray-plugin

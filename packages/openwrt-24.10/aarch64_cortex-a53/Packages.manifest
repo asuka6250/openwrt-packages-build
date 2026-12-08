@@ -63,13 +63,13 @@ Source: feeds/base/custom_packages/openwrt-clashoo/clashoo
 SourceName: clashoo
 License: GPL3.0+
 Section: net
-SourceDateEpoch: 1796320499
+SourceDateEpoch: 1796678999
 Maintainer: kenzok8
 Architecture: aarch64_cortex-a53
-Installed-Size: 58511360
+Installed-Size: 58408960
 Filename: clashoo_2026.11.29.1.19.34-r1_aarch64_cortex-a53.ipk
-Size: 21459125
-SHA256sum: 2ce756a09c2430f833649336847fb2d6f3532d0f7eb0c602e2bd1c55d91c0740
+Size: 21431688
+SHA256sum: d89bf75a20c103f29ab454b7ae6a8e178876b0402005f63f4255cae7932aa967
 Description:  Mihomo proxy core with runtime environment for Clashoo.
 
 Package: cpufreq
@@ -149,14 +149,14 @@ SourceName: dns2tcp
 License: AGPL-3.0-only
 LicenseFiles: LICENSE
 Section: net
-SourceDateEpoch: 1796596841
+SourceDateEpoch: 1796678999
 URL: https://github.com/zfl9/dns2tcp
 Maintainer: Tianling Shen <cnsztl@immortalwrt.org>
 Architecture: aarch64_cortex-a53
 Installed-Size: 71680
 Filename: dns2tcp_1.1.2-r1_aarch64_cortex-a53.ipk
-Size: 11389
-SHA256sum: 4cd2e98395d124314408b963aa005becc220dfb8a8793d622934e68046faeb4c
+Size: 11395
+SHA256sum: 530077e2ce0e8c121766a8d3ca4bbe75ee416db575cdad727ec63ce5f870417a
 Description:  utility to convert dns query from udp to tcp
 
 Package: flock
@@ -240,13 +240,13 @@ Source: feeds/base/custom_packages/ipt2socks
 SourceName: ipt2socks
 License: AGPL-3.0
 Section: net
-SourceDateEpoch: 1796596841
+SourceDateEpoch: 1796678999
 URL: https://github.com/zfl9/ipt2socks
 Architecture: aarch64_cortex-a53
 Installed-Size: 143360
 Filename: ipt2socks_1.1.4-r3_aarch64_cortex-a53.ipk
-Size: 26142
-SHA256sum: 713a9d93293af44d9009eb94840def962d72751172a34bd62d64365d2f4129b0
+Size: 26140
+SHA256sum: 91f8b76f497c4e68096e7f0a76ffa307968090767cc0df2152da0c8daec2f87b
 Description:  Utility for converting iptables (redirect/tproxy) to socks5.
 
 Package: lanspeedd-bpf
@@ -288,14 +288,14 @@ Source: feeds/base/custom_packages/lua-neturl
 SourceName: neturl
 License: MIT
 Section: lang
-SourceDateEpoch: 1796596841
+SourceDateEpoch: 1796678999
 URL: https://github.com/golgote/neturl
 Maintainer: Tianling Shen <cnsztl@immortalwrt.org>
 Architecture: all
 Installed-Size: 20480
 Filename: lua-neturl_1.2.1-r1_all.ipk
-Size: 5349
-SHA256sum: 560aa3fe533ea5c227206d749bc0e0e4411b84e54f4304a61a6555b86138f5e7
+Size: 5344
+SHA256sum: 3880fbec6b6b5d02db0dd968d865437fcf69e582299613fb8920054038153840
 Description:  This small Lua library provides a few functions to parse URL with
  querystring and build new URL easily.
 
@@ -372,13 +372,13 @@ Depends: libc, luci-base, clashoo
 Source: feeds/base/custom_packages/openwrt-clashoo/luci-app-clashoo
 SourceName: luci-app-clashoo
 Section: luci
-SourceDateEpoch: 1796320499
+SourceDateEpoch: 1796678999
 Maintainer: kenzok8
 Architecture: all
 Installed-Size: 972800
 Filename: luci-app-clashoo_1.32.1-r1_all.ipk
-Size: 406236
-SHA256sum: a8e2cb8d85ed0354920cc581c3cce016253e3e4c27e0543c72d55c495fda3bf6
+Size: 406237
+SHA256sum: ec6a54e8df685e0fc987381e5780710c383e7aad44d87ddaddfb83f47d07f39b
 Description:  LuCI web interface for Clashoo
 
 Package: luci-app-cpufreq
@@ -663,14 +663,14 @@ Depends: libc, libuci-lua, lua, luci-compat, dns2tcp, dnsmasq-full, ip-full, lua
 Source: feeds/base/custom_packages/luci-app-ssr-plus
 SourceName: luci-app-ssr-plus
 Section: luci
-SourceDateEpoch: 1796596841
+SourceDateEpoch: 1796678999
 URL: https://github.com/openwrt/luci
 Maintainer: OpenWrt LuCI community
 Architecture: all
 Installed-Size: 2580480
 Filename: luci-app-ssr-plus_198-r6_all.ipk
-Size: 524483
-SHA256sum: c9690ff1d5327ec53b79917b194e035cd102a9a2b2bb053946ee13ade2351cbf
+Size: 524685
+SHA256sum: 3bc6d77efe748d81489887f17aff712923a73e3349f8ab5484f5c7dcaf317f60
 Description:  LuCI support for SSR-Plus (Multi-protocol Proxy)
 
 Package: luci-app-ua2f
@@ -846,13 +846,13 @@ Depends: libc, luci-app-clashoo
 Source: feeds/base/custom_packages/openwrt-clashoo/luci-app-clashoo
 SourceName: luci-app-clashoo
 Section: luci
-SourceDateEpoch: 1796320499
+SourceDateEpoch: 1796678999
 Maintainer: kenzok8
 Architecture: all
 Installed-Size: 30720
 Filename: luci-i18n-clashoo-zh-cn_1.32.1-r1_all.ipk
-Size: 12958
-SHA256sum: 6e1928d57e1895b23a170d81265a7b36276b9ff1fb2d99624c6ab52a3d49112f
+Size: 12957
+SHA256sum: 671b2c272580daaf95113492a90abe7704bfa364284f2976e74fb7eec9016e3b
 Description:  luci-app-clashoo - Simplified Chinese (zh-cn)
 
 Package: luci-i18n-cpufreq-zh-cn
@@ -1090,17 +1090,17 @@ SHA256sum: a38bb7c3f995e4b8a39e51b201e11ea0918479550731c7197da229aa78ec4f0d
 Description:  Translation for luci-app-smartdns - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-ssr-plus-zh-cn
-Version: 26.340.81641~3768d98
+Version: 26.341.77399~d25d906
 Depends: libc, luci-app-ssr-plus
 Source: feeds/base/custom_packages/luci-app-ssr-plus
 SourceName: luci-app-ssr-plus
 Section: luci
-SourceDateEpoch: 1796596841
+SourceDateEpoch: 1796678999
 Architecture: all
 Installed-Size: 40960
-Filename: luci-i18n-ssr-plus-zh-cn_26.340.81641~3768d98_all.ipk
-Size: 15152
-SHA256sum: dbe313fa1535c8d69eae11cae15f6055b9c56a5447b951a76b1caf96ba8a1798
+Filename: luci-i18n-ssr-plus-zh-cn_26.341.77399~d25d906_all.ipk
+Size: 15148
+SHA256sum: 473c47973f96be358b159bf8c67b40eb9b7f2b761472a32e3dc5089740f223b4
 Description:  Translation for luci-app-ssr-plus - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-ua2f-zh-cn
@@ -1367,14 +1367,14 @@ SourceName: microsocks
 License: MIT
 LicenseFiles: COPYING
 Section: net
-SourceDateEpoch: 1796596841
+SourceDateEpoch: 1796678999
 URL: https://github.com/rofl0r/microsocks
 Maintainer: lean
 Architecture: aarch64_cortex-a53
 Installed-Size: 71680
 Filename: microsocks_1.0.5-r2_aarch64_cortex-a53.ipk
-Size: 7201
-SHA256sum: af0a9240969176474e855115914e70011d1b7c5ff0c46c680b0fef9eedaa8d2f
+Size: 7207
+SHA256sum: 66877372dc9b1a8ec02fc7a0b0256bc5d0146dcc9297b5a3b4b65c8753ef2fef
 Description:  A SOCKS5 service that you can run on your remote boxes to tunnel connections
  through them, if for some reason SSH doesn't cut it for you.
  This version supports forwarding rules.
@@ -2119,14 +2119,14 @@ SourceName: v2ray-geodata
 License: CC-BY-SA-4.0
 LicenseFiles: LICENSE
 Section: net
-SourceDateEpoch: 1796561841
+SourceDateEpoch: 1796678999
 URL: https://www.v2fly.org
 Maintainer: Tianling Shen <cnsztl@immortalwrt.org>
 Architecture: all
 Installed-Size: 16762880
 Filename: v2ray-geoip_202612030025.1_all.ipk
-Size: 3474328
-SHA256sum: 355fb989615fdb69c71c6a5660c4fe899d2ea75e8150f68e371e705f92342f79
+Size: 3474677
+SHA256sum: 59f1c04ef7728107d310c79633b3cb6ca38db3fa757a3010f8a69b0d5669a41f
 Description:  GeoIP List for V2Ray
 
 Package: v2ray-geosite
@@ -2137,14 +2137,14 @@ SourceName: v2ray-geodata
 License: MIT
 LicenseFiles: LICENSE
 Section: net
-SourceDateEpoch: 1796561841
+SourceDateEpoch: 1796678999
 URL: https://www.v2fly.org
 Maintainer: Tianling Shen <cnsztl@immortalwrt.org>
 Architecture: all
 Installed-Size: 11714560
 Filename: v2ray-geosite_202612052203.1_all.ipk
-Size: 3849111
-SHA256sum: db7e0667c9188515aad31a79708f100009c36d8cf471fe57502b089890afd519
+Size: 3849122
+SHA256sum: 3f4421d42ade2fc22215b94e0de699045cc2cfce97e6afa64cc3932646945682
 Description:  Geosite List for V2Ray
 
 Package: v2ray-plugin
@@ -2171,12 +2171,12 @@ Depends: libc
 Source: feeds/base/custom_packages/vmlinux-btf
 SourceName: vmlinux-btf
 Section: kernel
-SourceDateEpoch: 1796378869
+SourceDateEpoch: 1796678999
 Architecture: aarch64_cortex-a53
 Installed-Size: 962560
 Filename: vmlinux-btf_6.6.119-r10_aarch64_cortex-a53.ipk
-Size: 332412
-SHA256sum: 626dbf9c3fa0dd79f90bd5677e389aef0599585a01328a7d1242c936e42a293d
+Size: 332457
+SHA256sum: 62332aa1900d24d9be6db8ecfd4afa611c5aa8b44c8bc34a00694c817620ca60
 Description:  Generates detached kernel BTF from target kernel headers and config,
  enabling CO-RE eBPF programs on OpenWrt without rebuilding the kernel.
 

@@ -45,14 +45,14 @@ SourceName: chinadns-ng
 License: AGPL-3.0-only
 LicenseFiles: LICENSE
 Section: net
-SourceDateEpoch: 1796320499
+SourceDateEpoch: 1796771680
 URL: https://github.com/zfl9/chinadns-ng
 Maintainer: sbwml <admin@cooluc.com>
 Architecture: aarch64_cortex-a53
 Installed-Size: 522240
 Filename: chinadns-ng_2025.08.09-r1_aarch64_cortex-a53.ipk
-Size: 269720
-SHA256sum: 937cd131fba93a5d07da43a38269e86697a126727c8caebb5944e39bd9ff8e95
+Size: 269677
+SHA256sum: 572aca73d687b51c2e61509322435d6572aa5414b420b4fc9db2896fb7feddd8
 Description:  ChinaDNS next generation, refactoring with epoll and ipset.
 
 Package: clashoo
@@ -63,13 +63,13 @@ Source: feeds/base/custom_packages/openwrt-clashoo/clashoo
 SourceName: clashoo
 License: GPL3.0+
 Section: net
-SourceDateEpoch: 1796678999
+SourceDateEpoch: 1796771680
 Maintainer: kenzok8
 Architecture: aarch64_cortex-a53
 Installed-Size: 58408960
 Filename: clashoo_2026.11.29.1.19.34-r1_aarch64_cortex-a53.ipk
-Size: 21431688
-SHA256sum: d89bf75a20c103f29ab454b7ae6a8e178876b0402005f63f4255cae7932aa967
+Size: 21431236
+SHA256sum: baf16d04ad6dc2bbb7c7555432ac36eb91183c9efdd43706cbed8e477ed720a6
 Description:  Mihomo proxy core with runtime environment for Clashoo.
 
 Package: cpufreq
@@ -130,14 +130,14 @@ Source: feeds/base/custom_packages/dns2socks
 SourceName: dns2socks
 License: BSD-3-Clause
 Section: net
-SourceDateEpoch: 1796320499
+SourceDateEpoch: 1796771680
 URL: http://dns2socks.sourceforge.net/
 Maintainer: ghostmaker
 Architecture: aarch64_cortex-a53
 Installed-Size: 71680
 Filename: dns2socks_2.1-r3_aarch64_cortex-a53.ipk
-Size: 11826
-SHA256sum: 280fc18439840bb7c60a136aa9215cc4492195e7aadaba54215cd0b328b3e359
+Size: 11818
+SHA256sum: d6417ed1f1a2e89a6cac3f6e2acd90df2675e85e5deceac7e722cb790aa15425
 Description:  This is a command line utility to resolve DNS requests via
  a SOCKS tunnel like Tor or a HTTP proxy.
 
@@ -149,14 +149,14 @@ SourceName: dns2tcp
 License: AGPL-3.0-only
 LicenseFiles: LICENSE
 Section: net
-SourceDateEpoch: 1796678999
+SourceDateEpoch: 1796771680
 URL: https://github.com/zfl9/dns2tcp
 Maintainer: Tianling Shen <cnsztl@immortalwrt.org>
 Architecture: aarch64_cortex-a53
 Installed-Size: 71680
 Filename: dns2tcp_1.1.2-r1_aarch64_cortex-a53.ipk
-Size: 11395
-SHA256sum: 530077e2ce0e8c121766a8d3ca4bbe75ee416db575cdad727ec63ce5f870417a
+Size: 11380
+SHA256sum: c7884d1270943b8f2f8a42a700e91af18f97b07bc4bc657a9bc9efb7e0f88bec
 Description:  utility to convert dns query from udp to tcp
 
 Package: flock
@@ -203,14 +203,14 @@ SourceName: geoview
 License: Apache-2.0
 LicenseFiles: LICENSE
 Section: net
-SourceDateEpoch: 1796320499
+SourceDateEpoch: 1796771680
 URL: https://github.com/snowie2000/geoview
 Maintainer: snowie2000
 Architecture: aarch64_cortex-a53
 Installed-Size: 7208960
 Filename: geoview_0.2.9-r1_aarch64_cortex-a53.ipk
-Size: 2753384
-SHA256sum: 56312543c470624eccb7c57fb91a47a9f3296c17dcb61fd809b7f6af79f98b08
+Size: 2753733
+SHA256sum: d970b15c9ec874e850a26c8f281d55e867c4506a72bb1eae719d431a0ae1089b
 Description:  geoview is a handy tool to extract useful information from geo* files.
 
 Package: hysteria
@@ -240,13 +240,13 @@ Source: feeds/base/custom_packages/ipt2socks
 SourceName: ipt2socks
 License: AGPL-3.0
 Section: net
-SourceDateEpoch: 1796678999
+SourceDateEpoch: 1796771680
 URL: https://github.com/zfl9/ipt2socks
 Architecture: aarch64_cortex-a53
 Installed-Size: 143360
 Filename: ipt2socks_1.1.4-r3_aarch64_cortex-a53.ipk
-Size: 26140
-SHA256sum: 91f8b76f497c4e68096e7f0a76ffa307968090767cc0df2152da0c8daec2f87b
+Size: 26132
+SHA256sum: 366e91044c78a6040a078bd9b28d2ddc083530a2736a956d9a31bc16e3364729
 Description:  Utility for converting iptables (redirect/tproxy) to socks5.
 
 Package: lanspeedd-bpf
@@ -288,14 +288,14 @@ Source: feeds/base/custom_packages/lua-neturl
 SourceName: neturl
 License: MIT
 Section: lang
-SourceDateEpoch: 1796678999
+SourceDateEpoch: 1796771680
 URL: https://github.com/golgote/neturl
 Maintainer: Tianling Shen <cnsztl@immortalwrt.org>
 Architecture: all
 Installed-Size: 20480
 Filename: lua-neturl_1.2.1-r1_all.ipk
-Size: 5344
-SHA256sum: 3880fbec6b6b5d02db0dd968d865437fcf69e582299613fb8920054038153840
+Size: 5336
+SHA256sum: cad42bc50c3d2290c1e53cdd19fa58e82ef4e6869a1ccdb230418cb1be8805e0
 Description:  This small Lua library provides a few functions to parse URL with
  querystring and build new URL easily.
 
@@ -372,13 +372,13 @@ Depends: libc, luci-base, clashoo
 Source: feeds/base/custom_packages/openwrt-clashoo/luci-app-clashoo
 SourceName: luci-app-clashoo
 Section: luci
-SourceDateEpoch: 1796678999
+SourceDateEpoch: 1796771680
 Maintainer: kenzok8
 Architecture: all
 Installed-Size: 972800
 Filename: luci-app-clashoo_1.32.1-r1_all.ipk
-Size: 406237
-SHA256sum: ec6a54e8df685e0fc987381e5780710c383e7aad44d87ddaddfb83f47d07f39b
+Size: 406219
+SHA256sum: 92ed39dcdfeb496c41f6da63ab8deff7df7b7f1a4971c61143ebfeca950735b4
 Description:  LuCI web interface for Clashoo
 
 Package: luci-app-cpufreq
@@ -580,14 +580,14 @@ Depends: libc, coreutils, coreutils-base64, coreutils-nohup, coreutils-timeout, 
 Source: feeds/base/custom_packages/luci-app-passwall2
 SourceName: luci-app-passwall2
 Section: luci
-SourceDateEpoch: 1796320499
+SourceDateEpoch: 1796771680
 URL: https://github.com/openwrt/luci
 Maintainer: OpenWrt LuCI community
 Architecture: all
 Installed-Size: 1515520
 Filename: luci-app-passwall2_26.12.1-r1_all.ipk
-Size: 384836
-SHA256sum: 8eeabebf965c1d75eecfd3b70d0444e1e2edc8e3ac4edfba41adad6563764055
+Size: 385280
+SHA256sum: e5b58bff522a185de48f1f2db70851ce11f2ff0980dca126085a1079683dbd08
 Description:  LuCI support for PassWall 2
 
 Package: luci-app-passwall
@@ -596,14 +596,14 @@ Depends: libc, coreutils, coreutils-base64, coreutils-nohup, coreutils-timeout, 
 Source: feeds/base/custom_packages/luci-app-passwall
 SourceName: luci-app-passwall
 Section: luci
-SourceDateEpoch: 1796320499
+SourceDateEpoch: 1796771680
 URL: https://github.com/openwrt/luci
 Maintainer: OpenWrt LuCI community
 Architecture: all
 Installed-Size: 3297280
 Filename: luci-app-passwall_26.12.1-r1_all.ipk
-Size: 878276
-SHA256sum: 45d6e2f96873685394a18179b15de1027ae9a910879487c4f2d08a94f0b709de
+Size: 878282
+SHA256sum: 23922b3b4ef19c9aca4287c10c142e8e120570eb9585d90507f00fe7b5beede9
 Description:  LuCI support for PassWall
 
 Package: luci-app-pon-status
@@ -663,14 +663,14 @@ Depends: libc, libuci-lua, lua, luci-compat, dns2tcp, dnsmasq-full, ip-full, lua
 Source: feeds/base/custom_packages/luci-app-ssr-plus
 SourceName: luci-app-ssr-plus
 Section: luci
-SourceDateEpoch: 1796678999
+SourceDateEpoch: 1796771680
 URL: https://github.com/openwrt/luci
 Maintainer: OpenWrt LuCI community
 Architecture: all
 Installed-Size: 2580480
 Filename: luci-app-ssr-plus_198-r6_all.ipk
-Size: 524685
-SHA256sum: 3bc6d77efe748d81489887f17aff712923a73e3349f8ab5484f5c7dcaf317f60
+Size: 524766
+SHA256sum: 2bd4411967644b68880d27b9402cec7223ac9cc535337ed96be3c07a0a267bab
 Description:  LuCI support for SSR-Plus (Multi-protocol Proxy)
 
 Package: luci-app-ua2f
@@ -811,6 +811,21 @@ Size: 4435
 SHA256sum: db2f9c2e3ca9816aa246cb485a4cd6d88b7e29cd0bee018af9386f59a852166a
 Description:  Translation for luci-theme-argon - 简体中文 (Simplified Chinese)
 
+Package: luci-i18n-argon-config-zh-cn
+Version: v3.2.1
+Depends: libc, luci-theme-argon
+Source: feeds/base/custom_packages/luci-theme-argon
+SourceName: luci-theme-argon
+License: Apache-2.0 MIT
+Section: luci
+SourceDateEpoch: 1796771680
+Architecture: all
+Installed-Size: 20480
+Filename: luci-i18n-argon-config-zh-cn_v3.2.1_all.ipk
+Size: 4430
+SHA256sum: edb475f7c9e8ec7749d3385a1c173eb08c73a01c03425edbc316e3441692e5f8
+Description:  Translation for luci-theme-argon - 简体中文 (Simplified Chinese)
+
 Package: luci-i18n-arpbind-zh-cn
 Version: 26.166.28689~7af0cf3
 Depends: libc, luci-app-arpbind
@@ -846,13 +861,13 @@ Depends: libc, luci-app-clashoo
 Source: feeds/base/custom_packages/openwrt-clashoo/luci-app-clashoo
 SourceName: luci-app-clashoo
 Section: luci
-SourceDateEpoch: 1796678999
+SourceDateEpoch: 1796771680
 Maintainer: kenzok8
 Architecture: all
 Installed-Size: 30720
 Filename: luci-i18n-clashoo-zh-cn_1.32.1-r1_all.ipk
-Size: 12957
-SHA256sum: 671b2c272580daaf95113492a90abe7704bfa364284f2976e74fb7eec9016e3b
+Size: 12950
+SHA256sum: d723948718303f1cac91eafe84f2836893867a260e1a79537ab3b0d7b914b40b
 Description:  luci-app-clashoo - Simplified Chinese (zh-cn)
 
 Package: luci-i18n-cpufreq-zh-cn
@@ -1035,12 +1050,12 @@ Depends: libc, luci-app-passwall
 Source: feeds/base/custom_packages/luci-app-passwall
 SourceName: luci-app-passwall
 Section: luci
-SourceDateEpoch: 1796320499
+SourceDateEpoch: 1796771680
 Architecture: all
 Installed-Size: 51200
 Filename: luci-i18n-passwall-zh-cn_26.12.1_all.ipk
-Size: 17630
-SHA256sum: 8f98fa4fda0fd5c15e7003c04ad42e0076425340db07b5f2e12c72e4032dd39b
+Size: 17654
+SHA256sum: 833fd7c90160f1b051617d61ff206c77bfa90ba84ae10a40108b619ae8c47bfc
 Description:  Translation for luci-app-passwall - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-passwall2-zh-cn
@@ -1049,12 +1064,12 @@ Depends: libc, luci-app-passwall2
 Source: feeds/base/custom_packages/luci-app-passwall2
 SourceName: luci-app-passwall2
 Section: luci
-SourceDateEpoch: 1796320499
+SourceDateEpoch: 1796771680
 Architecture: all
 Installed-Size: 61440
 Filename: luci-i18n-passwall2-zh-cn_26.12.1_all.ipk
-Size: 21784
-SHA256sum: cc5334eca87e29241d5cfe503f17382b59a292e5bc8c12402bef1096f4d9e033
+Size: 21766
+SHA256sum: c35ce01878c009cbc150e09b82c37fbfa88d65e3f82f8d20552d632e05a7fc84
 Description:  Translation for luci-app-passwall2 - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-quickfile-zh-cn
@@ -1090,17 +1105,17 @@ SHA256sum: a38bb7c3f995e4b8a39e51b201e11ea0918479550731c7197da229aa78ec4f0d
 Description:  Translation for luci-app-smartdns - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-ssr-plus-zh-cn
-Version: 26.341.77399~d25d906
+Version: 26.342.83680~08baa78
 Depends: libc, luci-app-ssr-plus
 Source: feeds/base/custom_packages/luci-app-ssr-plus
 SourceName: luci-app-ssr-plus
 Section: luci
-SourceDateEpoch: 1796678999
+SourceDateEpoch: 1796771680
 Architecture: all
 Installed-Size: 40960
-Filename: luci-i18n-ssr-plus-zh-cn_26.341.77399~d25d906_all.ipk
-Size: 15148
-SHA256sum: 473c47973f96be358b159bf8c67b40eb9b7f2b761472a32e3dc5089740f223b4
+Filename: luci-i18n-ssr-plus-zh-cn_26.342.83680~08baa78_all.ipk
+Size: 15130
+SHA256sum: 1ebb6cfe1861235e2c05378681fcab7bfbd1abb9af0db222de4999c1c9b77cf0
 Description:  Translation for luci-app-ssr-plus - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-ua2f-zh-cn
@@ -1155,20 +1170,20 @@ SHA256sum: e4e8d4bbc91ba80a401e54893060c93e8774fd6ef323363bc57167735aad10e5
 Description:  Standard OpenWrt set including full admin with ppp support and the default Bootstrap theme
 
 Package: luci-theme-argon
-Version: 3.2.0-r20261124
+Version: 3.2.1-r20261208
 Depends: libc, luci-base, wget-ssl, ca-bundle, jsonfilter, ucode-mod-math, flock, coreutils, coreutils-timeout
 Source: feeds/base/custom_packages/luci-theme-argon
 SourceName: luci-theme-argon
 License: Apache-2.0 MIT
 Section: luci
-SourceDateEpoch: 1796320499
+SourceDateEpoch: 1796771680
 URL: https://github.com/openwrt/luci
 Maintainer: OpenWrt LuCI community
 Architecture: all
 Installed-Size: 778240
-Filename: luci-theme-argon_3.2.0-r20261124_all.ipk
-Size: 302409
-SHA256sum: d03ef707aeaf98adfc28a62ddfa852fe38d3b17a199a19be4f764f2660ee09e0
+Filename: luci-theme-argon_3.2.1-r20261208_all.ipk
+Size: 302471
+SHA256sum: c196bf8cd01e9f9d312a9fe16651960cd741a3f7297c3d2c7edd0fe1daa7fef3
 Description:  Argon Theme
 
 Package: luci-theme-aurora
@@ -1367,14 +1382,14 @@ SourceName: microsocks
 License: MIT
 LicenseFiles: COPYING
 Section: net
-SourceDateEpoch: 1796678999
+SourceDateEpoch: 1796771680
 URL: https://github.com/rofl0r/microsocks
 Maintainer: lean
 Architecture: aarch64_cortex-a53
 Installed-Size: 71680
 Filename: microsocks_1.0.5-r2_aarch64_cortex-a53.ipk
-Size: 7207
-SHA256sum: 66877372dc9b1a8ec02fc7a0b0256bc5d0146dcc9297b5a3b4b65c8753ef2fef
+Size: 7199
+SHA256sum: 21e3fd2e972400d5d3b5c1978086ddd194e395f45899728047642a8a72f7aafb
 Description:  A SOCKS5 service that you can run on your remote boxes to tunnel connections
  through them, if for some reason SSH doesn't cut it for you.
  This version supports forwarding rules.
@@ -2067,13 +2082,13 @@ SourceName: tcping
 License: GPL-2.0-only
 LicenseFiles: license.txt
 Section: net
-SourceDateEpoch: 1796320499
+SourceDateEpoch: 1796771680
 URL: https://github.com/jlyo/tcping
 Architecture: aarch64_cortex-a53
 Installed-Size: 71680
 Filename: tcping_0.3-r1_aarch64_cortex-a53.ipk
-Size: 4325
-SHA256sum: 5b2a2aa495268c37a3d7f14b1c48d6db2e2c06f622f3c3b3c12ebed0b29eac7a
+Size: 4321
+SHA256sum: 412ce00f43493d3062a55ddd501ae30f922f61c5c0a49a14e34f4b811b4b08a3
 Description:  tcping measures the latency of a tcp-connection
 
 Package: ua2f
@@ -2119,14 +2134,14 @@ SourceName: v2ray-geodata
 License: CC-BY-SA-4.0
 LicenseFiles: LICENSE
 Section: net
-SourceDateEpoch: 1796678999
+SourceDateEpoch: 1796771680
 URL: https://www.v2fly.org
 Maintainer: Tianling Shen <cnsztl@immortalwrt.org>
 Architecture: all
 Installed-Size: 16762880
 Filename: v2ray-geoip_202612030025.1_all.ipk
-Size: 3474677
-SHA256sum: 59f1c04ef7728107d310c79633b3cb6ca38db3fa757a3010f8a69b0d5669a41f
+Size: 3474365
+SHA256sum: 4dc4ec086d98c0ef955e961fe26616db0c40e7f66084ee16ba3560b6ff2123d1
 Description:  GeoIP List for V2Ray
 
 Package: v2ray-geosite
@@ -2137,14 +2152,14 @@ SourceName: v2ray-geodata
 License: MIT
 LicenseFiles: LICENSE
 Section: net
-SourceDateEpoch: 1796678999
+SourceDateEpoch: 1796771680
 URL: https://www.v2fly.org
 Maintainer: Tianling Shen <cnsztl@immortalwrt.org>
 Architecture: all
 Installed-Size: 11714560
 Filename: v2ray-geosite_202612052203.1_all.ipk
-Size: 3849122
-SHA256sum: 3f4421d42ade2fc22215b94e0de699045cc2cfce97e6afa64cc3932646945682
+Size: 3848945
+SHA256sum: 367a14c24877a39d37f3c5a29acdf11f26239d3a0174ea71b0773dd4f2e8eb9f
 Description:  Geosite List for V2Ray
 
 Package: v2ray-plugin

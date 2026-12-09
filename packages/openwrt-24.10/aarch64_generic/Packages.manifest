@@ -517,14 +517,14 @@ Depends: libc, luci-base, momo
 Source: feeds/base/custom_packages/OpenWrt-momo/luci-app-momo
 SourceName: luci-app-momo
 Section: luci
-SourceDateEpoch: 1791996243
+SourceDateEpoch: 1796810934
 URL: https://github.com/openwrt/luci
 Maintainer: OpenWrt LuCI community
 Architecture: all
 Installed-Size: 51200
 Filename: luci-app-momo_1.2.2-r1_all.ipk
-Size: 8288
-SHA256sum: ff99ac54b658b733b41d24918a7aff684a1fd04ea34dfac8245324ba2e240125
+Size: 8526
+SHA256sum: af7c5041a456482afc67ac8e992a0b8542a44bedc30e19d193f6f3d0499f3dc8
 Description:  LuCI Support for momo
 
 Package: luci-app-mosdns
@@ -549,14 +549,14 @@ Depends: libc, luci-base, nikki
 Source: feeds/base/custom_packages/luci-app-nikki
 SourceName: luci-app-nikki
 Section: luci
-SourceDateEpoch: 1791661897
+SourceDateEpoch: 1796810934
 URL: https://github.com/openwrt/luci
 Maintainer: OpenWrt LuCI community
 Architecture: all
-Installed-Size: 61440
+Installed-Size: 71680
 Filename: luci-app-nikki_1.26.2-r1_all.ipk
-Size: 10858
-SHA256sum: d2b221d12fc56c0ab32c96e0497aaebdf17b0c5ed5f85f0717e3dca4f55e6cfa
+Size: 11081
+SHA256sum: 6254baaa3da5d454218bdbba93307d8c134a02dafa70b8e5e35b2b91d2feb51d
 Description:  LuCI Support for nikki
 
 Package: luci-app-openclash
@@ -1002,17 +1002,17 @@ SHA256sum: 278d72ea589a9ca03a32d46c1fe5f55f333520d7185049ce873fceb5cae189ad
 Description:  Translation for luci-app-lucky - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-momo-zh-cn
-Version: 26.287.60243~2f27ea9
+Version: 26.343.36534~2ede5ca
 Depends: libc, luci-app-momo
 Source: feeds/base/custom_packages/OpenWrt-momo/luci-app-momo
 SourceName: luci-app-momo
 Section: luci
-SourceDateEpoch: 1791996243
+SourceDateEpoch: 1796810934
 Architecture: all
 Installed-Size: 20480
-Filename: luci-i18n-momo-zh-cn_26.287.60243~2f27ea9_all.ipk
-Size: 3566
-SHA256sum: 710f59bf3c6bf89fea579012176db2f51e8f305612175a2ac8ff3550e948d4df
+Filename: luci-i18n-momo-zh-cn_26.343.36534~2ede5ca_all.ipk
+Size: 3569
+SHA256sum: 64bcb1df76394a0e09a509214f3dc6a17e8235f2824788be264c2ee536de6908
 Description:  Translation for luci-app-momo - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-mosdns-zh-cn
@@ -1031,17 +1031,17 @@ SHA256sum: fa97d3974258c13d69899b07da4ddf420497d23fb230fa16e687b49681f765da
 Description:  Translation for luci-app-mosdns - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-nikki-zh-cn
-Version: 26.283.71497~b4128d8
+Version: 26.343.36534~2ede5ca
 Depends: libc, luci-app-nikki
 Source: feeds/base/custom_packages/luci-app-nikki
 SourceName: luci-app-nikki
 Section: luci
-SourceDateEpoch: 1791661897
+SourceDateEpoch: 1796810934
 Architecture: all
 Installed-Size: 20480
-Filename: luci-i18n-nikki-zh-cn_26.283.71497~b4128d8_all.ipk
-Size: 5274
-SHA256sum: 5ee813ca0f0d39ad7bb23c532cf13a80b2d94de7751e3f69ea37098c35868182
+Filename: luci-i18n-nikki-zh-cn_26.343.36534~2ede5ca_all.ipk
+Size: 5327
+SHA256sum: ea4078a6da2e0badfa1be03ffbae90222c0b32b96626d83f038b7b0ba60be2ce
 Description:  Translation for luci-app-nikki - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-passwall-zh-cn
@@ -1176,48 +1176,48 @@ Source: feeds/base/custom_packages/luci-theme-argon
 SourceName: luci-theme-argon
 License: Apache-2.0 MIT
 Section: luci
-SourceDateEpoch: 1796771680
+SourceDateEpoch: 1796810934
 URL: https://github.com/openwrt/luci
 Maintainer: OpenWrt LuCI community
 Architecture: all
 Installed-Size: 778240
 Filename: luci-theme-argon_3.2.1-r20261208_all.ipk
-Size: 302471
-SHA256sum: c196bf8cd01e9f9d312a9fe16651960cd741a3f7297c3d2c7edd0fe1daa7fef3
+Size: 302265
+SHA256sum: bbb47fc16f08afa1236f2227a35fc35d462fb8fc8d081457a9795ca15c963ec0
 Description:  Argon Theme
 
 Package: luci-theme-aurora
-Version: 1.4.3-r20261104
+Version: 1.4.4-r20261209
 Depends: libc, luci-base
 Source: feeds/base/custom_packages/luci-theme-aurora
 SourceName: luci-theme-aurora
 License: Apache-2.0
 Section: luci
-SourceDateEpoch: 1793793299
+SourceDateEpoch: 1796810934
 URL: https://github.com/openwrt/luci
 Maintainer: OpenWrt LuCI community
 Architecture: all
 Installed-Size: 471040
-Filename: luci-theme-aurora_1.4.3-r20261104_all.ipk
-Size: 185400
-SHA256sum: 588f205e94444006cc41ce392b233920592680f98771ec96bd6d3d2d7f5be992
+Filename: luci-theme-aurora_1.4.4-r20261209_all.ipk
+Size: 185389
+SHA256sum: e304161a2b4542cea99038f507825174cac4ea0583ec6cc96c14b4e885e038b2
 Description:  Aurora Theme (A modern browser theme built with Vite and Tailwind CSS)
 
 Package: luci-theme-design
-Version: 7.1-r20261207
+Version: 7.1-r20261209
 Depends: libc
 Source: feeds/base/custom_packages/luci-theme-design
 SourceName: luci-theme-design
 License: Apache-2.0
 Section: luci
-SourceDateEpoch: 1796596841
+SourceDateEpoch: 1796810934
 URL: https://github.com/openwrt/luci
 Maintainer: OpenWrt LuCI community
 Architecture: all
 Installed-Size: 645120
-Filename: luci-theme-design_7.1-r20261207_all.ipk
-Size: 316460
-SHA256sum: 8aba5138741182a144a0758079e68d428c87c5cbefabf9ea21b9cedf7e61c055
+Filename: luci-theme-design_7.1-r20261209_all.ipk
+Size: 316496
+SHA256sum: c5dc4cdf2112743e72a3364f07017edbeff014981e7d7786025facd8f5b77b3e
 Description:  Design Theme
 
 Package: luci-theme-fluent-lite
@@ -1322,20 +1322,20 @@ SHA256sum: c48dcb08d2a370eea0b3369717f081d4c3bda6bcf73a01e5a345f9fed48232c7
 Description:  Material3 Theme (default)
 
 Package: luci-theme-shadcn
-Version: 0.6.3-r20261104
+Version: 0.6.4-r20261209
 Depends: libc, luci-base
 Source: feeds/base/custom_packages/luci-theme-shadcn
 SourceName: luci-theme-shadcn
 License: Apache-2.0
 Section: luci
-SourceDateEpoch: 1793793299
+SourceDateEpoch: 1796810934
 URL: https://github.com/openwrt/luci
 Maintainer: OpenWrt LuCI community
 Architecture: all
 Installed-Size: 768000
-Filename: luci-theme-shadcn_0.6.3-r20261104_all.ipk
-Size: 523137
-SHA256sum: 5571e4a9d894cc027d93bcd6eace6fa77d90786e5fdc92b9ccb8f52bf8fa822a
+Filename: luci-theme-shadcn_0.6.4-r20261209_all.ipk
+Size: 523133
+SHA256sum: 8d3d76e2b84b359e83b6e09af5355cf6f9d0cad4ba54b713519649ca8fb29857
 Description:  A modern sidebar LuCI theme for OpenWrt, built with shadcn/ui design language.
 
 Package: luci-theme-tp
@@ -1395,7 +1395,7 @@ Description:  A SOCKS5 service that you can run on your remote boxes to tunnel c
  This version supports forwarding rules.
 
 Package: mihomo-alpha
-Version: 2026.11.11
+Version: 2026.12.05
 Depends: libc, ca-bundle, ip-full, kmod-inet-diag, kmod-tun
 Conflicts: mihomo-meta
 Provides: mihomo
@@ -1404,14 +1404,14 @@ Source: feeds/base/custom_packages/mihomo-alpha
 SourceName: mihomo-alpha
 License: GPL3.0+
 Section: net
-SourceDateEpoch: 1794463890
+SourceDateEpoch: 1796810934
 URL: https://wiki.metacubex.one
 Maintainer: Joseph Mory <morytyann@gmail.com>
 Architecture: aarch64_generic
-Installed-Size: 57108480
-Filename: mihomo-alpha_2026.11.11_aarch64_generic.ipk
-Size: 20548923
-SHA256sum: c11300ac03b22897779b4c5d477ddf617c65267b2aed13dfd8d42cd87796b9d1
+Installed-Size: 57180160
+Filename: mihomo-alpha_2026.12.05_aarch64_generic.ipk
+Size: 20560270
+SHA256sum: e9555bb3ce8214e17b5a622d9aac14f11002fdf5438f1541c976217e9753218b
 Description:  A rule based proxy in Go.
 
 Package: mihomo-meta
@@ -1441,14 +1441,14 @@ Source: feeds/base/custom_packages/OpenWrt-momo/momo
 SourceName: momo
 License: GPL-3.0+
 Section: net
-SourceDateEpoch: 1791996243
+SourceDateEpoch: 1796810934
 URL: https://github.com/nikkinikki-org
 Maintainer: Joseph Mory <morytyann@gmail.com>
 Architecture: aarch64_generic
 Installed-Size: 286720
 Filename: momo_2026.10.14-r1_aarch64_generic.ipk
-Size: 49802
-SHA256sum: da6458a8b13a0f42358185c1b07469cb6b997bfe6397640b3fca0f3852f0d16d
+Size: 50481
+SHA256sum: 113d9a2221a9f49e545def1ce2f03ac756646303003d2db00479c1ccb6e13e8e
 Description:  Transparent Proxy with sing-box on OpenWrt.
 
 Package: mosdns
@@ -1840,14 +1840,14 @@ Source: feeds/base/custom_packages/nikki
 SourceName: nikki
 License: GPL3.0+
 Section: net
-SourceDateEpoch: 1791969676
+SourceDateEpoch: 1796810934
 URL: https://github.com/nikkinikki-org
 Maintainer: Joseph Mory <morytyann@gmail.com>
 Architecture: aarch64_generic
 Installed-Size: 307200
 Filename: nikki_2026.10.10-r1_aarch64_generic.ipk
-Size: 53259
-SHA256sum: 9259f074024062a5b54c5d17b07c1f4f8cde4deefab8679e835b449b70f0b022
+Size: 53860
+SHA256sum: 286900231ad6c10e274b1c7860b2d894d771b4e0c9343724b1f5270a9861db01
 Description:  Transparent Proxy with Mihomo on OpenWrt.
 
 Package: quickfile
@@ -2025,14 +2025,14 @@ License: GPL-3.0-or-later
 LicenseFiles: LICENSE
 Section: net
 Require-User: sing-box=5566:sing-box=5566
-SourceDateEpoch: 1796561841
+SourceDateEpoch: 1796810934
 URL: https://sing-box.sagernet.org/
 Maintainer: Tianling Shen <cnsztl@immortalwrt.org>
 Architecture: aarch64_generic
 Installed-Size: 58009600
 Filename: sing-box_1.14.8-r1_aarch64_generic.ipk
-Size: 20023196
-SHA256sum: 823d5e36d1e2957786add24ada533f3340d72d02e99dc1e844ad1c403ce644c3
+Size: 20023161
+SHA256sum: d65c0e333239599423375374facb7430eb7a77c6c8e4f5ed5a475bce49305931
 Description:  Sing-box is a universal proxy platform which supports hysteria, SOCKS, Shadowsocks,
  ShadowTLS, Tor, trojan, VLess, VMess, WireGuard and so on.
 

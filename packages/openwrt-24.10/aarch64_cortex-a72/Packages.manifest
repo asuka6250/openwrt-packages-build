@@ -2096,7 +2096,7 @@ SHA256sum: eb2aa793767a106990c890121a0d45ea2add569e49f983786f95258048c1c6a0
 Description:  Simple-obfs is a simple obfusacting tool, designed as plugin server of shadowsocks.
 
 Package: sing-box
-Version: 1.14.8-r1
+Version: 1.14.9-r1
 Depends: libc, ca-bundle, kmod-inet-diag, kmod-netlink-diag, kmod-tun
 Source: feeds/base/custom_packages/sing-box
 SourceName: sing-box
@@ -2104,14 +2104,14 @@ License: GPL-3.0-or-later
 LicenseFiles: LICENSE
 Section: net
 Require-User: sing-box=5566:sing-box=5566
-SourceDateEpoch: 1796810934
+SourceDateEpoch: 1796983214
 URL: https://sing-box.sagernet.org/
 Maintainer: Tianling Shen <cnsztl@immortalwrt.org>
 Architecture: aarch64_cortex-a72
 Installed-Size: 58009600
-Filename: sing-box_1.14.8-r1_aarch64_cortex-a72.ipk
-Size: 20023165
-SHA256sum: 3e46d4921a4c8ad48deb26f3f4a9ae7c67a11b17b574893f6ad1397bd3191900
+Filename: sing-box_1.14.9-r1_aarch64_cortex-a72.ipk
+Size: 20032261
+SHA256sum: c0b9978e60fcad7abb60c70c60b6a50e19c04ec989923b48a73c76bf8d6e905c
 Description:  Sing-box is a universal proxy platform which supports hysteria, SOCKS, Shadowsocks,
  ShadowTLS, Tor, trojan, VLess, VMess, WireGuard and so on.
 
@@ -2206,39 +2206,39 @@ SHA256sum: 4eec7b1e8386abf14a437f375d32278081a888b8252d41d5efd7205a51224812
 Description:  V2ray geo/ip data unpack tools
 
 Package: v2ray-geoip
-Version: 202612030025.1
+Version: 202612100020.1
 Depends: libc
 Source: feeds/base/custom_packages/v2ray-geodata
 SourceName: v2ray-geodata
 License: CC-BY-SA-4.0
 LicenseFiles: LICENSE
 Section: net
-SourceDateEpoch: 1796930362
+SourceDateEpoch: 1796983214
 URL: https://www.v2fly.org
 Maintainer: Tianling Shen <cnsztl@immortalwrt.org>
 Architecture: all
-Installed-Size: 16762880
-Filename: v2ray-geoip_202612030025.1_all.ipk
-Size: 3474508
-SHA256sum: 62069de91737034fe023d87043b52a171e722e6325a2b6aa8d35dcbb5af17158
+Installed-Size: 16435200
+Filename: v2ray-geoip_202612100020.1_all.ipk
+Size: 3427780
+SHA256sum: ddd215af0aed70062796d4b4cf1fd3130f2789a52cda8054383c6ad24dec573d
 Description:  GeoIP List for V2Ray
 
 Package: v2ray-geosite
-Version: 202612052203.1
+Version: 202612102204.1
 Depends: libc
 Source: feeds/base/custom_packages/v2ray-geodata
 SourceName: v2ray-geodata
 License: MIT
 LicenseFiles: LICENSE
 Section: net
-SourceDateEpoch: 1796930362
+SourceDateEpoch: 1796983214
 URL: https://www.v2fly.org
 Maintainer: Tianling Shen <cnsztl@immortalwrt.org>
 Architecture: all
-Installed-Size: 11714560
-Filename: v2ray-geosite_202612052203.1_all.ipk
-Size: 3849106
-SHA256sum: a5f85e64c4f6c6971f7955b663938b8d40c1fb6ab2c67e0f47a3b1578c3cc356
+Installed-Size: 11735040
+Filename: v2ray-geosite_202612102204.1_all.ipk
+Size: 3854167
+SHA256sum: 956c5a36f0bccb1befa2dbcffe5a5f2a82a97947cb3d039dab68afdb38acae00
 Description:  Geosite List for V2Ray
 
 Package: v2ray-plugin

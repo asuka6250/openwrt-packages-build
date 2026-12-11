@@ -1611,16 +1611,16 @@ SHA256sum: 8b330c065605676a084781830ed8f61cba7d6b2f52688314e0b707c80e235b83
 Description:  Simple-obfs is a simple obfusacting tool, designed as plugin server of shadowsocks.
 
 Package: sing-box
-Version: 1.14.8-r1
+Version: 1.14.9-r1
 Depends: libc, ca-bundle, kmod-inet-diag, kmod-netlink-diag, kmod-tun
 License: GPL-3.0-or-later
 Section: net
 URL: https://sing-box.sagernet.org/
 Architecture: aarch64_generic
 Installed-Size: 58009600
-Filename: sing-box_1.14.8-r1_aarch64_generic.ipk
-Size: 20023161
-SHA256sum: d65c0e333239599423375374facb7430eb7a77c6c8e4f5ed5a475bce49305931
+Filename: sing-box_1.14.9-r1_aarch64_generic.ipk
+Size: 20032259
+SHA256sum: ab3fba99287d4c6728c04bede96512626e52a32fa1cd3e25aec2018158a5192e
 Description:  Sing-box is a universal proxy platform which supports hysteria, SOCKS, Shadowsocks,
  ShadowTLS, Tor, trojan, VLess, VMess, WireGuard and so on.
 
@@ -1692,29 +1692,29 @@ SHA256sum: 61a4abf9cc4c8198d5dbeb1433a9ad0d093ad6d8b1913ec057d70955c81a3741
 Description:  V2ray geo/ip data unpack tools
 
 Package: v2ray-geoip
-Version: 202612030025.1
+Version: 202612100020.1
 Depends: libc
 License: CC-BY-SA-4.0
 Section: net
 URL: https://www.v2fly.org
 Architecture: all
-Installed-Size: 16762880
-Filename: v2ray-geoip_202612030025.1_all.ipk
-Size: 3474508
-SHA256sum: 62069de91737034fe023d87043b52a171e722e6325a2b6aa8d35dcbb5af17158
+Installed-Size: 16435200
+Filename: v2ray-geoip_202612100020.1_all.ipk
+Size: 3427780
+SHA256sum: ddd215af0aed70062796d4b4cf1fd3130f2789a52cda8054383c6ad24dec573d
 Description:  GeoIP List for V2Ray
 
 Package: v2ray-geosite
-Version: 202612052203.1
+Version: 202612102204.1
 Depends: libc
 License: MIT
 Section: net
 URL: https://www.v2fly.org
 Architecture: all
-Installed-Size: 11714560
-Filename: v2ray-geosite_202612052203.1_all.ipk
-Size: 3849106
-SHA256sum: a5f85e64c4f6c6971f7955b663938b8d40c1fb6ab2c67e0f47a3b1578c3cc356
+Installed-Size: 11735040
+Filename: v2ray-geosite_202612102204.1_all.ipk
+Size: 3854167
+SHA256sum: 956c5a36f0bccb1befa2dbcffe5a5f2a82a97947cb3d039dab68afdb38acae00
 Description:  Geosite List for V2Ray
 
 Package: v2ray-plugin

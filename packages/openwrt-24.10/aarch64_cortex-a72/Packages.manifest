@@ -45,14 +45,14 @@ SourceName: chinadns-ng
 License: AGPL-3.0-only
 LicenseFiles: LICENSE
 Section: net
-SourceDateEpoch: 1796930362
+SourceDateEpoch: 1797052892
 URL: https://github.com/zfl9/chinadns-ng
 Maintainer: sbwml <admin@cooluc.com>
 Architecture: aarch64_cortex-a72
 Installed-Size: 522240
 Filename: chinadns-ng_2025.08.09-r1_aarch64_cortex-a72.ipk
-Size: 269723
-SHA256sum: 6ee68387441fe0708a9e038a3c7ca3ab523cd9d47edaf9335c6dff7897b525da
+Size: 269719
+SHA256sum: 280c36d68dbc15e46c489d9f30308d594a4455f8bd334f7c1f353ab803b4a6b1
 Description:  ChinaDNS next generation, refactoring with epoll and ipset.
 
 Package: clashoo
@@ -63,13 +63,13 @@ Source: feeds/base/custom_packages/openwrt-clashoo/clashoo
 SourceName: clashoo
 License: GPL3.0+
 Section: net
-SourceDateEpoch: 1796771680
+SourceDateEpoch: 1797052892
 Maintainer: kenzok8
 Architecture: aarch64_cortex-a72
-Installed-Size: 58408960
+Installed-Size: 58480640
 Filename: clashoo_2026.11.29.1.19.34-r1_aarch64_cortex-a72.ipk
-Size: 21431354
-SHA256sum: 509c4ca884f615c6e19aef7266995eede05d46aa4c5cf8833d807745834f54ce
+Size: 21442434
+SHA256sum: ee0b440b565e52ad651bc84d1ff67da52f89a428b15088f5244d8bf1c436f420
 Description:  Mihomo proxy core with runtime environment for Clashoo.
 
 Package: cpufreq
@@ -130,14 +130,14 @@ Source: feeds/base/custom_packages/dns2socks
 SourceName: dns2socks
 License: BSD-3-Clause
 Section: net
-SourceDateEpoch: 1796930362
+SourceDateEpoch: 1797052892
 URL: http://dns2socks.sourceforge.net/
 Maintainer: ghostmaker
 Architecture: aarch64_cortex-a72
 Installed-Size: 71680
 Filename: dns2socks_2.1-r3_aarch64_cortex-a72.ipk
-Size: 11837
-SHA256sum: ef7bdb63c3f525437b27892a6152fe14b336b8c4d1b3a85ec242142fc57938e9
+Size: 11839
+SHA256sum: 0d96de69f68e2f7d58671e0b93c27da8318467ab5e2581da28f1cfb230c64bda
 Description:  This is a command line utility to resolve DNS requests via
  a SOCKS tunnel like Tor or a HTTP proxy.
 
@@ -372,13 +372,13 @@ Depends: libc, luci-base, clashoo
 Source: feeds/base/custom_packages/openwrt-clashoo/luci-app-clashoo
 SourceName: luci-app-clashoo
 Section: luci
-SourceDateEpoch: 1796771680
+SourceDateEpoch: 1797052892
 Maintainer: kenzok8
 Architecture: all
 Installed-Size: 972800
 Filename: luci-app-clashoo_1.32.1-r1_all.ipk
-Size: 406219
-SHA256sum: 92ed39dcdfeb496c41f6da63ab8deff7df7b7f1a4971c61143ebfeca950735b4
+Size: 406241
+SHA256sum: 63f80ec4efc0acd840c468c405a38f3fba7e9069ed14492a5338327f8cfff796
 Description:  LuCI web interface for Clashoo
 
 Package: luci-app-cpufreq
@@ -611,14 +611,14 @@ Depends: libc, coreutils, coreutils-base64, coreutils-nohup, coreutils-timeout, 
 Source: feeds/base/custom_packages/luci-app-passwall
 SourceName: luci-app-passwall
 Section: luci
-SourceDateEpoch: 1796930362
+SourceDateEpoch: 1797052892
 URL: https://github.com/openwrt/luci
 Maintainer: OpenWrt LuCI community
 Architecture: all
 Installed-Size: 3297280
 Filename: luci-app-passwall_26.12.1-r1_all.ipk
-Size: 878745
-SHA256sum: b6587434c9f471302b22bfa26af8fbb07280b2e1885a907af787eec42b72dc3e
+Size: 878856
+SHA256sum: 049404ed78a56a0c8a5e2352a98292a58015652233ceb10fd7ac6aa6dd74c21a
 Description:  LuCI support for PassWall
 
 Package: luci-app-pon-status
@@ -876,13 +876,13 @@ Depends: libc, luci-app-clashoo
 Source: feeds/base/custom_packages/openwrt-clashoo/luci-app-clashoo
 SourceName: luci-app-clashoo
 Section: luci
-SourceDateEpoch: 1796771680
+SourceDateEpoch: 1797052892
 Maintainer: kenzok8
 Architecture: all
 Installed-Size: 30720
 Filename: luci-i18n-clashoo-zh-cn_1.32.1-r1_all.ipk
-Size: 12950
-SHA256sum: d723948718303f1cac91eafe84f2836893867a260e1a79537ab3b0d7b914b40b
+Size: 12959
+SHA256sum: 64cfc9b5fa3b9dca439dd59a800d6d9b8815c2ce81ab288248b40df300f44d75
 Description:  luci-app-clashoo - Simplified Chinese (zh-cn)
 
 Package: luci-i18n-cpufreq-zh-cn
@@ -1065,12 +1065,12 @@ Depends: libc, luci-app-passwall
 Source: feeds/base/custom_packages/luci-app-passwall
 SourceName: luci-app-passwall
 Section: luci
-SourceDateEpoch: 1796930362
+SourceDateEpoch: 1797052892
 Architecture: all
 Installed-Size: 51200
 Filename: luci-i18n-passwall-zh-cn_26.12.1_all.ipk
-Size: 17713
-SHA256sum: dc168304657fc9cdf9c19d067d19a9881f31cf12643ec94b58b9a4906f358eb2
+Size: 17752
+SHA256sum: 4794d4bdde4d7d4b071e272c3e9b49f5a92eb8f5f93717f3834c09a0823f6d68
 Description:  Translation for luci-app-passwall - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-passwall2-zh-cn
@@ -1461,14 +1461,14 @@ SourceName: microsocks
 License: MIT
 LicenseFiles: COPYING
 Section: net
-SourceDateEpoch: 1796930362
+SourceDateEpoch: 1797052892
 URL: https://github.com/rofl0r/microsocks
 Maintainer: lean
 Architecture: aarch64_cortex-a72
 Installed-Size: 71680
 Filename: microsocks_1.0.5-r2_aarch64_cortex-a72.ipk
-Size: 7214
-SHA256sum: aeca194a80caf98decbab33129f62ff75e99363db591c8a4ffc044808c0cf9c9
+Size: 7213
+SHA256sum: f4d990ad106b8d941be055223644e569e8cce203663cff946d948364b35ff870
 Description:  A SOCKS5 service that you can run on your remote boxes to tunnel connections
  through them, if for some reason SSH doesn't cut it for you.
  This version supports forwarding rules.
@@ -2161,13 +2161,13 @@ SourceName: tcping
 License: GPL-2.0-only
 LicenseFiles: license.txt
 Section: net
-SourceDateEpoch: 1796930362
+SourceDateEpoch: 1797052892
 URL: https://github.com/jlyo/tcping
 Architecture: aarch64_cortex-a72
 Installed-Size: 71680
 Filename: tcping_0.3-r1_aarch64_cortex-a72.ipk
-Size: 4327
-SHA256sum: 6fd22fc8d72d91464d8422f38e511863b80bed77f343b64367379679af43fef5
+Size: 4323
+SHA256sum: b19c3d018e4c3bcae3b3ea523f0a106db21977972aa1b8adf218e286e39c398a
 Description:  tcping measures the latency of a tcp-connection
 
 Package: ua2f

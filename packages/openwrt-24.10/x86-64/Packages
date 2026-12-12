@@ -36,8 +36,8 @@ URL: https://github.com/zfl9/chinadns-ng
 Architecture: x86_64
 Installed-Size: 624640
 Filename: chinadns-ng_2025.08.09-r1_x86_64.ipk
-Size: 286293
-SHA256sum: c690444894e02a857140383ff0466a997c51f365094477d5c526b13402738711
+Size: 286281
+SHA256sum: b2f114263a97c7d685494fe131219b7170d83455f5670f4f00e349c9f1a379b3
 Description:  ChinaDNS next generation, refactoring with epoll and ipset.
 
 Package: clashoo
@@ -47,10 +47,10 @@ Provides: mihomo, clash-meta
 License: GPL3.0+
 Section: net
 Architecture: x86_64
-Installed-Size: 63129600
+Installed-Size: 63150080
 Filename: clashoo_2026.11.29.1.19.34-r1_x86_64.ipk
-Size: 23514236
-SHA256sum: af1104acaac494261c9c90076c855bb076e88d9eeeac49f3b9141b01564402f9
+Size: 23523772
+SHA256sum: f9f62f6f6983018d3a6fb203c5169bc003435c262a0c4d87014d2cdf684650e8
 Description:  Mihomo proxy core with runtime environment for Clashoo.
 
 Package: dae
@@ -90,8 +90,8 @@ URL: http://dns2socks.sourceforge.net/
 Architecture: x86_64
 Installed-Size: 40960
 Filename: dns2socks_2.1-r3_x86_64.ipk
-Size: 11133
-SHA256sum: ed53d4cb088377c9d238bd807e0186110f5e9a55e7ca262072ed1a2b5a1d7ad9
+Size: 11131
+SHA256sum: 4b5bd9f5f8fec5131e935ac7bd752b5da09fc6160b0d5c772bae4db27efbd50c
 Description:  This is a command line utility to resolve DNS requests via
  a SOCKS tunnel like Tor or a HTTP proxy.
 
@@ -276,8 +276,8 @@ Section: luci
 Architecture: all
 Installed-Size: 972800
 Filename: luci-app-clashoo_1.32.1-r1_all.ipk
-Size: 406219
-SHA256sum: 92ed39dcdfeb496c41f6da63ab8deff7df7b7f1a4971c61143ebfeca950735b4
+Size: 406241
+SHA256sum: 63f80ec4efc0acd840c468c405a38f3fba7e9069ed14492a5338327f8cfff796
 Description:  LuCI web interface for Clashoo
 
 Package: luci-app-dae
@@ -446,8 +446,8 @@ URL: https://github.com/openwrt/luci
 Architecture: all
 Installed-Size: 3297280
 Filename: luci-app-passwall_26.12.1-r1_all.ipk
-Size: 878745
-SHA256sum: b6587434c9f471302b22bfa26af8fbb07280b2e1885a907af787eec42b72dc3e
+Size: 878856
+SHA256sum: 049404ed78a56a0c8a5e2352a98292a58015652233ceb10fd7ac6aa6dd74c21a
 Description:  LuCI support for PassWall
 
 Package: luci-app-pon-status
@@ -652,8 +652,8 @@ Section: luci
 Architecture: all
 Installed-Size: 30720
 Filename: luci-i18n-clashoo-zh-cn_1.32.1-r1_all.ipk
-Size: 12950
-SHA256sum: d723948718303f1cac91eafe84f2836893867a260e1a79537ab3b0d7b914b40b
+Size: 12959
+SHA256sum: 64cfc9b5fa3b9dca439dd59a800d6d9b8815c2ce81ab288248b40df300f44d75
 Description:  luci-app-clashoo - Simplified Chinese (zh-cn)
 
 Package: luci-i18n-dae-zh-cn
@@ -787,8 +787,8 @@ Section: luci
 Architecture: all
 Installed-Size: 51200
 Filename: luci-i18n-passwall-zh-cn_26.12.1_all.ipk
-Size: 17713
-SHA256sum: dc168304657fc9cdf9c19d067d19a9881f31cf12643ec94b58b9a4906f358eb2
+Size: 17752
+SHA256sum: 4794d4bdde4d7d4b071e272c3e9b49f5a92eb8f5f93717f3834c09a0823f6d68
 Description:  Translation for luci-app-passwall - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-passwall2-zh-cn
@@ -1091,8 +1091,8 @@ URL: https://github.com/rofl0r/microsocks
 Architecture: x86_64
 Installed-Size: 30720
 Filename: microsocks_1.0.5-r2_x86_64.ipk
-Size: 6744
-SHA256sum: d115be22290640707859d26ad40aaa25f098c875f4bd7f90113272db1098a9a9
+Size: 6747
+SHA256sum: f4a5f21926225e8347bac7edf04b4f60e9b2ddc90924fd575e82dcc15bdee15e
 Description:  A SOCKS5 service that you can run on your remote boxes to tunnel connections
  through them, if for some reason SSH doesn't cut it for you.
  This version supports forwarding rules.
@@ -1627,8 +1627,8 @@ URL: https://github.com/jlyo/tcping
 Architecture: x86_64
 Installed-Size: 20480
 Filename: tcping_0.3-r1_x86_64.ipk
-Size: 4442
-SHA256sum: e865722c1ce65381352f1a507efb918034ce166016dc525a43953accadea5de8
+Size: 4424
+SHA256sum: 41c030b98d77350e2595dd5f12ba6ca011eefac2fd243f5deca18943889056fc
 Description:  tcping measures the latency of a tcp-connection
 
 Package: ua2f

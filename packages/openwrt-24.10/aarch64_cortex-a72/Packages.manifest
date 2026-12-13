@@ -45,14 +45,14 @@ SourceName: chinadns-ng
 License: AGPL-3.0-only
 LicenseFiles: LICENSE
 Section: net
-SourceDateEpoch: 1797052892
+SourceDateEpoch: 1797163596
 URL: https://github.com/zfl9/chinadns-ng
 Maintainer: sbwml <admin@cooluc.com>
 Architecture: aarch64_cortex-a72
 Installed-Size: 522240
 Filename: chinadns-ng_2025.08.09-r1_aarch64_cortex-a72.ipk
-Size: 269719
-SHA256sum: 280c36d68dbc15e46c489d9f30308d594a4455f8bd334f7c1f353ab803b4a6b1
+Size: 269751
+SHA256sum: ff26b8070d3521e6eb6f58bcea74141a847c8490031cd25b9a558225519e38c9
 Description:  ChinaDNS next generation, refactoring with epoll and ipset.
 
 Package: clashoo
@@ -130,14 +130,14 @@ Source: feeds/base/custom_packages/dns2socks
 SourceName: dns2socks
 License: BSD-3-Clause
 Section: net
-SourceDateEpoch: 1797052892
+SourceDateEpoch: 1797163596
 URL: http://dns2socks.sourceforge.net/
 Maintainer: ghostmaker
 Architecture: aarch64_cortex-a72
 Installed-Size: 71680
 Filename: dns2socks_2.1-r3_aarch64_cortex-a72.ipk
-Size: 11839
-SHA256sum: 0d96de69f68e2f7d58671e0b93c27da8318467ab5e2581da28f1cfb230c64bda
+Size: 11846
+SHA256sum: 157267798c57b35c7c3efc33f21271ab33aa702b5972a3a03fbc8f3c3fcd75c1
 Description:  This is a command line utility to resolve DNS requests via
  a SOCKS tunnel like Tor or a HTTP proxy.
 
@@ -149,14 +149,14 @@ SourceName: dns2tcp
 License: AGPL-3.0-only
 LicenseFiles: LICENSE
 Section: net
-SourceDateEpoch: 1796930362
+SourceDateEpoch: 1797163596
 URL: https://github.com/zfl9/dns2tcp
 Maintainer: Tianling Shen <cnsztl@immortalwrt.org>
 Architecture: aarch64_cortex-a72
 Installed-Size: 71680
 Filename: dns2tcp_1.1.2-r1_aarch64_cortex-a72.ipk
-Size: 11401
-SHA256sum: fda24bc972f61d40cc091840a7b169cdf2a9c3a91406ef2f683ff5c67fc2fa13
+Size: 11405
+SHA256sum: e32f09da4514d11ddcab1e37ed5e128639adb3d0037e37889ae0dc67a0726dfb
 Description:  utility to convert dns query from udp to tcp
 
 Package: flock
@@ -203,14 +203,14 @@ SourceName: geoview
 License: Apache-2.0
 LicenseFiles: LICENSE
 Section: net
-SourceDateEpoch: 1796873587
+SourceDateEpoch: 1797163596
 URL: https://github.com/snowie2000/geoview
 Maintainer: snowie2000
 Architecture: aarch64_cortex-a72
 Installed-Size: 7208960
 Filename: geoview_0.2.9-r1_aarch64_cortex-a72.ipk
-Size: 2753378
-SHA256sum: 13c8d09971ffedd7d1c9a4d965092d6091e42c5c7d7c40952ad19cf1e4696126
+Size: 2755186
+SHA256sum: f65a3d82567fe41d4a33baa985d891bceef14c01228bc32ddb4dd7f8d6039542
 Description:  geoview is a handy tool to extract useful information from geo* files.
 
 Package: hysteria
@@ -240,13 +240,13 @@ Source: feeds/base/custom_packages/ipt2socks
 SourceName: ipt2socks
 License: AGPL-3.0
 Section: net
-SourceDateEpoch: 1796930362
+SourceDateEpoch: 1797163596
 URL: https://github.com/zfl9/ipt2socks
 Architecture: aarch64_cortex-a72
 Installed-Size: 143360
 Filename: ipt2socks_1.1.4-r3_aarch64_cortex-a72.ipk
-Size: 26151
-SHA256sum: 1a368c16070b4e593a89b637e5219a7d6f78bba3cedf14a1684cc281438c4884
+Size: 26144
+SHA256sum: 0aa42bfe3567e40894d47feb75d7083a38d093dbe8ce5a1e6434677e49e8ba4b
 Description:  Utility for converting iptables (redirect/tproxy) to socks5.
 
 Package: lanspeedd-bpf
@@ -288,14 +288,14 @@ Source: feeds/base/custom_packages/lua-neturl
 SourceName: neturl
 License: MIT
 Section: lang
-SourceDateEpoch: 1796930362
+SourceDateEpoch: 1797163596
 URL: https://github.com/golgote/neturl
 Maintainer: Tianling Shen <cnsztl@immortalwrt.org>
 Architecture: all
 Installed-Size: 20480
 Filename: lua-neturl_1.2.1-r1_all.ipk
-Size: 5341
-SHA256sum: eacf15c2ee11ae06af26b0b7a8a9552441c4bbccefb6c9e3fabed3c8275ade8f
+Size: 5335
+SHA256sum: 9bc0ba2fd5da82102c38af4bbb556763dac3bc66e2f316dc82049fa534742647
 Description:  This small Lua library provides a few functions to parse URL with
  querystring and build new URL easily.
 
@@ -496,34 +496,34 @@ Description:  LuCI real-time status and settings page for lanspeedd. Displays pe
  concise plugin, backend and BPF health with only actionable alerts.
 
 Package: luci-app-lucky
-Version: 3.0.0-r6
+Version: 3.0.0-r7
 Depends: libc, lucky, rpcd-mod-file, lua, libubus-lua, libuci-lua, luci-lib-nixio, luci-lib-jsonc, luci-lib-ip
 Source: feeds/base/custom_packages/luci-app-lucky
 SourceName: luci-app-lucky
 Section: luci
-SourceDateEpoch: 1796378869
+SourceDateEpoch: 1797163596
 URL: https://github.com/openwrt/luci
 Maintainer: OpenWrt LuCI community
 Architecture: all
-Installed-Size: 184320
-Filename: luci-app-lucky_3.0.0-r6_all.ipk
-Size: 44595
-SHA256sum: 90c8ae09e14044615193ce496d1561e9aa795b11d328c6883951e36fc407b454
+Installed-Size: 204800
+Filename: luci-app-lucky_3.0.0-r7_all.ipk
+Size: 49958
+SHA256sum: dab61c7d3974c2fab0dd64afe3a75c4fe557b1cc5d62c5ec2eca7d4eac9cfc75
 Description:  Manage the Lucky service and its basic web settings.
 
 Package: luci-app-maofan
-Version: 1.2.0-r1
+Version: 1.3.0-r1
 Depends: libc, luci-base, maofan-data
 Source: feeds/base/custom_packages/packages/luci-app-maofan
 SourceName: luci-app-maofan
 License: Apache-2.0
 Section: luci
-SourceDateEpoch: 1796873587
+SourceDateEpoch: 1797163596
 Architecture: aarch64_cortex-a72
-Installed-Size: 256000
-Filename: luci-app-maofan_1.2.0-r1_aarch64_cortex-a72.ipk
-Size: 63363
-SHA256sum: 1bf930aa1159a95f584f9b5baef48a065c80b5f521b497c67939d105b63755f4
+Installed-Size: 337920
+Filename: luci-app-maofan_1.3.0-r1_aarch64_cortex-a72.ipk
+Size: 82999
+SHA256sum: 9c86ac8d7d4600debecb74061188964d6057413a731bc43a1532f0aefd9e428d
 Description:  Maofan app
 
 Package: luci-app-momo
@@ -559,19 +559,19 @@ SHA256sum: 0164c618dd1becca07e40e1c3053011523d7d23a9929805fda92ad75aaa6909c
 Description:  LuCI Support for mosdns
 
 Package: luci-app-nikki
-Version: 1.26.2-r1
+Version: 1.27.0-r1
 Depends: libc, luci-base, nikki
 Source: feeds/base/custom_packages/luci-app-nikki
 SourceName: luci-app-nikki
 Section: luci
-SourceDateEpoch: 1796810934
+SourceDateEpoch: 1797163596
 URL: https://github.com/openwrt/luci
 Maintainer: OpenWrt LuCI community
 Architecture: all
 Installed-Size: 71680
-Filename: luci-app-nikki_1.26.2-r1_all.ipk
-Size: 11081
-SHA256sum: 6254baaa3da5d454218bdbba93307d8c134a02dafa70b8e5e35b2b91d2feb51d
+Filename: luci-app-nikki_1.27.0-r1_all.ipk
+Size: 11083
+SHA256sum: 8f53c778994a38c712f167e2f023f90552e0e157a2107aef39e14347670ce247
 Description:  LuCI Support for nikki
 
 Package: luci-app-openclash
@@ -595,14 +595,14 @@ Depends: libc, coreutils, coreutils-base64, coreutils-nohup, coreutils-timeout, 
 Source: feeds/base/custom_packages/luci-app-passwall2
 SourceName: luci-app-passwall2
 Section: luci
-SourceDateEpoch: 1796873587
+SourceDateEpoch: 1797163596
 URL: https://github.com/openwrt/luci
 Maintainer: OpenWrt LuCI community
 Architecture: all
 Installed-Size: 1515520
 Filename: luci-app-passwall2_26.12.1-r1_all.ipk
-Size: 385453
-SHA256sum: 17d39281a03141d713a108f4c60fb9846496c486bae6931c0dd885f8d6164e59
+Size: 385838
+SHA256sum: 7d28ac4952afcf9b357f5b42b251cc0fdb21f5ec112956dc138fd824d03ffc73
 Description:  LuCI support for PassWall 2
 
 Package: luci-app-passwall
@@ -611,14 +611,14 @@ Depends: libc, coreutils, coreutils-base64, coreutils-nohup, coreutils-timeout, 
 Source: feeds/base/custom_packages/luci-app-passwall
 SourceName: luci-app-passwall
 Section: luci
-SourceDateEpoch: 1797052892
+SourceDateEpoch: 1797163596
 URL: https://github.com/openwrt/luci
 Maintainer: OpenWrt LuCI community
 Architecture: all
 Installed-Size: 3297280
 Filename: luci-app-passwall_26.12.1-r1_all.ipk
-Size: 878856
-SHA256sum: 049404ed78a56a0c8a5e2352a98292a58015652233ceb10fd7ac6aa6dd74c21a
+Size: 879455
+SHA256sum: a4d22bbdb16187d7498d0f176a1724a1dc7328788867355fc4321cdcfb407f8d
 Description:  LuCI support for PassWall
 
 Package: luci-app-pon-status
@@ -673,19 +673,19 @@ SHA256sum: 6ae2e55208ec81d3232699b07e8f3bc4e476df3ae2801090e00fc7cf9cd5bfbf
 Description:  Provides Luci for smartdns
 
 Package: luci-app-ssr-plus
-Version: 198-r6
+Version: 198-r7
 Depends: libc, libuci-lua, lua, luci-compat, dns2tcp, dnsmasq-full, ip-full, lua-neturl, microsocks, ipt2socks, lyaml, resolveip, curl, nping, coreutils, coreutils-timeout, idn2, 3proxy, xray-core, luci-lua-runtime
 Source: feeds/base/custom_packages/luci-app-ssr-plus
 SourceName: luci-app-ssr-plus
 Section: luci
-SourceDateEpoch: 1796930362
+SourceDateEpoch: 1797163596
 URL: https://github.com/openwrt/luci
 Maintainer: OpenWrt LuCI community
 Architecture: all
 Installed-Size: 2590720
-Filename: luci-app-ssr-plus_198-r6_all.ipk
-Size: 526622
-SHA256sum: cee47a74c3c3a612716fd588c42e27785dd2bcdcfcf1d4c12f4865f9b1feb77d
+Filename: luci-app-ssr-plus_198-r7_all.ipk
+Size: 528532
+SHA256sum: 06a12c0c8c36f63723ecb5daa06d9c5f8c78d41b9a217878ae7c6a9dad96e308
 Description:  LuCI support for SSR-Plus (Multi-protocol Proxy)
 
 Package: luci-app-ua2f
@@ -1003,17 +1003,17 @@ SHA256sum: c38a096a8c08b3414100b2c174e73ebb8ea6ac4c47886844eabf473640b58443
 Description:  Translation for luci-app-kucat-config - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-lucky-zh-cn
-Version: 26.338.36469~fd9ef2d
+Version: 26.347.43596~34427cd
 Depends: libc, luci-app-lucky
 Source: feeds/base/custom_packages/luci-app-lucky
 SourceName: luci-app-lucky
 Section: luci
-SourceDateEpoch: 1796378869
+SourceDateEpoch: 1797163596
 Architecture: all
 Installed-Size: 20480
-Filename: luci-i18n-lucky-zh-cn_26.338.36469~fd9ef2d_all.ipk
-Size: 6171
-SHA256sum: 278d72ea589a9ca03a32d46c1fe5f55f333520d7185049ce873fceb5cae189ad
+Filename: luci-i18n-lucky-zh-cn_26.347.43596~34427cd_all.ipk
+Size: 6576
+SHA256sum: c4357fb28306af6a10148bdd49158deb731e9522087f95c1302a08f273d7a0ad
 Description:  Translation for luci-app-lucky - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-momo-zh-cn
@@ -1046,17 +1046,17 @@ SHA256sum: fa97d3974258c13d69899b07da4ddf420497d23fb230fa16e687b49681f765da
 Description:  Translation for luci-app-mosdns - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-nikki-zh-cn
-Version: 26.343.36534~2ede5ca
+Version: 26.347.43596~34427cd
 Depends: libc, luci-app-nikki
 Source: feeds/base/custom_packages/luci-app-nikki
 SourceName: luci-app-nikki
 Section: luci
-SourceDateEpoch: 1796810934
+SourceDateEpoch: 1797163596
 Architecture: all
 Installed-Size: 20480
-Filename: luci-i18n-nikki-zh-cn_26.343.36534~2ede5ca_all.ipk
+Filename: luci-i18n-nikki-zh-cn_26.347.43596~34427cd_all.ipk
 Size: 5327
-SHA256sum: ea4078a6da2e0badfa1be03ffbae90222c0b32b96626d83f038b7b0ba60be2ce
+SHA256sum: 7ac4c1db3561807d0de965482037f522771df5ab23d980821c32bb3811c23ebb
 Description:  Translation for luci-app-nikki - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-passwall-zh-cn
@@ -1065,12 +1065,12 @@ Depends: libc, luci-app-passwall
 Source: feeds/base/custom_packages/luci-app-passwall
 SourceName: luci-app-passwall
 Section: luci
-SourceDateEpoch: 1797052892
+SourceDateEpoch: 1797163596
 Architecture: all
 Installed-Size: 51200
 Filename: luci-i18n-passwall-zh-cn_26.12.1_all.ipk
-Size: 17752
-SHA256sum: 4794d4bdde4d7d4b071e272c3e9b49f5a92eb8f5f93717f3834c09a0823f6d68
+Size: 17754
+SHA256sum: 5dcc984f391afb80c29eca00b5682da1d5e5d280e3aafc17464a68f128b2ab6f
 Description:  Translation for luci-app-passwall - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-passwall2-zh-cn
@@ -1079,12 +1079,12 @@ Depends: libc, luci-app-passwall2
 Source: feeds/base/custom_packages/luci-app-passwall2
 SourceName: luci-app-passwall2
 Section: luci
-SourceDateEpoch: 1796873587
+SourceDateEpoch: 1797163596
 Architecture: all
 Installed-Size: 61440
 Filename: luci-i18n-passwall2-zh-cn_26.12.1_all.ipk
-Size: 21851
-SHA256sum: f7df3386caef046a572a573035380ee38c1687d895c3e35ee844e8f0663891f7
+Size: 21899
+SHA256sum: 72da5ff52a6c343ad0982aabf3ed41cd252b035e56df70f18919d6a567302a93
 Description:  Translation for luci-app-passwall2 - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-quickfile-zh-cn
@@ -1120,17 +1120,17 @@ SHA256sum: a38bb7c3f995e4b8a39e51b201e11ea0918479550731c7197da229aa78ec4f0d
 Description:  Translation for luci-app-smartdns - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-ssr-plus-zh-cn
-Version: 26.344.69562~82cefc1
+Version: 26.347.43596~34427cd
 Depends: libc, luci-app-ssr-plus
 Source: feeds/base/custom_packages/luci-app-ssr-plus
 SourceName: luci-app-ssr-plus
 Section: luci
-SourceDateEpoch: 1796930362
+SourceDateEpoch: 1797163596
 Architecture: all
 Installed-Size: 40960
-Filename: luci-i18n-ssr-plus-zh-cn_26.344.69562~82cefc1_all.ipk
-Size: 15140
-SHA256sum: 83482d014e8c2538b85a3e464cbb1522b3a63a7d540ae74242a46f42b516467d
+Filename: luci-i18n-ssr-plus-zh-cn_26.347.43596~34427cd_all.ipk
+Size: 15425
+SHA256sum: 78800034f4fe2e4706007a0b8f443fde9844a300384542f5ba69434c1818ddf7
 Description:  Translation for luci-app-ssr-plus - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-ua2f-zh-cn
@@ -1242,14 +1242,14 @@ Source: feeds/base/custom_packages/luci-theme-design
 SourceName: luci-theme-design
 License: Apache-2.0
 Section: luci
-SourceDateEpoch: 1796810934
+SourceDateEpoch: 1797163596
 URL: https://github.com/openwrt/luci
 Maintainer: OpenWrt LuCI community
 Architecture: all
 Installed-Size: 645120
 Filename: luci-theme-design_7.1-r20261209_all.ipk
-Size: 316496
-SHA256sum: c5dc4cdf2112743e72a3364f07017edbeff014981e7d7786025facd8f5b77b3e
+Size: 316545
+SHA256sum: 11e8d8270d2981857a9833e0bbce175c299b04a461acd6a6d875a557f309f807
 Description:  Design Theme
 
 Package: luci-theme-fluent-lite
@@ -1337,18 +1337,18 @@ SHA256sum: a11098b89ba84edc7ba2f52e087a0f9a4f3565c72bf6a8b17eb092aca6003cbd
 Description:  Kucat Theme by sirpdboy
 
 Package: luci-theme-maofan
-Version: 1.2.0-r1
+Version: 1.3.0-r1
 Depends: libc, luci-base
 Source: feeds/base/custom_packages/packages/luci-theme-maofan
 SourceName: luci-theme-maofan
 License: Apache-2.0
 Section: luci
-SourceDateEpoch: 1796873587
+SourceDateEpoch: 1797163596
 Architecture: aarch64_cortex-a72
 Installed-Size: 174080
-Filename: luci-theme-maofan_1.2.0-r1_aarch64_cortex-a72.ipk
-Size: 37650
-SHA256sum: 6a8e6310e276c74c6e653fb1a7f476b7acdcef0fed9e12a4c5dd133fde73790a
+Filename: luci-theme-maofan_1.3.0-r1_aarch64_cortex-a72.ipk
+Size: 37661
+SHA256sum: fa62261f311e2edce23f5064a95fe24bdf3acb9794854795aaa54e3ab36389b3
 Description:  Maofan theme
 
 Package: luci-theme-material3
@@ -1403,53 +1403,53 @@ SHA256sum: af1a81b02c37d41c5a97ad7f56139ffcd80b70e755a8b901155c155561d0727d
 Description:  TP-Link Classic Theme
 
 Package: lucky
-Version: 3.5.0-r7
+Version: 3.5.0-r8
 Depends: libc
 Source: feeds/base/custom_packages/lucky
 SourceName: lucky
 License: MIT
 LicenseFiles: LICENSE
 Section: net
-SourceDateEpoch: 1796378869
+SourceDateEpoch: 1797163596
 URL: https://github.com/gdy666/lucky
 Maintainer: GDY666 <gdy666@foxmail.com>
 Architecture: aarch64_cortex-a72
 Installed-Size: 14336000
-Filename: lucky_3.5.0-r7_aarch64_cortex-a72.ipk
-Size: 14318818
-SHA256sum: ba94b07a4bf673f75853773be8d8041279f5d4a3419b0a50bd9128894c967ba8
+Filename: lucky_3.5.0-r8_aarch64_cortex-a72.ipk
+Size: 14320922
+SHA256sum: a625903417926eaf6fc3467cc5040ee238daea745c388d5b40ece01a3b3f095e
 Description:  Lucky provides IPv4/IPv6 port forwarding, DDNS, Wake-on-LAN,
  reverse proxy, ACME automation and related network services.
 
 Package: maofan-data
-Version: 1.2.0-r1
+Version: 1.3.0-r1
 Depends: libc, ucode, ucode-mod-fs, ucode-mod-ubus, ucode-mod-uci, rpcd
 Source: feeds/base/custom_packages/packages/maofan-data
 SourceName: maofan-data
 License: Apache-2.0
 Section: luci
-SourceDateEpoch: 1796873587
+SourceDateEpoch: 1797163596
 Architecture: aarch64_cortex-a72
-Installed-Size: 184320
-Filename: maofan-data_1.2.0-r1_aarch64_cortex-a72.ipk
-Size: 50528
-SHA256sum: ca6e68b7eb94a092b302e6cdc4e99f3a9f0c5075ffc7bcfc68154e623513b665
+Installed-Size: 235520
+Filename: maofan-data_1.3.0-r1_aarch64_cortex-a72.ipk
+Size: 64123
+SHA256sum: 10e79a3c8d07e8b34bed0d7bcb02b8dab9cec6418993f26f4886062410984e2f
 Description:  MaoFan OpenWrt telemetry collector & backend
 
 Package: maofan-stun
-Version: 1.2.0-r1
+Version: 1.3.0-r1
 Depends: libc
 Source: feeds/base/custom_packages/packages/maofan-stun
 SourceName: maofan-stun
 License: Apache-2.0
 Section: net
-SourceDateEpoch: 1796873587
+SourceDateEpoch: 1797163596
 URL: https://github.com/huladabang/luci-theme-maofan
 Architecture: aarch64_cortex-a72
 Installed-Size: 71680
-Filename: maofan-stun_1.2.0-r1_aarch64_cortex-a72.ipk
-Size: 7243
-SHA256sum: 9c1ef17aa32c3901b6aa79e96740695cdab743e4b3629097b38ce3cab14eca6b
+Filename: maofan-stun_1.3.0-r1_aarch64_cortex-a72.ipk
+Size: 7233
+SHA256sum: 63a7db6d5f3e6c9f912eb64ec77a5be975c60ad1ee142488f7c8b5d5ef2811eb
 Description:  Lightweight standalone C RFC 5780 dual-socket STUN NAT classifier
  used by MaoFan OpenWrt dashboard (luci-app-maofan / maofan-data).
 
@@ -1461,20 +1461,20 @@ SourceName: microsocks
 License: MIT
 LicenseFiles: COPYING
 Section: net
-SourceDateEpoch: 1797052892
+SourceDateEpoch: 1797163596
 URL: https://github.com/rofl0r/microsocks
 Maintainer: lean
 Architecture: aarch64_cortex-a72
 Installed-Size: 71680
 Filename: microsocks_1.0.5-r2_aarch64_cortex-a72.ipk
-Size: 7213
-SHA256sum: f4d990ad106b8d941be055223644e569e8cce203663cff946d948364b35ff870
+Size: 7199
+SHA256sum: 8ea2a725b2b71730635ae53ca8047f76ff6ac77e0b76fb024e241fd941caa0c2
 Description:  A SOCKS5 service that you can run on your remote boxes to tunnel connections
  through them, if for some reason SSH doesn't cut it for you.
  This version supports forwarding rules.
 
 Package: mihomo-alpha
-Version: 2026.12.05
+Version: 2026.12.12
 Depends: libc, ca-bundle, ip-full, kmod-inet-diag, kmod-tun
 Conflicts: mihomo-meta
 Provides: mihomo
@@ -1483,18 +1483,18 @@ Source: feeds/base/custom_packages/mihomo-alpha
 SourceName: mihomo-alpha
 License: GPL3.0+
 Section: net
-SourceDateEpoch: 1796810934
+SourceDateEpoch: 1797163596
 URL: https://wiki.metacubex.one
 Maintainer: Joseph Mory <morytyann@gmail.com>
 Architecture: aarch64_cortex-a72
 Installed-Size: 57180160
-Filename: mihomo-alpha_2026.12.05_aarch64_cortex-a72.ipk
-Size: 20560272
-SHA256sum: 8e08b3615a5aa9e011c936e20f6577d28fe99bab07bae80fd95223bd60edf1b5
+Filename: mihomo-alpha_2026.12.12_aarch64_cortex-a72.ipk
+Size: 20567146
+SHA256sum: 449c686cfe2d7257de0072cef6ce0baf774e510f82e746dda587c561cd9b7e09
 Description:  A rule based proxy in Go.
 
 Package: mihomo-meta
-Version: 1.19.34
+Version: 1.19.35
 Depends: libc, ca-bundle, ip-full, kmod-inet-diag, kmod-tun
 Conflicts: mihomo-alpha
 Provides: mihomo
@@ -1503,14 +1503,14 @@ Source: feeds/base/custom_packages/mihomo-meta
 SourceName: mihomo-meta
 License: GPL3.0+
 Section: net
-SourceDateEpoch: 1794463890
+SourceDateEpoch: 1797163596
 URL: https://wiki.metacubex.one
 Maintainer: Joseph Mory <morytyann@gmail.com>
 Architecture: aarch64_cortex-a72
-Installed-Size: 57108480
-Filename: mihomo-meta_1.19.34_aarch64_cortex-a72.ipk
-Size: 20549135
-SHA256sum: 560058dba6dffbc60d889d90a4492b692c627e92bf6052bdcaa4151cb797b979
+Installed-Size: 57180160
+Filename: mihomo-meta_1.19.35_aarch64_cortex-a72.ipk
+Size: 20566877
+SHA256sum: 81a1780d01e715bd1e4522079f82737cecbb23597ef57f9a9ccaa6e850f1382f
 Description:  A rule based proxy in Go.
 
 Package: momo
@@ -1568,292 +1568,292 @@ Description:  NaïveProxy uses Chrome's network stack to camouflage traffic with
  ensures best practices in performance and security.
 
 Package: nginx-full
-Version: 1.30.3-r1
+Version: 1.30.9-r1
 Depends: nginx-ssl-util (>=1.5-r1), libc, libopenssl3, libpcre2, libpthread, libxml2-16, nginx-ssl-util, zlib, libzstd
 Provides: nginx
 Source: feeds/base/custom_packages/feeds_packages_net_nginx
 SourceName: nginx
 License: 2-clause BSD-like license
 Section: net
-SourceDateEpoch: 1792953961
+SourceDateEpoch: 1797163596
 URL: https://nginx.org/
 CPE-ID: cpe:/a:f5:nginx_open_source
 Maintainer: Thomas Heil <heil@terminal-consulting.de> Christian Marangi <ansuelsmth@gmail.com>
 Architecture: aarch64_cortex-a72
 Installed-Size: 1116160
-Filename: nginx-full_1.30.3-r1_aarch64_cortex-a72.ipk
-Size: 473702
-SHA256sum: dd7dbc77bc35ec3f74bba2e64ded9519842fbd830f47dfba560503b545d0437a
+Filename: nginx-full_1.30.9-r1_aarch64_cortex-a72.ipk
+Size: 475904
+SHA256sum: 030fee5a8896103b2294ad1d677b0f94bf62e9df715ef706f2506aace01767dc
 Description:  nginx is an HTTP and reverse proxy server, as well as a mail proxy server, written by Igor Sysoev. This variant is compiled with ALL config selected.
 
 Package: nginx-mod-brotli
-Version: 1.30.3-r1
+Version: 1.30.9-r1
 Depends: libc, nginx
 Source: feeds/base/custom_packages/feeds_packages_net_nginx
 SourceName: nginx
 License: 2-clause BSD-like license
 Section: net
-SourceDateEpoch: 1792953961
+SourceDateEpoch: 1797163596
 URL: https://nginx.org/
 CPE-ID: cpe:/a:f5:nginx_open_source
 Maintainer: Thomas Heil <heil@terminal-consulting.de> Christian Marangi <ansuelsmth@gmail.com>
 Architecture: aarch64_cortex-a72
 Installed-Size: 737280
-Filename: nginx-mod-brotli_1.30.3-r1_aarch64_cortex-a72.ipk
-Size: 295103
-SHA256sum: b98e651b11e1f06f2cb44738646a8fb51728fba13a90db56eddaddae9e62b313
+Filename: nginx-mod-brotli_1.30.9-r1_aarch64_cortex-a72.ipk
+Size: 295111
+SHA256sum: dbc95c54345ffb86ba3e5eee224e773f4b6d6c01b917f9a650e1b00c5362e197
 Description:  Add support for brotli compression module.
 
 Package: nginx-mod-dav-ext
-Version: 1.30.3-r1
+Version: 1.30.9-r1
 Depends: libc, nginx, libxml2-16
 Source: feeds/base/custom_packages/feeds_packages_net_nginx
 SourceName: nginx
 License: 2-clause BSD-like license
 Section: net
-SourceDateEpoch: 1792953961
+SourceDateEpoch: 1797163596
 URL: https://nginx.org/
 CPE-ID: cpe:/a:f5:nginx_open_source
 Maintainer: Thomas Heil <heil@terminal-consulting.de> Christian Marangi <ansuelsmth@gmail.com>
 Architecture: aarch64_cortex-a72
 Installed-Size: 81920
-Filename: nginx-mod-dav-ext_1.30.3-r1_aarch64_cortex-a72.ipk
-Size: 11148
-SHA256sum: 5cba43978c9f9419b81f9950173a3d1d54c970756b6b3d01f7e87b1dd00750f1
+Filename: nginx-mod-dav-ext_1.30.9-r1_aarch64_cortex-a72.ipk
+Size: 11159
+SHA256sum: 83f4ea39a3edafc9c056d24ab2bc50f1fdf7cd058e30a08cd9d25c3bd24568c9
 Description:  Enable the WebDAV methods PROPFIND OPTIONS LOCK UNLOCK.
 
 Package: nginx-mod-geoip2
-Version: 1.30.3-r1
+Version: 1.30.9-r1
 Depends: libc, nginx, nginx-mod-stream, libmaxminddb
 Source: feeds/base/custom_packages/feeds_packages_net_nginx
 SourceName: nginx
 License: 2-clause BSD-like license
 Section: net
-SourceDateEpoch: 1792953961
+SourceDateEpoch: 1797163596
 URL: https://nginx.org/
 CPE-ID: cpe:/a:f5:nginx_open_source
 Maintainer: Thomas Heil <heil@terminal-consulting.de> Christian Marangi <ansuelsmth@gmail.com>
 Architecture: aarch64_cortex-a72
 Installed-Size: 143360
-Filename: nginx-mod-geoip2_1.30.3-r1_aarch64_cortex-a72.ipk
-Size: 10813
-SHA256sum: 1f74566b22249f3d5f0c18d1f9e690c70642c72fa635c25467d352ae2aa69bca
+Filename: nginx-mod-geoip2_1.30.9-r1_aarch64_cortex-a72.ipk
+Size: 10797
+SHA256sum: 3c3e245d90f59ac719fb02b8113d7801390e7e6fb123b6660aa3d54def1a3bb6
 Description:  Enable MaxMind GeoIP2 module.
 
 Package: nginx-mod-headers-more
-Version: 1.30.3-r1
+Version: 1.30.9-r1
 Depends: libc, nginx
 Source: feeds/base/custom_packages/feeds_packages_net_nginx
 SourceName: nginx
 License: 2-clause BSD-like license
 Section: net
-SourceDateEpoch: 1792953961
+SourceDateEpoch: 1797163596
 URL: https://nginx.org/
 CPE-ID: cpe:/a:f5:nginx_open_source
 Maintainer: Thomas Heil <heil@terminal-consulting.de> Christian Marangi <ansuelsmth@gmail.com>
 Architecture: aarch64_cortex-a72
 Installed-Size: 81920
-Filename: nginx-mod-headers-more_1.30.3-r1_aarch64_cortex-a72.ipk
-Size: 9863
-SHA256sum: 66cf4e8e96a2d89f6e0972ebcd7427314d7efa3a5111d982dcf0d16da58a751c
+Filename: nginx-mod-headers-more_1.30.9-r1_aarch64_cortex-a72.ipk
+Size: 9860
+SHA256sum: 512045713a3376942f4abb70ba8962e343b236b2d126bebac6fbebbd1f481174
 Description:  Set and clear input and output headers...more than "add"!
 
 Package: nginx-mod-lua-resty-core
-Version: 1.30.3-r1
+Version: 1.30.9-r1
 Depends: libc, nginx-mod-lua-resty-lrucache
 Source: feeds/base/custom_packages/feeds_packages_net_nginx
 SourceName: nginx
 License: 2-clause BSD-like license
 Section: net
-SourceDateEpoch: 1792953961
+SourceDateEpoch: 1797163596
 URL: https://nginx.org/
 CPE-ID: cpe:/a:f5:nginx_open_source
 Maintainer: Thomas Heil <heil@terminal-consulting.de> Christian Marangi <ansuelsmth@gmail.com>
 Architecture: aarch64_cortex-a72
 Installed-Size: 245760
-Filename: nginx-mod-lua-resty-core_1.30.3-r1_aarch64_cortex-a72.ipk
-Size: 35731
-SHA256sum: b9c9764645d324c93400e3fdcbc56be60707bbf893126211eb5c2dffc5f47351
+Filename: nginx-mod-lua-resty-core_1.30.9-r1_aarch64_cortex-a72.ipk
+Size: 35727
+SHA256sum: bce5ec6612213d8ba775f262eee3e373d86497cb16dddb7f0e922e29f93abb6a
 Description:  Nginx Lua OpenResty core module
 
 Package: nginx-mod-lua-resty-lrucache
-Version: 1.30.3-r1
+Version: 1.30.9-r1
 Depends: libc, luajit2
 Source: feeds/base/custom_packages/feeds_packages_net_nginx
 SourceName: nginx
 License: 2-clause BSD-like license
 Section: net
-SourceDateEpoch: 1792953961
+SourceDateEpoch: 1797163596
 URL: https://nginx.org/
 CPE-ID: cpe:/a:f5:nginx_open_source
 Maintainer: Thomas Heil <heil@terminal-consulting.de> Christian Marangi <ansuelsmth@gmail.com>
 Architecture: aarch64_cortex-a72
 Installed-Size: 40960
-Filename: nginx-mod-lua-resty-lrucache_1.30.3-r1_aarch64_cortex-a72.ipk
-Size: 8480
-SHA256sum: 57211aee1ea705716f54bf448d6528b9b0ffb922297d982a39c173da10e0c022
+Filename: nginx-mod-lua-resty-lrucache_1.30.9-r1_aarch64_cortex-a72.ipk
+Size: 8479
+SHA256sum: 2d086679230e922b8b8c87a3427e962d416b4f66df55e8acd9d8098d2b658e74
 Description:  Nginx Lua OpenResty lrucache module
 
 Package: nginx-mod-lua
-Version: 1.30.3-r1
+Version: 1.30.9-r1
 Depends: libc, nginx, nginx-mod-lua-resty-core
 Source: feeds/base/custom_packages/feeds_packages_net_nginx
 SourceName: nginx
 License: 2-clause BSD-like license
 Section: net
-SourceDateEpoch: 1792953961
+SourceDateEpoch: 1797163596
 URL: https://nginx.org/
 CPE-ID: cpe:/a:f5:nginx_open_source
 Maintainer: Thomas Heil <heil@terminal-consulting.de> Christian Marangi <ansuelsmth@gmail.com>
 Architecture: aarch64_cortex-a72
 Installed-Size: 409600
-Filename: nginx-mod-lua_1.30.3-r1_aarch64_cortex-a72.ipk
-Size: 139561
-SHA256sum: 0080a440d7545165f702e2d517d79a978262e66c2761070f86b05ecee1547160
+Filename: nginx-mod-lua_1.30.9-r1_aarch64_cortex-a72.ipk
+Size: 139543
+SHA256sum: 9dd85ae28abfe7d21f50fa51092d7aab4a9da416bd1a7bb9796108bf7efd7908
 Description:  Enable Lua module (luajit2 based, OpenResty patches)
 
 Package: nginx-mod-luci
-Version: 1.30.3-r1
+Version: 1.30.9-r1
 Depends: libc, nginx, uwsgi, uwsgi-luci-support, nginx-mod-ubus
 Source: feeds/base/custom_packages/feeds_packages_net_nginx
 SourceName: nginx
 License: 2-clause BSD-like license
 Section: net
-SourceDateEpoch: 1792953961
+SourceDateEpoch: 1797163596
 URL: http://nginx.org/
 CPE-ID: cpe:/a:f5:nginx_open_source
 Maintainer: Thomas Heil <heil@terminal-consulting.de> Christian Marangi <ansuelsmth@gmail.com>
 Architecture: aarch64_cortex-a72
 Installed-Size: 10240
-Filename: nginx-mod-luci_1.30.3-r1_aarch64_cortex-a72.ipk
-Size: 1868
-SHA256sum: 2e9fb40fcc6a4ea5a0baca84baef765fec4c4690b2e340f438e1eb1f457f48fb
+Filename: nginx-mod-luci_1.30.9-r1_aarch64_cortex-a72.ipk
+Size: 1864
+SHA256sum: 2b2c4cf2e1ac22f61e4c7f4dfc0b32d7e25ade70ac24851a2d275edda94ab5a2
 Description:  Support file for LuCI in nginx. Include custom nginx configuration, autostart script for uwsgi.
 
 Package: nginx-mod-naxsi
-Version: 1.30.3-r1
+Version: 1.30.9-r1
 Depends: libc, nginx
 Source: feeds/base/custom_packages/feeds_packages_net_nginx
 SourceName: nginx
 License: 2-clause BSD-like license
 Section: net
-SourceDateEpoch: 1792953961
+SourceDateEpoch: 1797163596
 URL: https://nginx.org/
 CPE-ID: cpe:/a:f5:nginx_open_source
 Maintainer: Thomas Heil <heil@terminal-consulting.de> Christian Marangi <ansuelsmth@gmail.com>
 Architecture: aarch64_cortex-a72
 Installed-Size: 614400
-Filename: nginx-mod-naxsi_1.30.3-r1_aarch64_cortex-a72.ipk
-Size: 94066
-SHA256sum: 6f4cec9b12c405faa9e0532b976f5230c0d6919c76832b3f8e8841a1e4ba0370
+Filename: nginx-mod-naxsi_1.30.9-r1_aarch64_cortex-a72.ipk
+Size: 94133
+SHA256sum: 97b4a8718fec0b5c225ec3da3dd0125258f41191364367fc7aee0d03f35de5bc
 Description:  Enable NAXSI module.
 
 Package: nginx-mod-njs
-Version: 1.30.3-r1
+Version: 1.30.9-r1
 Depends: libc, nginx, zlib, libxml2-16, libxslt, libpcre2
 Source: feeds/base/custom_packages/feeds_packages_net_nginx
 SourceName: nginx
 License: 2-clause BSD-like license
 Section: net
-SourceDateEpoch: 1792953961
+SourceDateEpoch: 1797163596
 URL: https://nginx.org/
 CPE-ID: cpe:/a:f5:nginx_open_source
 Maintainer: Thomas Heil <heil@terminal-consulting.de> Christian Marangi <ansuelsmth@gmail.com>
 Architecture: aarch64_cortex-a72
 Installed-Size: 931840
-Filename: nginx-mod-njs_1.30.3-r1_aarch64_cortex-a72.ipk
-Size: 328958
-SHA256sum: acafcd7411a587ec4c5ea5863a0b6c6fec0aaefbad521e47a5db4f39dfbd2a8e
+Filename: nginx-mod-njs_1.30.9-r1_aarch64_cortex-a72.ipk
+Size: 328981
+SHA256sum: b7c522f961dab4aef110e78a8cde229d6e4d614fca23baf1ce202a7c81ba0c78
 Description:  Enable NJS module.
 
 Package: nginx-mod-rtmp
-Version: 1.30.3-r1
+Version: 1.30.9-r1
 Depends: libc, nginx
 Source: feeds/base/custom_packages/feeds_packages_net_nginx
 SourceName: nginx
 License: 2-clause BSD-like license
 Section: net
-SourceDateEpoch: 1792953961
+SourceDateEpoch: 1797163596
 URL: https://nginx.org/
 CPE-ID: cpe:/a:f5:nginx_open_source
 Maintainer: Thomas Heil <heil@terminal-consulting.de> Christian Marangi <ansuelsmth@gmail.com>
 Architecture: aarch64_cortex-a72
 Installed-Size: 368640
-Filename: nginx-mod-rtmp_1.30.3-r1_aarch64_cortex-a72.ipk
-Size: 117272
-SHA256sum: 869766f24457099be8cc22ecf951e3fedfd21d6bb52734e840dbb9e018f28b9e
+Filename: nginx-mod-rtmp_1.30.9-r1_aarch64_cortex-a72.ipk
+Size: 117234
+SHA256sum: 7333baedc74afab4939200becabd8488e6c712f6ebb7223e054e366413141b5e
 Description:  Add support for NGINX-based Media Streaming Server module. DASH enhanced
 
 Package: nginx-mod-stream
-Version: 1.30.3-r1
+Version: 1.30.9-r1
 Depends: libc, nginx
 Source: feeds/base/custom_packages/feeds_packages_net_nginx
 SourceName: nginx
 License: 2-clause BSD-like license
 Section: net
-SourceDateEpoch: 1792953961
+SourceDateEpoch: 1797163596
 URL: https://nginx.org/
 CPE-ID: cpe:/a:f5:nginx_open_source
 Maintainer: Thomas Heil <heil@terminal-consulting.de> Christian Marangi <ansuelsmth@gmail.com>
 Architecture: aarch64_cortex-a72
 Installed-Size: 225280
-Filename: nginx-mod-stream_1.30.3-r1_aarch64_cortex-a72.ipk
-Size: 70854
-SHA256sum: 50570468e1f4f3dc488ad9cf7ef82a13152adefb8a8487f0100cf5ce4297d8d7
+Filename: nginx-mod-stream_1.30.9-r1_aarch64_cortex-a72.ipk
+Size: 71412
+SHA256sum: 04f729ea0cbaefe49fd0ebf29256513e86d45576c9525293a675648a5cb8c809
 Description:  Add support for NGINX request streaming.
 
 Package: nginx-mod-ts
-Version: 1.30.3-r1
+Version: 1.30.9-r1
 Depends: libc, nginx
 Source: feeds/base/custom_packages/feeds_packages_net_nginx
 SourceName: nginx
 License: 2-clause BSD-like license
 Section: net
-SourceDateEpoch: 1792953961
+SourceDateEpoch: 1797163596
 URL: https://nginx.org/
 CPE-ID: cpe:/a:f5:nginx_open_source
 Maintainer: Thomas Heil <heil@terminal-consulting.de> Christian Marangi <ansuelsmth@gmail.com>
 Architecture: aarch64_cortex-a72
 Installed-Size: 81920
-Filename: nginx-mod-ts_1.30.3-r1_aarch64_cortex-a72.ipk
-Size: 22451
-SHA256sum: ea777d714af21cc476c71c889cc7e04b469d3c5a556154a312fd1917467ec97c
+Filename: nginx-mod-ts_1.30.9-r1_aarch64_cortex-a72.ipk
+Size: 22448
+SHA256sum: bf2729a0a59c0693a5d4537a2f1073967611623f92b8f5b8cfdf7e758cc95a1f
 Description:  Add support for MPEG-TS Live Module module.
 
 Package: nginx-mod-ubus
-Version: 1.30.3-r1
+Version: 1.30.9-r1
 Depends: libc, nginx, libubus20250102, libjson-c5, libblobmsg-json20240329
 Source: feeds/base/custom_packages/feeds_packages_net_nginx
 SourceName: nginx
 License: 2-clause BSD-like license
 Section: net
-SourceDateEpoch: 1792953961
+SourceDateEpoch: 1797163596
 URL: https://nginx.org/
 CPE-ID: cpe:/a:f5:nginx_open_source
 Maintainer: Thomas Heil <heil@terminal-consulting.de> Christian Marangi <ansuelsmth@gmail.com>
 Architecture: aarch64_cortex-a72
 Installed-Size: 81920
-Filename: nginx-mod-ubus_1.30.3-r1_aarch64_cortex-a72.ipk
-Size: 9599
-SHA256sum: 144207d45ebb1d7a6405fad940af61a4ad8c9c619e56f5dc2b22436b88cfcf9e
+Filename: nginx-mod-ubus_1.30.9-r1_aarch64_cortex-a72.ipk
+Size: 9613
+SHA256sum: 5a816e8e7afbd089c5badf0d2cbe31bacb485f259a468df0eb2b4a35a63be9c3
 Description:  Enable UBUS api support directly from the server.
 
 Package: nginx-mod-zstd
-Version: 1.30.3-r1
+Version: 1.30.9-r1
 Depends: libc, nginx, libzstd
 Source: feeds/base/custom_packages/feeds_packages_net_nginx
 SourceName: nginx
 License: 2-clause BSD-like license
 Section: net
-SourceDateEpoch: 1792953961
+SourceDateEpoch: 1797163596
 URL: https://nginx.org/
 CPE-ID: cpe:/a:f5:nginx_open_source
 Maintainer: Thomas Heil <heil@terminal-consulting.de> Christian Marangi <ansuelsmth@gmail.com>
 Architecture: aarch64_cortex-a72
 Installed-Size: 143360
-Filename: nginx-mod-zstd_1.30.3-r1_aarch64_cortex-a72.ipk
-Size: 10176
-SHA256sum: 5eeea7a42784315b8cfd72799235a0a656fb087f50ee93e82c8349c8a5c349cc
+Filename: nginx-mod-zstd_1.30.9-r1_aarch64_cortex-a72.ipk
+Size: 10178
+SHA256sum: c62e264b2b24d81856bca47ca62d4f072e9e84f7e1043baa7d12c0262d62a758
 Description:  Add support for zstd compression module.
 
 Package: nginx-ssl-util-nopcre
@@ -1893,7 +1893,7 @@ Description:  Utility that builds dynamically LAN listen directives for Nginx.
  corresponding (self-signed) certificates. It uses the PCRE library for performance.
 
 Package: nginx-ssl
-Version: 1.30.3-r1
+Version: 1.30.9-r1
 Depends: nginx-ssl-util (>=1.5-r1), libc, libopenssl3, libpcre2, libpthread, libxml2-16, nginx-ssl-util, zlib, libzstd
 Conflicts: nginx-full
 Provides: nginx
@@ -1901,32 +1901,32 @@ Source: feeds/base/custom_packages/feeds_packages_net_nginx
 SourceName: nginx
 License: 2-clause BSD-like license
 Section: net
-SourceDateEpoch: 1792953961
+SourceDateEpoch: 1797163596
 URL: https://nginx.org/
 CPE-ID: cpe:/a:f5:nginx_open_source
 Maintainer: Thomas Heil <heil@terminal-consulting.de> Christian Marangi <ansuelsmth@gmail.com>
 Architecture: aarch64_cortex-a72
 Installed-Size: 983040
-Filename: nginx-ssl_1.30.3-r1_aarch64_cortex-a72.ipk
-Size: 406059
-SHA256sum: 7236650aa79deab58f12043f2cf0efc32d529b959b0bbc8f8cd2fc0d3f2c17be
+Filename: nginx-ssl_1.30.9-r1_aarch64_cortex-a72.ipk
+Size: 407403
+SHA256sum: 535fd85480f3c0bf5f624ccca88ba44f60e18f42944c3a12f590b555ed05ac30
 Description:  nginx is an HTTP and reverse proxy server, as well as a mail proxy server, written by Igor Sysoev. This variant is compiled with SSL support enabled. To enable additional module select them in the nginx default configuration menu.
 
 Package: nikki
-Version: 2026.10.10-r1
+Version: 2026.12.12-r1
 Depends: libc, ca-bundle, curl, yq, firewall4, ip-full, kmod-inet-diag, kmod-nft-socket, kmod-nft-tproxy, kmod-tun, kmod-dummy, mihomo
 Source: feeds/base/custom_packages/nikki
 SourceName: nikki
 License: GPL3.0+
 Section: net
-SourceDateEpoch: 1796810934
+SourceDateEpoch: 1797163596
 URL: https://github.com/nikkinikki-org
 Maintainer: Joseph Mory <morytyann@gmail.com>
 Architecture: aarch64_cortex-a72
 Installed-Size: 307200
-Filename: nikki_2026.10.10-r1_aarch64_cortex-a72.ipk
-Size: 53862
-SHA256sum: 9f6bc530af92a793776cb4ea1c7194d78b2fd7cd4a429244c99d9f07641633db
+Filename: nikki_2026.12.12-r1_aarch64_cortex-a72.ipk
+Size: 53867
+SHA256sum: 8d911ac70fc5b6cf90f39da4ded451f87225c8eb20cec92c50748be2cbe6d2b3
 Description:  Transparent Proxy with Mihomo on OpenWrt.
 
 Package: quickfile
@@ -2161,13 +2161,13 @@ SourceName: tcping
 License: GPL-2.0-only
 LicenseFiles: license.txt
 Section: net
-SourceDateEpoch: 1797052892
+SourceDateEpoch: 1797163596
 URL: https://github.com/jlyo/tcping
 Architecture: aarch64_cortex-a72
 Installed-Size: 71680
 Filename: tcping_0.3-r1_aarch64_cortex-a72.ipk
 Size: 4323
-SHA256sum: b19c3d018e4c3bcae3b3ea523f0a106db21977972aa1b8adf218e286e39c398a
+SHA256sum: 73ca8807b47e4965d46c5806fd2f945777ba423ff1a14bed2814167914e89338
 Description:  tcping measures the latency of a tcp-connection
 
 Package: ua2f
@@ -2213,14 +2213,14 @@ SourceName: v2ray-geodata
 License: CC-BY-SA-4.0
 LicenseFiles: LICENSE
 Section: net
-SourceDateEpoch: 1796983214
+SourceDateEpoch: 1797163596
 URL: https://www.v2fly.org
 Maintainer: Tianling Shen <cnsztl@immortalwrt.org>
 Architecture: all
 Installed-Size: 16435200
 Filename: v2ray-geoip_202612100020.1_all.ipk
-Size: 3427780
-SHA256sum: ddd215af0aed70062796d4b4cf1fd3130f2789a52cda8054383c6ad24dec573d
+Size: 3427909
+SHA256sum: a6938006011479fc069b2720c02cc8d41950a1d813120e20c90081c963c9bef9
 Description:  GeoIP List for V2Ray
 
 Package: v2ray-geosite
@@ -2231,14 +2231,14 @@ SourceName: v2ray-geodata
 License: MIT
 LicenseFiles: LICENSE
 Section: net
-SourceDateEpoch: 1796983214
+SourceDateEpoch: 1797163596
 URL: https://www.v2fly.org
 Maintainer: Tianling Shen <cnsztl@immortalwrt.org>
 Architecture: all
 Installed-Size: 11735040
 Filename: v2ray-geosite_202612102204.1_all.ipk
-Size: 3854167
-SHA256sum: 956c5a36f0bccb1befa2dbcffe5a5f2a82a97947cb3d039dab68afdb38acae00
+Size: 3854162
+SHA256sum: 19331c1a78ab9c18646013304c4c7633a2b59457eefdadc662458f1546add58e
 Description:  Geosite List for V2Ray
 
 Package: v2ray-plugin

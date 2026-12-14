@@ -36,21 +36,21 @@ URL: https://github.com/zfl9/chinadns-ng
 Architecture: aarch64_cortex-a53
 Installed-Size: 522240
 Filename: chinadns-ng_2025.08.09-r1_aarch64_cortex-a53.ipk
-Size: 269750
-SHA256sum: 44357f9fd6c6af50eefe783692cd4f27e1027ca42af896e0a747c50375304f57
+Size: 269725
+SHA256sum: d79a838c1230f486558da1e17420f74f6f214a537031334dd9fab5d7b492a19a
 Description:  ChinaDNS next generation, refactoring with epoll and ipset.
 
 Package: clashoo
-Version: 2026.11.29.1.19.34-r1
+Version: 2026.12.14.1.19.35-r1
 Depends: libc, ca-bundle, curl, yq, firewall4, ip-full, coreutils-nohup, coreutils-timeout, kmod-inet-diag, kmod-nft-socket, kmod-nft-tproxy, kmod-tun, kmod-dummy, unzip
 Provides: mihomo, clash-meta
 License: GPL3.0+
 Section: net
 Architecture: aarch64_cortex-a53
 Installed-Size: 58480640
-Filename: clashoo_2026.11.29.1.19.34-r1_aarch64_cortex-a53.ipk
-Size: 21441676
-SHA256sum: 703a82e45ac62478813e8e88b3bb0be3067ed0a2a7ff49b2c02263ffd036755f
+Filename: clashoo_2026.12.14.1.19.35-r1_aarch64_cortex-a53.ipk
+Size: 21454267
+SHA256sum: 2f6262eed38fe1210c7cf9152b7d5f6c7a82f0430b4da99553596ce861d4970c
 Description:  Mihomo proxy core with runtime environment for Clashoo.
 
 Package: cpufreq
@@ -101,8 +101,8 @@ URL: http://dns2socks.sourceforge.net/
 Architecture: aarch64_cortex-a53
 Installed-Size: 71680
 Filename: dns2socks_2.1-r3_aarch64_cortex-a53.ipk
-Size: 11826
-SHA256sum: 16ec2e16efdcae1b47551afa0daef88646789bb2efbc84bfb61fd74f90149f92
+Size: 11822
+SHA256sum: f870650cad3e8c8a234ebf88cd69ccca171305dfbfa400b09976de3a68ee0352
 Description:  This is a command line utility to resolve DNS requests via
  a SOCKS tunnel like Tor or a HTTP proxy.
 
@@ -156,8 +156,8 @@ URL: https://github.com/snowie2000/geoview
 Architecture: aarch64_cortex-a53
 Installed-Size: 7208960
 Filename: geoview_0.2.9-r1_aarch64_cortex-a53.ipk
-Size: 2755061
-SHA256sum: 3d54c9ef846e6f9ec89499c5e11e9f3d8f649d6434798a88a02e27f30b94a8a5
+Size: 2755056
+SHA256sum: b01eba61a4a4ffb46282dea1ea0eb26472063622f96bf75dd759c9e69582cc45
 Description:  geoview is a handy tool to extract useful information from geo* files.
 
 Package: hysteria
@@ -287,8 +287,8 @@ Section: luci
 Architecture: all
 Installed-Size: 972800
 Filename: luci-app-clashoo_1.32.1-r1_all.ipk
-Size: 406241
-SHA256sum: 63f80ec4efc0acd840c468c405a38f3fba7e9069ed14492a5338327f8cfff796
+Size: 406250
+SHA256sum: ddd6de3ee6b41eea3ff356bf317b95f5e52cd587461d5c7cbc91e9d11a4f8c93
 Description:  LuCI web interface for Clashoo
 
 Package: luci-app-cpufreq
@@ -457,20 +457,20 @@ URL: https://github.com/openwrt/luci
 Architecture: all
 Installed-Size: 1515520
 Filename: luci-app-passwall2_26.12.1-r1_all.ipk
-Size: 385838
-SHA256sum: 7d28ac4952afcf9b357f5b42b251cc0fdb21f5ec112956dc138fd824d03ffc73
+Size: 385865
+SHA256sum: 1e5ae1974282d5c3399e563306d942826fa5c4e5ed2b0668f667ee896ed79c0c
 Description:  LuCI support for PassWall 2
 
 Package: luci-app-passwall
-Version: 26.12.1-r1
+Version: 26.12.13-r1
 Depends: libc, coreutils, coreutils-base64, coreutils-nohup, coreutils-timeout, curl, chinadns-ng, dns2socks, dnsmasq-full, ip-full, libuci-lua, lua, luci-compat, luci-lib-jsonc, microsocks, resolveip, tcping, lyaml, luci-lua-runtime
 Section: luci
 URL: https://github.com/openwrt/luci
 Architecture: all
-Installed-Size: 3297280
-Filename: luci-app-passwall_26.12.1-r1_all.ipk
-Size: 879455
-SHA256sum: a4d22bbdb16187d7498d0f176a1724a1dc7328788867355fc4321cdcfb407f8d
+Installed-Size: 3307520
+Filename: luci-app-passwall_26.12.13-r1_all.ipk
+Size: 881040
+SHA256sum: 5ea942afeff9d15b8fc647cd9d5ad582e262c7af86dacece516551aea26b5b94
 Description:  LuCI support for PassWall
 
 Package: luci-app-pon-status
@@ -675,8 +675,8 @@ Section: luci
 Architecture: all
 Installed-Size: 30720
 Filename: luci-i18n-clashoo-zh-cn_1.32.1-r1_all.ipk
-Size: 12959
-SHA256sum: 64cfc9b5fa3b9dca439dd59a800d6d9b8815c2ce81ab288248b40df300f44d75
+Size: 12967
+SHA256sum: 9e7e0a798141a21115e84e3bc80f5b57acb9ad0a73fc6bb910b0380488974b8a
 Description:  luci-app-clashoo - Simplified Chinese (zh-cn)
 
 Package: luci-i18n-cpufreq-zh-cn
@@ -815,14 +815,14 @@ SHA256sum: 7ac4c1db3561807d0de965482037f522771df5ab23d980821c32bb3811c23ebb
 Description:  Translation for luci-app-nikki - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-passwall-zh-cn
-Version: 26.12.1
+Version: 26.12.13
 Depends: libc, luci-app-passwall
 Section: luci
 Architecture: all
 Installed-Size: 51200
-Filename: luci-i18n-passwall-zh-cn_26.12.1_all.ipk
-Size: 17754
-SHA256sum: 5dcc984f391afb80c29eca00b5682da1d5e5d280e3aafc17464a68f128b2ab6f
+Filename: luci-i18n-passwall-zh-cn_26.12.13_all.ipk
+Size: 17839
+SHA256sum: 678781e76f1764c30b8495dd943bcf9d7410834c7913bba03126e2802cb86ec6
 Description:  Translation for luci-app-passwall - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-passwall2-zh-cn
@@ -833,7 +833,7 @@ Architecture: all
 Installed-Size: 61440
 Filename: luci-i18n-passwall2-zh-cn_26.12.1_all.ipk
 Size: 21899
-SHA256sum: 72da5ff52a6c343ad0982aabf3ed41cd252b035e56df70f18919d6a567302a93
+SHA256sum: 248e3a0cf8d37760754a4478facf04f2853a582f8f9f4f89d195638cc1cca63c
 Description:  Translation for luci-app-passwall2 - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-quickfile-zh-cn
@@ -1125,8 +1125,8 @@ URL: https://github.com/rofl0r/microsocks
 Architecture: aarch64_cortex-a53
 Installed-Size: 71680
 Filename: microsocks_1.0.5-r2_aarch64_cortex-a53.ipk
-Size: 7204
-SHA256sum: 680ef0717903e4f6c5b7d82482481f29576069f28f905c3ef2f504dcb080ad84
+Size: 7208
+SHA256sum: 3f44abc05cd7c2e1424ec02184b34003f61bb91c402ec0024766e63691abc9c4
 Description:  A SOCKS5 service that you can run on your remote boxes to tunnel connections
  through them, if for some reason SSH doesn't cut it for you.
  This version supports forwarding rules.
@@ -1625,29 +1625,29 @@ Description:  Sing-box is a universal proxy platform which supports hysteria, SO
  ShadowTLS, Tor, trojan, VLess, VMess, WireGuard and so on.
 
 Package: smartdns-ui
-Version: 48.5-r13
+Version: 48.5-r14
 Depends: libc, smartdns
 License: GPL-3.0-or-later
 Section: net
 URL: https://www.github.com/pymumu/smartdns/
 Architecture: aarch64_cortex-a53
 Installed-Size: 12810240
-Filename: smartdns-ui_48.5-r13_aarch64_cortex-a53.ipk
-Size: 6499927
-SHA256sum: b60eeb1f414dfdfebcb2072a721f8bd34063d7abd6a6ce9faff98470e2644b14
+Filename: smartdns-ui_48.5-r14_aarch64_cortex-a53.ipk
+Size: 6504658
+SHA256sum: 251298ad4cbeba88eec2eb24ad901703a9b00026614a3c2d0c403d5c792f0d9c
 Description:  A dashboard ui for smartdns server.
 
 Package: smartdns
-Version: 48.5-r13
+Version: 48.5-r14
 Depends: libc, libpthread, libopenssl3, libatomic1, zlib
 License: GPL-3.0-or-later
 Section: net
 URL: https://www.github.com/pymumu/smartdns/
 Architecture: aarch64_cortex-a53
 Installed-Size: 593920
-Filename: smartdns_48.5-r13_aarch64_cortex-a53.ipk
-Size: 255074
-SHA256sum: 9e02ed0850132b9cda52dc5b990e6d764a5976e6d85621c6a551292f4ab17e62
+Filename: smartdns_48.5-r14_aarch64_cortex-a53.ipk
+Size: 255059
+SHA256sum: e8bfafed747e18778c6a22c87661e1ebd0f89b97c2f03cf0763d5ddbab7b16c2
 Description:  SmartDNS is a local DNS server which accepts DNS query requests from local network clients,
  gets DNS query results from multiple upstream DNS servers concurrently, and returns the fastest IP to clients.
  Unlike dnsmasq's all-servers, smartdns returns the fastest IP, and encrypt DNS queries with DoT or DoH. 
@@ -1661,8 +1661,8 @@ URL: https://github.com/jlyo/tcping
 Architecture: aarch64_cortex-a53
 Installed-Size: 71680
 Filename: tcping_0.3-r1_aarch64_cortex-a53.ipk
-Size: 4323
-SHA256sum: f4aabcc329ac77accb087dedf82433ca01ff72fe6e876a3d31d8b35793431000
+Size: 4322
+SHA256sum: 343553e43fb1bde37531d406e357b5dab3ef64c72e620e328ce56ef098de841f
 Description:  tcping measures the latency of a tcp-connection
 
 Package: ua2f
@@ -1700,8 +1700,8 @@ URL: https://www.v2fly.org
 Architecture: all
 Installed-Size: 16435200
 Filename: v2ray-geoip_202612100020.1_all.ipk
-Size: 3427909
-SHA256sum: a6938006011479fc069b2720c02cc8d41950a1d813120e20c90081c963c9bef9
+Size: 3427843
+SHA256sum: e64ec82dbda1ddb9bb83b39ddeb883713381abe3d159187c5612685469d320c9
 Description:  GeoIP List for V2Ray
 
 Package: v2ray-geosite
@@ -1713,8 +1713,8 @@ URL: https://www.v2fly.org
 Architecture: all
 Installed-Size: 11735040
 Filename: v2ray-geosite_202612102204.1_all.ipk
-Size: 3854162
-SHA256sum: 19331c1a78ab9c18646013304c4c7633a2b59457eefdadc662458f1546add58e
+Size: 3854138
+SHA256sum: 2ee3a2bf936cfeb4dd867d20743ee7b06dc016efde8b9b8a1397bf6837c6211e
 Description:  Geosite List for V2Ray
 
 Package: v2ray-plugin

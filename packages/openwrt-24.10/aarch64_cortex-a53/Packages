@@ -36,8 +36,8 @@ URL: https://github.com/zfl9/chinadns-ng
 Architecture: aarch64_cortex-a53
 Installed-Size: 522240
 Filename: chinadns-ng_2025.08.09-r1_aarch64_cortex-a53.ipk
-Size: 269725
-SHA256sum: d79a838c1230f486558da1e17420f74f6f214a537031334dd9fab5d7b492a19a
+Size: 269718
+SHA256sum: eb965aaf6418b21f0421d84e8e64dea3e6d46fa32b952dadf9b199f3720a1013
 Description:  ChinaDNS next generation, refactoring with epoll and ipset.
 
 Package: clashoo
@@ -101,8 +101,8 @@ URL: http://dns2socks.sourceforge.net/
 Architecture: aarch64_cortex-a53
 Installed-Size: 71680
 Filename: dns2socks_2.1-r3_aarch64_cortex-a53.ipk
-Size: 11822
-SHA256sum: f870650cad3e8c8a234ebf88cd69ccca171305dfbfa400b09976de3a68ee0352
+Size: 11826
+SHA256sum: ab127ff634d9745937c2348e03feb7e68bd5f72118534a7ce5cc8c0da109d394
 Description:  This is a command line utility to resolve DNS requests via
  a SOCKS tunnel like Tor or a HTTP proxy.
 
@@ -156,21 +156,21 @@ URL: https://github.com/snowie2000/geoview
 Architecture: aarch64_cortex-a53
 Installed-Size: 7208960
 Filename: geoview_0.2.9-r1_aarch64_cortex-a53.ipk
-Size: 2755056
-SHA256sum: b01eba61a4a4ffb46282dea1ea0eb26472063622f96bf75dd759c9e69582cc45
+Size: 2755113
+SHA256sum: 4381f874bbab0b83882d949a54d561a92f0cd581e0f3f77320cb9e0e0545b26b
 Description:  geoview is a handy tool to extract useful information from geo* files.
 
 Package: hysteria
-Version: 2.14.0-r1
+Version: 2.14.1-r1
 Depends: libc, ca-bundle
 License: MIT
 Section: net
 URL: https://github.com/apernet/hysteria
 Architecture: aarch64_cortex-a53
-Installed-Size: 23357440
-Filename: hysteria_2.14.0-r1_aarch64_cortex-a53.ipk
-Size: 8407005
-SHA256sum: 1aa5c2dc2b3da59dd106463e155e38d70bb9a9920f81694754070997903214cf
+Installed-Size: 23162880
+Filename: hysteria_2.14.1-r1_aarch64_cortex-a53.ipk
+Size: 8355028
+SHA256sum: fe1f8680627b0f90b11aceec9e1ae0788b1df3a8e62562292dca73a5e126e041
 Description:  Hysteria is a feature-packed network utility optimized for networks
  of poor quality (e.g. satellite connections, congested public Wi-Fi,
  connecting from China to servers abroad) powered by a custom version
@@ -457,8 +457,8 @@ URL: https://github.com/openwrt/luci
 Architecture: all
 Installed-Size: 1515520
 Filename: luci-app-passwall2_26.12.1-r1_all.ipk
-Size: 385865
-SHA256sum: 1e5ae1974282d5c3399e563306d942826fa5c4e5ed2b0668f667ee896ed79c0c
+Size: 386881
+SHA256sum: a168e87b52ee045383e6eb03f7f30c890673ab0b5ece8ee3706c206b64a4dcee
 Description:  LuCI support for PassWall 2
 
 Package: luci-app-passwall
@@ -467,10 +467,10 @@ Depends: libc, coreutils, coreutils-base64, coreutils-nohup, coreutils-timeout, 
 Section: luci
 URL: https://github.com/openwrt/luci
 Architecture: all
-Installed-Size: 3307520
+Installed-Size: 3297280
 Filename: luci-app-passwall_26.12.13-r1_all.ipk
-Size: 881040
-SHA256sum: 5ea942afeff9d15b8fc647cd9d5ad582e262c7af86dacece516551aea26b5b94
+Size: 881030
+SHA256sum: e8346d980dce985ec7790822f996f0d5a7379bc574061a34b2e04618e5414528
 Description:  LuCI support for PassWall
 
 Package: luci-app-pon-status
@@ -833,8 +833,8 @@ Section: luci
 Architecture: all
 Installed-Size: 51200
 Filename: luci-i18n-passwall-zh-cn_26.12.13_all.ipk
-Size: 17839
-SHA256sum: 678781e76f1764c30b8495dd943bcf9d7410834c7913bba03126e2802cb86ec6
+Size: 17837
+SHA256sum: dcacef5c7ad0aa7856f7fef76f150b938ca6abcd5ebcefbaa5e77805a5f4103d
 Description:  Translation for luci-app-passwall - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-passwall2-zh-cn
@@ -844,8 +844,8 @@ Section: luci
 Architecture: all
 Installed-Size: 61440
 Filename: luci-i18n-passwall2-zh-cn_26.12.1_all.ipk
-Size: 21899
-SHA256sum: 248e3a0cf8d37760754a4478facf04f2853a582f8f9f4f89d195638cc1cca63c
+Size: 21881
+SHA256sum: 0c40c1eedaa0cd7cdf443f29057767fa417e03d823a8ca8e395d6b1cdbbf4d59
 Description:  Translation for luci-app-passwall2 - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-quickfile-zh-cn
@@ -944,8 +944,8 @@ URL: https://github.com/openwrt/luci
 Architecture: all
 Installed-Size: 778240
 Filename: luci-theme-argon_3.2.2-r20261214_all.ipk
-Size: 302380
-SHA256sum: 8536dc506d2b3294492393a31094921afad63c198ec4903af45543f069af424f
+Size: 302606
+SHA256sum: 4e9d476a085732336cb42772bc3aa375f182c0c3bd10a0e2c9aa0098fcee4573
 Description:  Argon Theme
 
 Package: luci-theme-aurora
@@ -962,16 +962,16 @@ SHA256sum: e304161a2b4542cea99038f507825174cac4ea0583ec6cc96c14b4e885e038b2
 Description:  Aurora Theme (A modern browser theme built with Vite and Tailwind CSS)
 
 Package: luci-theme-design
-Version: 7.1-r20261209
+Version: 7.1-r20261216
 Depends: libc
 License: Apache-2.0
 Section: luci
 URL: https://github.com/openwrt/luci
 Architecture: all
-Installed-Size: 645120
-Filename: luci-theme-design_7.1-r20261209_all.ipk
-Size: 316545
-SHA256sum: 11e8d8270d2981857a9833e0bbce175c299b04a461acd6a6d875a557f309f807
+Installed-Size: 655360
+Filename: luci-theme-design_7.1-r20261216_all.ipk
+Size: 317503
+SHA256sum: 12af6e8372dc3c0820099e7e0cb75f805782dd51816a729b44eacb3c043a5bba
 Description:  Design Theme
 
 Package: luci-theme-fluent-lite
@@ -1137,8 +1137,8 @@ URL: https://github.com/rofl0r/microsocks
 Architecture: aarch64_cortex-a53
 Installed-Size: 71680
 Filename: microsocks_1.0.5-r2_aarch64_cortex-a53.ipk
-Size: 7208
-SHA256sum: 3f44abc05cd7c2e1424ec02184b34003f61bb91c402ec0024766e63691abc9c4
+Size: 7197
+SHA256sum: 0e99780784e4c0591b7b9d27ae5335793c003c330562dd3a9dff35b7aadfecd6
 Description:  A SOCKS5 service that you can run on your remote boxes to tunnel connections
  through them, if for some reason SSH doesn't cut it for you.
  This version supports forwarding rules.
@@ -1673,8 +1673,8 @@ URL: https://github.com/jlyo/tcping
 Architecture: aarch64_cortex-a53
 Installed-Size: 71680
 Filename: tcping_0.3-r1_aarch64_cortex-a53.ipk
-Size: 4322
-SHA256sum: 343553e43fb1bde37531d406e357b5dab3ef64c72e620e328ce56ef098de841f
+Size: 4314
+SHA256sum: 09b7b6556d94850ef1f4496b5782e7a1710d90290a1f8638e8ad76cc825fff3b
 Description:  tcping measures the latency of a tcp-connection
 
 Package: ua2f
@@ -1712,8 +1712,8 @@ URL: https://www.v2fly.org
 Architecture: all
 Installed-Size: 16435200
 Filename: v2ray-geoip_202612100020.1_all.ipk
-Size: 3427794
-SHA256sum: 4882449312e35fe6fdb76e1f11b737c10be81db767785efc037dd9f499f6cf58
+Size: 3427995
+SHA256sum: 6df54eeaa055cb6f74cfa74446df6f0ab599b6bcf5628418592179e8da7feba7
 Description:  GeoIP List for V2Ray
 
 Package: v2ray-geosite
@@ -1725,8 +1725,8 @@ URL: https://www.v2fly.org
 Architecture: all
 Installed-Size: 11735040
 Filename: v2ray-geosite_202612102204.1_all.ipk
-Size: 3854175
-SHA256sum: e52b7795e72a2e7e9f0de8fc17b3647442a37c6de7ca5f19f8d4b5e0d3e68309
+Size: 3854134
+SHA256sum: 53d789a138a04a1d32ebe0838bf4fc8bb7506588a8112859083ff2b4ede85810
 Description:  Geosite List for V2Ray
 
 Package: v2ray-plugin

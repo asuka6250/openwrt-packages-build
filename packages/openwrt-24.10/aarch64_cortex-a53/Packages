@@ -49,8 +49,8 @@ Section: net
 Architecture: aarch64_cortex-a53
 Installed-Size: 58480640
 Filename: clashoo_2026.12.14.1.19.35-r1_aarch64_cortex-a53.ipk
-Size: 21454267
-SHA256sum: 2f6262eed38fe1210c7cf9152b7d5f6c7a82f0430b4da99553596ce861d4970c
+Size: 21454178
+SHA256sum: 51356ee55bdd9e3694b54ee2a85d3db5b4276342c552b4e3c6ec0ffb1151334b
 Description:  Mihomo proxy core with runtime environment for Clashoo.
 
 Package: cpufreq
@@ -287,8 +287,8 @@ Section: luci
 Architecture: all
 Installed-Size: 972800
 Filename: luci-app-clashoo_1.32.1-r1_all.ipk
-Size: 406250
-SHA256sum: ddd6de3ee6b41eea3ff356bf317b95f5e52cd587461d5c7cbc91e9d11a4f8c93
+Size: 406241
+SHA256sum: 82f219dcb5c70889afec8e57a7eff6867aed541a5bacf6f2894eca2df61ec37d
 Description:  LuCI web interface for Clashoo
 
 Package: luci-app-cpufreq
@@ -645,6 +645,18 @@ Size: 4430
 SHA256sum: edb475f7c9e8ec7749d3385a1c173eb08c73a01c03425edbc316e3441692e5f8
 Description:  Translation for luci-theme-argon - 简体中文 (Simplified Chinese)
 
+Package: luci-i18n-argon-config-zh-cn
+Version: v3.2.2
+Depends: libc, luci-theme-argon
+License: Apache-2.0 MIT
+Section: luci
+Architecture: all
+Installed-Size: 20480
+Filename: luci-i18n-argon-config-zh-cn_v3.2.2_all.ipk
+Size: 4435
+SHA256sum: 66b493bd41d9573df0defaceb8affb6d6ea9f60f77a8e3d2d7bd9fd757ba43b4
+Description:  Translation for luci-theme-argon - 简体中文 (Simplified Chinese)
+
 Package: luci-i18n-arpbind-zh-cn
 Version: 26.166.28689~7af0cf3
 Depends: libc, luci-app-arpbind
@@ -675,8 +687,8 @@ Section: luci
 Architecture: all
 Installed-Size: 30720
 Filename: luci-i18n-clashoo-zh-cn_1.32.1-r1_all.ipk
-Size: 12967
-SHA256sum: 9e7e0a798141a21115e84e3bc80f5b57acb9ad0a73fc6bb910b0380488974b8a
+Size: 12957
+SHA256sum: 6a3d0a7cf14fc2a36a0bee328a0e80ef3187dea8cf44d10d5ce1900edcf63979
 Description:  luci-app-clashoo - Simplified Chinese (zh-cn)
 
 Package: luci-i18n-cpufreq-zh-cn
@@ -911,29 +923,29 @@ SHA256sum: e4e8d4bbc91ba80a401e54893060c93e8774fd6ef323363bc57167735aad10e5
 Description:  Standard OpenWrt set including full admin with ppp support and the default Bootstrap theme
 
 Package: luci-theme-7dollar
-Version: 1.0.21-r1
+Version: 1.0.22-r1
 Depends: libc, luci-base
 License: Apache-2.0
 Section: luci
 URL: https://github.com/openwrt/luci
 Architecture: all
 Installed-Size: 245760
-Filename: luci-theme-7dollar_1.0.21-r1_all.ipk
-Size: 66606
-SHA256sum: 9c6042d63bb6061a0f984f2182fc7a88a70cad213f15c4e0de62ceb2581f859c
+Filename: luci-theme-7dollar_1.0.22-r1_all.ipk
+Size: 66685
+SHA256sum: eabd2d0176169460205da804a2da498382dc6531c503f5fd33486fc755c51948
 Description:  A calm, card based LuCI theme with five palettes, light/dark mode, a friendly home dashboard and grouped navigation. Built for OpenWrt 23.05+ (ucode LuCI).
 
 Package: luci-theme-argon
-Version: 3.2.1-r20261208
+Version: 3.2.2-r20261214
 Depends: libc, luci-base, wget-ssl, ca-bundle, jsonfilter, ucode-mod-math, flock, coreutils, coreutils-timeout
 License: Apache-2.0 MIT
 Section: luci
 URL: https://github.com/openwrt/luci
 Architecture: all
 Installed-Size: 778240
-Filename: luci-theme-argon_3.2.1-r20261208_all.ipk
-Size: 302265
-SHA256sum: bbb47fc16f08afa1236f2227a35fc35d462fb8fc8d081457a9795ca15c963ec0
+Filename: luci-theme-argon_3.2.2-r20261214_all.ipk
+Size: 302380
+SHA256sum: 8536dc506d2b3294492393a31094921afad63c198ec4903af45543f069af424f
 Description:  Argon Theme
 
 Package: luci-theme-aurora
@@ -1700,8 +1712,8 @@ URL: https://www.v2fly.org
 Architecture: all
 Installed-Size: 16435200
 Filename: v2ray-geoip_202612100020.1_all.ipk
-Size: 3427843
-SHA256sum: e64ec82dbda1ddb9bb83b39ddeb883713381abe3d159187c5612685469d320c9
+Size: 3427794
+SHA256sum: 4882449312e35fe6fdb76e1f11b737c10be81db767785efc037dd9f499f6cf58
 Description:  GeoIP List for V2Ray
 
 Package: v2ray-geosite
@@ -1713,8 +1725,8 @@ URL: https://www.v2fly.org
 Architecture: all
 Installed-Size: 11735040
 Filename: v2ray-geosite_202612102204.1_all.ipk
-Size: 3854138
-SHA256sum: 2ee3a2bf936cfeb4dd867d20743ee7b06dc016efde8b9b8a1397bf6837c6211e
+Size: 3854175
+SHA256sum: e52b7795e72a2e7e9f0de8fc17b3647442a37c6de7ca5f19f8d4b5e0d3e68309
 Description:  Geosite List for V2Ray
 
 Package: v2ray-plugin
@@ -1737,8 +1749,8 @@ Section: kernel
 Architecture: aarch64_cortex-a53
 Installed-Size: 962560
 Filename: vmlinux-btf_6.6.119-r10_aarch64_cortex-a53.ipk
-Size: 332394
-SHA256sum: e6279d3c156d470c1cfe442546af0ce8044ef4e4918aa8de2bb8732851341255
+Size: 332447
+SHA256sum: e9204ba496be3046653dc28f605f57028d42389e2b0f238ea744f8b3178df15f
 Description:  Generates detached kernel BTF from target kernel headers and config,
  enabling CO-RE eBPF programs on OpenWrt without rebuilding the kernel.
 

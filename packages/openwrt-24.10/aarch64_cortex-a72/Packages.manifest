@@ -45,14 +45,14 @@ SourceName: chinadns-ng
 License: AGPL-3.0-only
 LicenseFiles: LICENSE
 Section: net
-SourceDateEpoch: 1797433715
+SourceDateEpoch: 1797461777
 URL: https://github.com/zfl9/chinadns-ng
 Maintainer: sbwml <admin@cooluc.com>
 Architecture: aarch64_cortex-a72
 Installed-Size: 522240
 Filename: chinadns-ng_2025.08.09-r1_aarch64_cortex-a72.ipk
-Size: 269720
-SHA256sum: 16007da398087dc4439531413370eb301d1f49e1f5270190ae6619cb6161c037
+Size: 269692
+SHA256sum: 93ad766e87577695d142e7bcd71fd39019f9ce43cce406b82d47b8f9e2faaec6
 Description:  ChinaDNS next generation, refactoring with epoll and ipset.
 
 Package: clashoo
@@ -130,14 +130,14 @@ Source: feeds/base/custom_packages/dns2socks
 SourceName: dns2socks
 License: BSD-3-Clause
 Section: net
-SourceDateEpoch: 1797433715
+SourceDateEpoch: 1797461777
 URL: http://dns2socks.sourceforge.net/
 Maintainer: ghostmaker
 Architecture: aarch64_cortex-a72
 Installed-Size: 71680
 Filename: dns2socks_2.1-r3_aarch64_cortex-a72.ipk
-Size: 11844
-SHA256sum: fb7243b4c563987103fd113295ee2df9248dda8a0e16608b1cf3cb5f00d1c7b4
+Size: 11837
+SHA256sum: 27ae112d3e652a388e33c1a857795aa3a8b5c49b2c0bd1e052d28250b90db1ce
 Description:  This is a command line utility to resolve DNS requests via
  a SOCKS tunnel like Tor or a HTTP proxy.
 
@@ -611,14 +611,14 @@ Depends: libc, coreutils, coreutils-base64, coreutils-nohup, coreutils-timeout, 
 Source: feeds/base/custom_packages/luci-app-passwall
 SourceName: luci-app-passwall
 Section: luci
-SourceDateEpoch: 1797433715
+SourceDateEpoch: 1797461777
 URL: https://github.com/openwrt/luci
 Maintainer: OpenWrt LuCI community
 Architecture: all
 Installed-Size: 3297280
 Filename: luci-app-passwall_26.12.13-r1_all.ipk
-Size: 881030
-SHA256sum: e8346d980dce985ec7790822f996f0d5a7379bc574061a34b2e04618e5414528
+Size: 881239
+SHA256sum: 0f0420ee438958a1184b13b020667eb98ef0b8a6e226c6786a9cc35a82bb3ef7
 Description:  LuCI support for PassWall
 
 Package: luci-app-pon-status
@@ -1080,12 +1080,12 @@ Depends: libc, luci-app-passwall
 Source: feeds/base/custom_packages/luci-app-passwall
 SourceName: luci-app-passwall
 Section: luci
-SourceDateEpoch: 1797433715
+SourceDateEpoch: 1797461777
 Architecture: all
 Installed-Size: 51200
 Filename: luci-i18n-passwall-zh-cn_26.12.13_all.ipk
-Size: 17837
-SHA256sum: dcacef5c7ad0aa7856f7fef76f150b938ca6abcd5ebcefbaa5e77805a5f4103d
+Size: 17842
+SHA256sum: 3ec9153b99f0e5366ce75c13d7f336d5c963de1884048940e720076f092a48bd
 Description:  Translation for luci-app-passwall - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-passwall2-zh-cn
@@ -1476,14 +1476,14 @@ SourceName: microsocks
 License: MIT
 LicenseFiles: COPYING
 Section: net
-SourceDateEpoch: 1797433715
+SourceDateEpoch: 1797461777
 URL: https://github.com/rofl0r/microsocks
 Maintainer: lean
 Architecture: aarch64_cortex-a72
 Installed-Size: 71680
 Filename: microsocks_1.0.5-r2_aarch64_cortex-a72.ipk
-Size: 7202
-SHA256sum: 62948ab03fabd0ff302f6a4d0639868c26074b2132fa1e5ada1a529b7fe62f95
+Size: 7205
+SHA256sum: b5651e0708d1f9c5128bb41c1031ecdd70fde737b7c68c3f3f0873007475b390
 Description:  A SOCKS5 service that you can run on your remote boxes to tunnel connections
  through them, if for some reason SSH doesn't cut it for you.
  This version supports forwarding rules.
@@ -2176,13 +2176,13 @@ SourceName: tcping
 License: GPL-2.0-only
 LicenseFiles: license.txt
 Section: net
-SourceDateEpoch: 1797433715
+SourceDateEpoch: 1797461777
 URL: https://github.com/jlyo/tcping
 Architecture: aarch64_cortex-a72
 Installed-Size: 71680
 Filename: tcping_0.3-r1_aarch64_cortex-a72.ipk
-Size: 4321
-SHA256sum: 36819866493285b490e9838fe44688607dc5273e4c7192955242729303b724fc
+Size: 4320
+SHA256sum: fd33cfff4700531e91754a4cd49828845bfb20f7b4c1a519ac676dd95b80689a
 Description:  tcping measures the latency of a tcp-connection
 
 Package: ua2f

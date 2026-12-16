@@ -36,8 +36,8 @@ URL: https://github.com/zfl9/chinadns-ng
 Architecture: aarch64_cortex-a53
 Installed-Size: 522240
 Filename: chinadns-ng_2025.08.09-r1_aarch64_cortex-a53.ipk
-Size: 269718
-SHA256sum: eb965aaf6418b21f0421d84e8e64dea3e6d46fa32b952dadf9b199f3720a1013
+Size: 269693
+SHA256sum: 67237a4c21c35bd1f01cd38bcf9f5a826fb73426384cde61bfbdece0e09da63f
 Description:  ChinaDNS next generation, refactoring with epoll and ipset.
 
 Package: clashoo
@@ -101,8 +101,8 @@ URL: http://dns2socks.sourceforge.net/
 Architecture: aarch64_cortex-a53
 Installed-Size: 71680
 Filename: dns2socks_2.1-r3_aarch64_cortex-a53.ipk
-Size: 11826
-SHA256sum: ab127ff634d9745937c2348e03feb7e68bd5f72118534a7ce5cc8c0da109d394
+Size: 11818
+SHA256sum: f7bd74c01f707c48e8832283a5210176c4125b1e7ddedbd689ebd37b48cfd095
 Description:  This is a command line utility to resolve DNS requests via
  a SOCKS tunnel like Tor or a HTTP proxy.
 
@@ -469,8 +469,8 @@ URL: https://github.com/openwrt/luci
 Architecture: all
 Installed-Size: 3297280
 Filename: luci-app-passwall_26.12.13-r1_all.ipk
-Size: 881030
-SHA256sum: e8346d980dce985ec7790822f996f0d5a7379bc574061a34b2e04618e5414528
+Size: 881239
+SHA256sum: 0f0420ee438958a1184b13b020667eb98ef0b8a6e226c6786a9cc35a82bb3ef7
 Description:  LuCI support for PassWall
 
 Package: luci-app-pon-status
@@ -833,8 +833,8 @@ Section: luci
 Architecture: all
 Installed-Size: 51200
 Filename: luci-i18n-passwall-zh-cn_26.12.13_all.ipk
-Size: 17837
-SHA256sum: dcacef5c7ad0aa7856f7fef76f150b938ca6abcd5ebcefbaa5e77805a5f4103d
+Size: 17842
+SHA256sum: 3ec9153b99f0e5366ce75c13d7f336d5c963de1884048940e720076f092a48bd
 Description:  Translation for luci-app-passwall - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-passwall2-zh-cn
@@ -1137,8 +1137,8 @@ URL: https://github.com/rofl0r/microsocks
 Architecture: aarch64_cortex-a53
 Installed-Size: 71680
 Filename: microsocks_1.0.5-r2_aarch64_cortex-a53.ipk
-Size: 7197
-SHA256sum: 0e99780784e4c0591b7b9d27ae5335793c003c330562dd3a9dff35b7aadfecd6
+Size: 7206
+SHA256sum: 6f37943264a4868df43e6157d8a0b91e6344c93407eda7d831f18ced7cb5b2df
 Description:  A SOCKS5 service that you can run on your remote boxes to tunnel connections
  through them, if for some reason SSH doesn't cut it for you.
  This version supports forwarding rules.
@@ -1673,8 +1673,8 @@ URL: https://github.com/jlyo/tcping
 Architecture: aarch64_cortex-a53
 Installed-Size: 71680
 Filename: tcping_0.3-r1_aarch64_cortex-a53.ipk
-Size: 4314
-SHA256sum: 09b7b6556d94850ef1f4496b5782e7a1710d90290a1f8638e8ad76cc825fff3b
+Size: 4322
+SHA256sum: cd68ab9717b1cc487925d088a8f0692f33b23c7359a0469b6d1d923275f483b9
 Description:  tcping measures the latency of a tcp-connection
 
 Package: ua2f

@@ -36,8 +36,8 @@ URL: https://github.com/zfl9/chinadns-ng
 Architecture: aarch64_generic
 Installed-Size: 593920
 Filename: chinadns-ng_2025.08.09-r1_aarch64_generic.ipk
-Size: 287103
-SHA256sum: 043d36f45d51f4d1791c4bdb8ad7e96a726f8b2372e727a144d9f7d05d094988
+Size: 287100
+SHA256sum: 894463beceafe9136e7cf9a2d73a1d992982145248cf3b653189490a43bb33e5
 Description:  ChinaDNS next generation, refactoring with epoll and ipset.
 
 Package: clashoo
@@ -102,7 +102,7 @@ Architecture: aarch64_generic
 Installed-Size: 71680
 Filename: dns2socks_2.1-r3_aarch64_generic.ipk
 Size: 11839
-SHA256sum: 45cb6b7a54dc191194a1058592407de2232faf4767c2136dc697b19cc3808ae5
+SHA256sum: de2a269374b20ba63f2a3d4953779b61d05f1b3e32fc106a90920311105266e2
 Description:  This is a command line utility to resolve DNS requests via
  a SOCKS tunnel like Tor or a HTTP proxy.
 
@@ -156,8 +156,8 @@ URL: https://github.com/snowie2000/geoview
 Architecture: aarch64_generic
 Installed-Size: 7208960
 Filename: geoview_0.2.9-r1_aarch64_generic.ipk
-Size: 2755241
-SHA256sum: 0673553bd58989d2edac1d2d1eff75b07ac9e0e7c8cfe5908b02e3768de6191d
+Size: 2755180
+SHA256sum: 589338ec450c57c97ebe7a87b8bd9678a581dc1b406360468e1ee1fc7411e046
 Description:  geoview is a handy tool to extract useful information from geo* files.
 
 Package: hysteria
@@ -329,14 +329,14 @@ SHA256sum: b2687d4572f224e9819da2d44742ef6b77876d588a0cae5450557ddad4b654bf
 Description:  LuCI app for dae dashboard
 
 Package: luci-app-daede
-Version: 1.16.2-r1
+Version: 1.17.1-r1
 Depends: libc, luci-base, curl, ucode-mod-socket, daed
 Section: luci
 Architecture: all
-Installed-Size: 471040
-Filename: luci-app-daede_1.16.2-r1_all.ipk
-Size: 127504
-SHA256sum: 0ead717f2340019f022b3a3d299386cd888155e38ee8ceb45c23e68d2a20960d
+Installed-Size: 481280
+Filename: luci-app-daede_1.17.1-r1_all.ipk
+Size: 129524
+SHA256sum: 9a62e6594011a7d6b33ac1364478c8513aab6b154a66e59f82abc76795776e90
 Description:  LuCI web interface for managing dae or daed backends.
 
 Package: luci-app-homeproxy
@@ -457,8 +457,8 @@ URL: https://github.com/openwrt/luci
 Architecture: all
 Installed-Size: 1515520
 Filename: luci-app-passwall2_26.12.1-r1_all.ipk
-Size: 386881
-SHA256sum: a168e87b52ee045383e6eb03f7f30c890673ab0b5ece8ee3706c206b64a4dcee
+Size: 387253
+SHA256sum: 8f0592ec95f07681b0eeb328bea853a32a8923a9944e7d28d99a18cbee3a1821
 Description:  LuCI support for PassWall 2
 
 Package: luci-app-passwall
@@ -469,8 +469,8 @@ URL: https://github.com/openwrt/luci
 Architecture: all
 Installed-Size: 3297280
 Filename: luci-app-passwall_26.12.13-r1_all.ipk
-Size: 881239
-SHA256sum: 0f0420ee438958a1184b13b020667eb98ef0b8a6e226c6786a9cc35a82bb3ef7
+Size: 881252
+SHA256sum: 5bafe9f7c6d69a25a1894a458555d790b4e36a07819a8b881494700747d61efe
 Description:  LuCI support for PassWall
 
 Package: luci-app-pon-status
@@ -833,8 +833,8 @@ Section: luci
 Architecture: all
 Installed-Size: 51200
 Filename: luci-i18n-passwall-zh-cn_26.12.13_all.ipk
-Size: 17842
-SHA256sum: 3ec9153b99f0e5366ce75c13d7f336d5c963de1884048940e720076f092a48bd
+Size: 17904
+SHA256sum: 1863fe0ea0827691159fa25c148544e2fe38abde585781b879da7fee79338bed
 Description:  Translation for luci-app-passwall - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-passwall2-zh-cn
@@ -844,8 +844,8 @@ Section: luci
 Architecture: all
 Installed-Size: 61440
 Filename: luci-i18n-passwall2-zh-cn_26.12.1_all.ipk
-Size: 21881
-SHA256sum: 0c40c1eedaa0cd7cdf443f29057767fa417e03d823a8ca8e395d6b1cdbbf4d59
+Size: 21969
+SHA256sum: ddf33131e24396517f5861979359869812ac6e0b99ab767079741ac7890199aa
 Description:  Translation for luci-app-passwall2 - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-quickfile-zh-cn
@@ -1137,8 +1137,8 @@ URL: https://github.com/rofl0r/microsocks
 Architecture: aarch64_generic
 Installed-Size: 71680
 Filename: microsocks_1.0.5-r2_aarch64_generic.ipk
-Size: 7199
-SHA256sum: 045135f444f64e215c659dbfd10c95fbbdd9ab29787eec09bd83bbfd3aaa0692
+Size: 7203
+SHA256sum: 31ffa774c56798430a871851db2dc6f06c7fdc4a85f738ed3fe8afb1867b130b
 Description:  A SOCKS5 service that you can run on your remote boxes to tunnel connections
  through them, if for some reason SSH doesn't cut it for you.
  This version supports forwarding rules.
@@ -1673,8 +1673,8 @@ URL: https://github.com/jlyo/tcping
 Architecture: aarch64_generic
 Installed-Size: 71680
 Filename: tcping_0.3-r1_aarch64_generic.ipk
-Size: 4319
-SHA256sum: d381cfda93f8cc57b157ef40d35ca435a1b10a760928453246d4612d1de696b6
+Size: 4322
+SHA256sum: 972e5e1cb86ffbbead69599071c4329b63e7597c6d73058261de8933bbea2f73
 Description:  tcping measures the latency of a tcp-connection
 
 Package: ua2f
@@ -1712,8 +1712,8 @@ URL: https://www.v2fly.org
 Architecture: all
 Installed-Size: 16435200
 Filename: v2ray-geoip_202612100020.1_all.ipk
-Size: 3427995
-SHA256sum: 6df54eeaa055cb6f74cfa74446df6f0ab599b6bcf5628418592179e8da7feba7
+Size: 3427798
+SHA256sum: 3240c757746bd73ab33cc0b1b4de3ac2e8078620e9fa8121490d759b97f1c623
 Description:  GeoIP List for V2Ray
 
 Package: v2ray-geosite
@@ -1725,8 +1725,8 @@ URL: https://www.v2fly.org
 Architecture: all
 Installed-Size: 11735040
 Filename: v2ray-geosite_202612102204.1_all.ipk
-Size: 3854134
-SHA256sum: 53d789a138a04a1d32ebe0838bf4fc8bb7506588a8112859083ff2b4ede85810
+Size: 3854147
+SHA256sum: 082778d6c8f509ab8767d21582e42c89cdcfba4210657b1e9662bb344b205c27
 Description:  Geosite List for V2Ray
 
 Package: v2ray-plugin
@@ -1749,8 +1749,8 @@ Section: kernel
 Architecture: aarch64_generic
 Installed-Size: 972800
 Filename: vmlinux-btf_6.6.119-r10_aarch64_generic.ipk
-Size: 333510
-SHA256sum: 9b6e7c54211c76b6667f6358e7ab026392e56d00ef36842ff5a96160db0bd444
+Size: 333493
+SHA256sum: 3a952e3f39420af0ce5a062a9b2e0f559f32de1ca2986e7597112b8bbec6e62c
 Description:  Generates detached kernel BTF from target kernel headers and config,
  enabling CO-RE eBPF programs on OpenWrt without rebuilding the kernel.
 

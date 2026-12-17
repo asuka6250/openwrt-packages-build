@@ -45,14 +45,14 @@ SourceName: chinadns-ng
 License: AGPL-3.0-only
 LicenseFiles: LICENSE
 Section: net
-SourceDateEpoch: 1797461777
+SourceDateEpoch: 1797519340
 URL: https://github.com/zfl9/chinadns-ng
 Maintainer: sbwml <admin@cooluc.com>
 Architecture: x86_64
 Installed-Size: 624640
 Filename: chinadns-ng_2025.08.09-r1_x86_64.ipk
-Size: 286258
-SHA256sum: b1c19da1f6f49d00795b4d8bff6dc9b1b4da46dde98e99d74a3cb27fade9503b
+Size: 286306
+SHA256sum: baaa1a764f47825603f3836b5fe4c7c93da446be69a70686bfcb34966d6d1591
 Description:  ChinaDNS next generation, refactoring with epoll and ipset.
 
 Package: clashoo
@@ -116,14 +116,14 @@ Source: feeds/base/custom_packages/dns2socks
 SourceName: dns2socks
 License: BSD-3-Clause
 Section: net
-SourceDateEpoch: 1797461777
+SourceDateEpoch: 1797519340
 URL: http://dns2socks.sourceforge.net/
 Maintainer: ghostmaker
 Architecture: x86_64
 Installed-Size: 40960
 Filename: dns2socks_2.1-r3_x86_64.ipk
-Size: 11132
-SHA256sum: 3b5caa2eca0efa920886a4b83b59e63e3811f8c8a96b117a0ba95d3d55660770
+Size: 11138
+SHA256sum: 374c6199ca2c672531dccc0045152e68edfc3d851ded256f55b7f336336102e5
 Description:  This is a command line utility to resolve DNS requests via
  a SOCKS tunnel like Tor or a HTTP proxy.
 
@@ -189,14 +189,14 @@ SourceName: geoview
 License: Apache-2.0
 LicenseFiles: LICENSE
 Section: net
-SourceDateEpoch: 1797433715
+SourceDateEpoch: 1797519340
 URL: https://github.com/snowie2000/geoview
 Maintainer: snowie2000
 Architecture: x86_64
 Installed-Size: 7720960
 Filename: geoview_0.2.9-r1_x86_64.ipk
-Size: 3052124
-SHA256sum: fe1235aaf3924096788dc035a05381586b8bfd2c289bdf12909eb9bc23b95976
+Size: 3052123
+SHA256sum: e24e8a261c020310c2670749fe7e11a65d013f9232e64d0cc95856fe39f52413
 Description:  geoview is a handy tool to extract useful information from geo* files.
 
 Package: hysteria
@@ -401,18 +401,18 @@ SHA256sum: b2687d4572f224e9819da2d44742ef6b77876d588a0cae5450557ddad4b654bf
 Description:  LuCI app for dae dashboard
 
 Package: luci-app-daede
-Version: 1.16.2-r1
+Version: 1.17.1-r1
 Depends: libc, luci-base, curl, ucode-mod-socket, daed
 Source: feeds/base/custom_packages/luci-app-daede
 SourceName: luci-app-daede
 Section: luci
-SourceDateEpoch: 1796930362
+SourceDateEpoch: 1797519340
 Maintainer: kenzok8
 Architecture: all
-Installed-Size: 471040
-Filename: luci-app-daede_1.16.2-r1_all.ipk
-Size: 127504
-SHA256sum: 0ead717f2340019f022b3a3d299386cd888155e38ee8ceb45c23e68d2a20960d
+Installed-Size: 481280
+Filename: luci-app-daede_1.17.1-r1_all.ipk
+Size: 129524
+SHA256sum: 9a62e6594011a7d6b33ac1364478c8513aab6b154a66e59f82abc76795776e90
 Description:  LuCI web interface for managing dae or daed backends.
 
 Package: luci-app-homeproxy
@@ -565,14 +565,14 @@ Depends: libc, coreutils, coreutils-base64, coreutils-nohup, coreutils-timeout, 
 Source: feeds/base/custom_packages/luci-app-passwall2
 SourceName: luci-app-passwall2
 Section: luci
-SourceDateEpoch: 1797433715
+SourceDateEpoch: 1797519340
 URL: https://github.com/openwrt/luci
 Maintainer: OpenWrt LuCI community
 Architecture: all
 Installed-Size: 1515520
 Filename: luci-app-passwall2_26.12.1-r1_all.ipk
-Size: 386881
-SHA256sum: a168e87b52ee045383e6eb03f7f30c890673ab0b5ece8ee3706c206b64a4dcee
+Size: 387253
+SHA256sum: 8f0592ec95f07681b0eeb328bea853a32a8923a9944e7d28d99a18cbee3a1821
 Description:  LuCI support for PassWall 2
 
 Package: luci-app-passwall
@@ -581,14 +581,14 @@ Depends: libc, coreutils, coreutils-base64, coreutils-nohup, coreutils-timeout, 
 Source: feeds/base/custom_packages/luci-app-passwall
 SourceName: luci-app-passwall
 Section: luci
-SourceDateEpoch: 1797461777
+SourceDateEpoch: 1797519340
 URL: https://github.com/openwrt/luci
 Maintainer: OpenWrt LuCI community
 Architecture: all
 Installed-Size: 3297280
 Filename: luci-app-passwall_26.12.13-r1_all.ipk
-Size: 881239
-SHA256sum: 0f0420ee438958a1184b13b020667eb98ef0b8a6e226c6786a9cc35a82bb3ef7
+Size: 881252
+SHA256sum: 5bafe9f7c6d69a25a1894a458555d790b4e36a07819a8b881494700747d61efe
 Description:  LuCI support for PassWall
 
 Package: luci-app-pon-status
@@ -1036,12 +1036,12 @@ Depends: libc, luci-app-passwall
 Source: feeds/base/custom_packages/luci-app-passwall
 SourceName: luci-app-passwall
 Section: luci
-SourceDateEpoch: 1797461777
+SourceDateEpoch: 1797519340
 Architecture: all
 Installed-Size: 51200
 Filename: luci-i18n-passwall-zh-cn_26.12.13_all.ipk
-Size: 17842
-SHA256sum: 3ec9153b99f0e5366ce75c13d7f336d5c963de1884048940e720076f092a48bd
+Size: 17904
+SHA256sum: 1863fe0ea0827691159fa25c148544e2fe38abde585781b879da7fee79338bed
 Description:  Translation for luci-app-passwall - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-passwall2-zh-cn
@@ -1050,12 +1050,12 @@ Depends: libc, luci-app-passwall2
 Source: feeds/base/custom_packages/luci-app-passwall2
 SourceName: luci-app-passwall2
 Section: luci
-SourceDateEpoch: 1797433715
+SourceDateEpoch: 1797519340
 Architecture: all
 Installed-Size: 61440
 Filename: luci-i18n-passwall2-zh-cn_26.12.1_all.ipk
-Size: 21881
-SHA256sum: 0c40c1eedaa0cd7cdf443f29057767fa417e03d823a8ca8e395d6b1cdbbf4d59
+Size: 21969
+SHA256sum: ddf33131e24396517f5861979359869812ac6e0b99ab767079741ac7890199aa
 Description:  Translation for luci-app-passwall2 - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-quickfile-zh-cn
@@ -1432,14 +1432,14 @@ SourceName: microsocks
 License: MIT
 LicenseFiles: COPYING
 Section: net
-SourceDateEpoch: 1797461777
+SourceDateEpoch: 1797519340
 URL: https://github.com/rofl0r/microsocks
 Maintainer: lean
 Architecture: x86_64
 Installed-Size: 30720
 Filename: microsocks_1.0.5-r2_x86_64.ipk
-Size: 6749
-SHA256sum: b7106e91b87444c6c81b0a8c955ac2209fda7b1d4ade58252a512b92a20c4c07
+Size: 6748
+SHA256sum: 314516f20c4522a0334c15137b46c27b382cd83025dc961fda9866027d65ff3a
 Description:  A SOCKS5 service that you can run on your remote boxes to tunnel connections
  through them, if for some reason SSH doesn't cut it for you.
  This version supports forwarding rules.
@@ -2132,13 +2132,13 @@ SourceName: tcping
 License: GPL-2.0-only
 LicenseFiles: license.txt
 Section: net
-SourceDateEpoch: 1797461777
+SourceDateEpoch: 1797519340
 URL: https://github.com/jlyo/tcping
 Architecture: x86_64
 Installed-Size: 20480
 Filename: tcping_0.3-r1_x86_64.ipk
-Size: 4425
-SHA256sum: d53076c3629a8cc05c85a6be80684175666a20a08fef1dd4276ac70ca927fd0d
+Size: 4438
+SHA256sum: 4514253e6449ae9fea1b89cba36fc455dea0370aa35a391d93a2f14d90a2d3e9
 Description:  tcping measures the latency of a tcp-connection
 
 Package: ua2f
@@ -2184,14 +2184,14 @@ SourceName: v2ray-geodata
 License: CC-BY-SA-4.0
 LicenseFiles: LICENSE
 Section: net
-SourceDateEpoch: 1797433715
+SourceDateEpoch: 1797519340
 URL: https://www.v2fly.org
 Maintainer: Tianling Shen <cnsztl@immortalwrt.org>
 Architecture: all
 Installed-Size: 16435200
 Filename: v2ray-geoip_202612100020.1_all.ipk
-Size: 3427995
-SHA256sum: 6df54eeaa055cb6f74cfa74446df6f0ab599b6bcf5628418592179e8da7feba7
+Size: 3427798
+SHA256sum: 3240c757746bd73ab33cc0b1b4de3ac2e8078620e9fa8121490d759b97f1c623
 Description:  GeoIP List for V2Ray
 
 Package: v2ray-geosite
@@ -2202,14 +2202,14 @@ SourceName: v2ray-geodata
 License: MIT
 LicenseFiles: LICENSE
 Section: net
-SourceDateEpoch: 1797433715
+SourceDateEpoch: 1797519340
 URL: https://www.v2fly.org
 Maintainer: Tianling Shen <cnsztl@immortalwrt.org>
 Architecture: all
 Installed-Size: 11735040
 Filename: v2ray-geosite_202612102204.1_all.ipk
-Size: 3854134
-SHA256sum: 53d789a138a04a1d32ebe0838bf4fc8bb7506588a8112859083ff2b4ede85810
+Size: 3854147
+SHA256sum: 082778d6c8f509ab8767d21582e42c89cdcfba4210657b1e9662bb344b205c27
 Description:  Geosite List for V2Ray
 
 Package: v2ray-plugin
@@ -2236,12 +2236,12 @@ Depends: libc
 Source: feeds/base/custom_packages/vmlinux-btf
 SourceName: vmlinux-btf
 Section: kernel
-SourceDateEpoch: 1797309439
+SourceDateEpoch: 1797519340
 Architecture: x86_64
 Installed-Size: 1003520
 Filename: vmlinux-btf_6.6.119-r10_x86_64.ipk
-Size: 345737
-SHA256sum: 482873f35f1b248b408560407197c174a137ff8e544a06effac6f669ec0bfd74
+Size: 345734
+SHA256sum: 87512239533551c4d73556592ecf3159095c1113631be055e1287c1f5d6bd06b
 Description:  Generates detached kernel BTF from target kernel headers and config,
  enabling CO-RE eBPF programs on OpenWrt without rebuilding the kernel.
 

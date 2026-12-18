@@ -36,8 +36,8 @@ URL: https://github.com/zfl9/chinadns-ng
 Architecture: aarch64_cortex-a72
 Installed-Size: 522240
 Filename: chinadns-ng_2025.08.09-r1_aarch64_cortex-a72.ipk
-Size: 269735
-SHA256sum: 07f159eeb41656fdb68cc65413d162954991c1a3cecaa2429dcdb9d4dc69342d
+Size: 269740
+SHA256sum: 00587b305f7d426f09dca3857ffd70d07b93e88256981337dd3bf43635d8b8ab
 Description:  ChinaDNS next generation, refactoring with epoll and ipset.
 
 Package: clashoo
@@ -101,8 +101,8 @@ URL: http://dns2socks.sourceforge.net/
 Architecture: aarch64_cortex-a72
 Installed-Size: 71680
 Filename: dns2socks_2.1-r3_aarch64_cortex-a72.ipk
-Size: 11837
-SHA256sum: 3aa3309b15c4cc82ffc7af89b7e2d553bff90037ca66ed33349bb1cee35a8d6f
+Size: 11841
+SHA256sum: 009bfbd2c8be4da6549a1fe7f486a8e5c72cead9b462d0691843c99e6353fdd9
 Description:  This is a command line utility to resolve DNS requests via
  a SOCKS tunnel like Tor or a HTTP proxy.
 
@@ -156,8 +156,8 @@ URL: https://github.com/snowie2000/geoview
 Architecture: aarch64_cortex-a72
 Installed-Size: 7208960
 Filename: geoview_0.2.9-r1_aarch64_cortex-a72.ipk
-Size: 2755184
-SHA256sum: 1724c082abbf5859fe03a472b519578dccd0cab9943503249a3c78e2575d0dec
+Size: 2755257
+SHA256sum: 7451c2acb6591636774100b047b0f568c0f73ce72611b38f2040bd0fa56ea830
 Description:  geoview is a handy tool to extract useful information from geo* files.
 
 Package: hysteria
@@ -455,10 +455,10 @@ Depends: libc, coreutils, coreutils-base64, coreutils-nohup, coreutils-timeout, 
 Section: luci
 URL: https://github.com/openwrt/luci
 Architecture: all
-Installed-Size: 1515520
+Installed-Size: 1525760
 Filename: luci-app-passwall2_26.12.1-r1_all.ipk
-Size: 387253
-SHA256sum: 8f0592ec95f07681b0eeb328bea853a32a8923a9944e7d28d99a18cbee3a1821
+Size: 388510
+SHA256sum: c986bf926f0e755996496f030805d91607000a9b6c8a514f847a9c9a61b59d0e
 Description:  LuCI support for PassWall 2
 
 Package: luci-app-passwall
@@ -467,10 +467,10 @@ Depends: libc, coreutils, coreutils-base64, coreutils-nohup, coreutils-timeout, 
 Section: luci
 URL: https://github.com/openwrt/luci
 Architecture: all
-Installed-Size: 3297280
+Installed-Size: 3307520
 Filename: luci-app-passwall_26.12.13-r1_all.ipk
-Size: 881252
-SHA256sum: 5bafe9f7c6d69a25a1894a458555d790b4e36a07819a8b881494700747d61efe
+Size: 882267
+SHA256sum: 88ae25bb8c523c1319b1b479b447df65147410925c371802f37a769ec9c4b836
 Description:  LuCI support for PassWall
 
 Package: luci-app-pon-status
@@ -847,8 +847,8 @@ Section: luci
 Architecture: all
 Installed-Size: 51200
 Filename: luci-i18n-passwall-zh-cn_26.12.13_all.ipk
-Size: 17904
-SHA256sum: 1863fe0ea0827691159fa25c148544e2fe38abde585781b879da7fee79338bed
+Size: 17912
+SHA256sum: 5665c4ec43ea72ecbf65d2e56a046aa55567a5b41374be5ce2bec2ac54f32f84
 Description:  Translation for luci-app-passwall - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-passwall2-zh-cn
@@ -858,8 +858,8 @@ Section: luci
 Architecture: all
 Installed-Size: 61440
 Filename: luci-i18n-passwall2-zh-cn_26.12.1_all.ipk
-Size: 21969
-SHA256sum: ddf33131e24396517f5861979359869812ac6e0b99ab767079741ac7890199aa
+Size: 21974
+SHA256sum: 7f441ebb488839cab0116d1e9ef5a6493676c295f67fcd18c276060b471ac8b3
 Description:  Translation for luci-app-passwall2 - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-quickfile-zh-cn
@@ -1151,8 +1151,8 @@ URL: https://github.com/rofl0r/microsocks
 Architecture: aarch64_cortex-a72
 Installed-Size: 71680
 Filename: microsocks_1.0.5-r2_aarch64_cortex-a72.ipk
-Size: 7202
-SHA256sum: 85eb52e1b0b387382601a8d1ce435652403fbe614da096de8937e84de97e9a4c
+Size: 7204
+SHA256sum: 9113b370a9fa2d3c2ceecfb5e1785309888244b0c17b7ce23a86900b0753f38e
 Description:  A SOCKS5 service that you can run on your remote boxes to tunnel connections
  through them, if for some reason SSH doesn't cut it for you.
  This version supports forwarding rules.
@@ -1637,16 +1637,16 @@ SHA256sum: eb2aa793767a106990c890121a0d45ea2add569e49f983786f95258048c1c6a0
 Description:  Simple-obfs is a simple obfusacting tool, designed as plugin server of shadowsocks.
 
 Package: sing-box
-Version: 1.14.9-r1
+Version: 1.14.10-r1
 Depends: libc, ca-bundle, kmod-inet-diag, kmod-netlink-diag, kmod-tun
 License: GPL-3.0-or-later
 Section: net
 URL: https://sing-box.sagernet.org/
 Architecture: aarch64_cortex-a72
-Installed-Size: 58009600
-Filename: sing-box_1.14.9-r1_aarch64_cortex-a72.ipk
-Size: 20032261
-SHA256sum: c0b9978e60fcad7abb60c70c60b6a50e19c04ec989923b48a73c76bf8d6e905c
+Installed-Size: 58142720
+Filename: sing-box_1.14.10-r1_aarch64_cortex-a72.ipk
+Size: 20070633
+SHA256sum: 91625429817165471b5345decee92fee09fa5fddc4dcef282e4b985ccfe7197a
 Description:  Sing-box is a universal proxy platform which supports hysteria, SOCKS, Shadowsocks,
  ShadowTLS, Tor, trojan, VLess, VMess, WireGuard and so on.
 
@@ -1687,8 +1687,8 @@ URL: https://github.com/jlyo/tcping
 Architecture: aarch64_cortex-a72
 Installed-Size: 71680
 Filename: tcping_0.3-r1_aarch64_cortex-a72.ipk
-Size: 4323
-SHA256sum: b49c7c1509867b6e621c8a936a269ba7ca2128d54b348cc235750d320a0482b6
+Size: 4326
+SHA256sum: 31134e038e4879dbfbe30030a6e911430e459f72636d5fbed9d6619e37bebd3e
 Description:  tcping measures the latency of a tcp-connection
 
 Package: ua2f
@@ -1726,8 +1726,8 @@ URL: https://www.v2fly.org
 Architecture: all
 Installed-Size: 16435200
 Filename: v2ray-geoip_202612100020.1_all.ipk
-Size: 3427798
-SHA256sum: 3240c757746bd73ab33cc0b1b4de3ac2e8078620e9fa8121490d759b97f1c623
+Size: 3427778
+SHA256sum: 3e1b3359e77614725b6772d4ed54949420a96ce348d24e62f20060adedead8a9
 Description:  GeoIP List for V2Ray
 
 Package: v2ray-geosite
@@ -1739,8 +1739,8 @@ URL: https://www.v2fly.org
 Architecture: all
 Installed-Size: 11735040
 Filename: v2ray-geosite_202612102204.1_all.ipk
-Size: 3854147
-SHA256sum: 082778d6c8f509ab8767d21582e42c89cdcfba4210657b1e9662bb344b205c27
+Size: 3854161
+SHA256sum: 414cfe80b9eac381866782ea6ca75eb973f4968bd6ecca95bf8c7e56750e2eb9
 Description:  Geosite List for V2Ray
 
 Package: v2ray-plugin

@@ -45,14 +45,14 @@ SourceName: chinadns-ng
 License: AGPL-3.0-only
 LicenseFiles: LICENSE
 Section: net
-SourceDateEpoch: 1797519340
+SourceDateEpoch: 1797625613
 URL: https://github.com/zfl9/chinadns-ng
 Maintainer: sbwml <admin@cooluc.com>
 Architecture: aarch64_generic
 Installed-Size: 593920
 Filename: chinadns-ng_2025.08.09-r1_aarch64_generic.ipk
-Size: 287100
-SHA256sum: 894463beceafe9136e7cf9a2d73a1d992982145248cf3b653189490a43bb33e5
+Size: 287120
+SHA256sum: 4dbf69c9faa7017b7b814a7298e22522c305205e93a9d392aeac1d8f1182b8c8
 Description:  ChinaDNS next generation, refactoring with epoll and ipset.
 
 Package: clashoo
@@ -130,14 +130,14 @@ Source: feeds/base/custom_packages/dns2socks
 SourceName: dns2socks
 License: BSD-3-Clause
 Section: net
-SourceDateEpoch: 1797519340
+SourceDateEpoch: 1797625613
 URL: http://dns2socks.sourceforge.net/
 Maintainer: ghostmaker
 Architecture: aarch64_generic
 Installed-Size: 71680
 Filename: dns2socks_2.1-r3_aarch64_generic.ipk
 Size: 11839
-SHA256sum: de2a269374b20ba63f2a3d4953779b61d05f1b3e32fc106a90920311105266e2
+SHA256sum: 4a1111c20cb36091813e2dfa74f880b1c1df0f508d33d5f5cffd8869ffccc633
 Description:  This is a command line utility to resolve DNS requests via
  a SOCKS tunnel like Tor or a HTTP proxy.
 
@@ -203,14 +203,14 @@ SourceName: geoview
 License: Apache-2.0
 LicenseFiles: LICENSE
 Section: net
-SourceDateEpoch: 1797519340
+SourceDateEpoch: 1797625613
 URL: https://github.com/snowie2000/geoview
 Maintainer: snowie2000
 Architecture: aarch64_generic
 Installed-Size: 7208960
 Filename: geoview_0.2.9-r1_aarch64_generic.ipk
-Size: 2755180
-SHA256sum: 589338ec450c57c97ebe7a87b8bd9678a581dc1b406360468e1ee1fc7411e046
+Size: 2755250
+SHA256sum: 015b7cb6e9a60e1ff2b64507d15ab651a9c851c3b61c3b75dbf3ae1acebaf459
 Description:  geoview is a handy tool to extract useful information from geo* files.
 
 Package: hysteria
@@ -595,14 +595,14 @@ Depends: libc, coreutils, coreutils-base64, coreutils-nohup, coreutils-timeout, 
 Source: feeds/base/custom_packages/luci-app-passwall2
 SourceName: luci-app-passwall2
 Section: luci
-SourceDateEpoch: 1797519340
+SourceDateEpoch: 1797625613
 URL: https://github.com/openwrt/luci
 Maintainer: OpenWrt LuCI community
 Architecture: all
-Installed-Size: 1515520
+Installed-Size: 1525760
 Filename: luci-app-passwall2_26.12.1-r1_all.ipk
-Size: 387253
-SHA256sum: 8f0592ec95f07681b0eeb328bea853a32a8923a9944e7d28d99a18cbee3a1821
+Size: 388510
+SHA256sum: c986bf926f0e755996496f030805d91607000a9b6c8a514f847a9c9a61b59d0e
 Description:  LuCI support for PassWall 2
 
 Package: luci-app-passwall
@@ -611,14 +611,14 @@ Depends: libc, coreutils, coreutils-base64, coreutils-nohup, coreutils-timeout, 
 Source: feeds/base/custom_packages/luci-app-passwall
 SourceName: luci-app-passwall
 Section: luci
-SourceDateEpoch: 1797519340
+SourceDateEpoch: 1797625613
 URL: https://github.com/openwrt/luci
 Maintainer: OpenWrt LuCI community
 Architecture: all
-Installed-Size: 3297280
+Installed-Size: 3307520
 Filename: luci-app-passwall_26.12.13-r1_all.ipk
-Size: 881252
-SHA256sum: 5bafe9f7c6d69a25a1894a458555d790b4e36a07819a8b881494700747d61efe
+Size: 882267
+SHA256sum: 88ae25bb8c523c1319b1b479b447df65147410925c371802f37a769ec9c4b836
 Description:  LuCI support for PassWall
 
 Package: luci-app-pon-status
@@ -1098,12 +1098,12 @@ Depends: libc, luci-app-passwall
 Source: feeds/base/custom_packages/luci-app-passwall
 SourceName: luci-app-passwall
 Section: luci
-SourceDateEpoch: 1797519340
+SourceDateEpoch: 1797625613
 Architecture: all
 Installed-Size: 51200
 Filename: luci-i18n-passwall-zh-cn_26.12.13_all.ipk
-Size: 17904
-SHA256sum: 1863fe0ea0827691159fa25c148544e2fe38abde585781b879da7fee79338bed
+Size: 17912
+SHA256sum: 5665c4ec43ea72ecbf65d2e56a046aa55567a5b41374be5ce2bec2ac54f32f84
 Description:  Translation for luci-app-passwall - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-passwall2-zh-cn
@@ -1112,12 +1112,12 @@ Depends: libc, luci-app-passwall2
 Source: feeds/base/custom_packages/luci-app-passwall2
 SourceName: luci-app-passwall2
 Section: luci
-SourceDateEpoch: 1797519340
+SourceDateEpoch: 1797625613
 Architecture: all
 Installed-Size: 61440
 Filename: luci-i18n-passwall2-zh-cn_26.12.1_all.ipk
-Size: 21969
-SHA256sum: ddf33131e24396517f5861979359869812ac6e0b99ab767079741ac7890199aa
+Size: 21974
+SHA256sum: 7f441ebb488839cab0116d1e9ef5a6493676c295f67fcd18c276060b471ac8b3
 Description:  Translation for luci-app-passwall2 - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-quickfile-zh-cn
@@ -1494,14 +1494,14 @@ SourceName: microsocks
 License: MIT
 LicenseFiles: COPYING
 Section: net
-SourceDateEpoch: 1797519340
+SourceDateEpoch: 1797625613
 URL: https://github.com/rofl0r/microsocks
 Maintainer: lean
 Architecture: aarch64_generic
 Installed-Size: 71680
 Filename: microsocks_1.0.5-r2_aarch64_generic.ipk
-Size: 7203
-SHA256sum: 31ffa774c56798430a871851db2dc6f06c7fdc4a85f738ed3fe8afb1867b130b
+Size: 7205
+SHA256sum: 729e6b47358b0ace93b6552b7fd5351ef8713edde81eeeea8882ecdcb83ca922
 Description:  A SOCKS5 service that you can run on your remote boxes to tunnel connections
  through them, if for some reason SSH doesn't cut it for you.
  This version supports forwarding rules.
@@ -2129,7 +2129,7 @@ SHA256sum: 8b330c065605676a084781830ed8f61cba7d6b2f52688314e0b707c80e235b83
 Description:  Simple-obfs is a simple obfusacting tool, designed as plugin server of shadowsocks.
 
 Package: sing-box
-Version: 1.14.9-r1
+Version: 1.14.10-r1
 Depends: libc, ca-bundle, kmod-inet-diag, kmod-netlink-diag, kmod-tun
 Source: feeds/base/custom_packages/sing-box
 SourceName: sing-box
@@ -2137,14 +2137,14 @@ License: GPL-3.0-or-later
 LicenseFiles: LICENSE
 Section: net
 Require-User: sing-box=5566:sing-box=5566
-SourceDateEpoch: 1796983214
+SourceDateEpoch: 1797625613
 URL: https://sing-box.sagernet.org/
 Maintainer: Tianling Shen <cnsztl@immortalwrt.org>
 Architecture: aarch64_generic
-Installed-Size: 58009600
-Filename: sing-box_1.14.9-r1_aarch64_generic.ipk
-Size: 20032259
-SHA256sum: ab3fba99287d4c6728c04bede96512626e52a32fa1cd3e25aec2018158a5192e
+Installed-Size: 58142720
+Filename: sing-box_1.14.10-r1_aarch64_generic.ipk
+Size: 20070630
+SHA256sum: d22c947a9dd871cee924c4d8c7fec8df67291f58ddbd17da32036b9040559e45
 Description:  Sing-box is a universal proxy platform which supports hysteria, SOCKS, Shadowsocks,
  ShadowTLS, Tor, trojan, VLess, VMess, WireGuard and so on.
 
@@ -2194,13 +2194,13 @@ SourceName: tcping
 License: GPL-2.0-only
 LicenseFiles: license.txt
 Section: net
-SourceDateEpoch: 1797519340
+SourceDateEpoch: 1797625613
 URL: https://github.com/jlyo/tcping
 Architecture: aarch64_generic
 Installed-Size: 71680
 Filename: tcping_0.3-r1_aarch64_generic.ipk
-Size: 4322
-SHA256sum: 972e5e1cb86ffbbead69599071c4329b63e7597c6d73058261de8933bbea2f73
+Size: 4319
+SHA256sum: 8d9b9df8be81d1738c0222ef92859cf314c9ef122eca30207b1d02fce00945b9
 Description:  tcping measures the latency of a tcp-connection
 
 Package: ua2f
@@ -2246,14 +2246,14 @@ SourceName: v2ray-geodata
 License: CC-BY-SA-4.0
 LicenseFiles: LICENSE
 Section: net
-SourceDateEpoch: 1797519340
+SourceDateEpoch: 1797625613
 URL: https://www.v2fly.org
 Maintainer: Tianling Shen <cnsztl@immortalwrt.org>
 Architecture: all
 Installed-Size: 16435200
 Filename: v2ray-geoip_202612100020.1_all.ipk
-Size: 3427798
-SHA256sum: 3240c757746bd73ab33cc0b1b4de3ac2e8078620e9fa8121490d759b97f1c623
+Size: 3427778
+SHA256sum: 3e1b3359e77614725b6772d4ed54949420a96ce348d24e62f20060adedead8a9
 Description:  GeoIP List for V2Ray
 
 Package: v2ray-geosite
@@ -2264,14 +2264,14 @@ SourceName: v2ray-geodata
 License: MIT
 LicenseFiles: LICENSE
 Section: net
-SourceDateEpoch: 1797519340
+SourceDateEpoch: 1797625613
 URL: https://www.v2fly.org
 Maintainer: Tianling Shen <cnsztl@immortalwrt.org>
 Architecture: all
 Installed-Size: 11735040
 Filename: v2ray-geosite_202612102204.1_all.ipk
-Size: 3854147
-SHA256sum: 082778d6c8f509ab8767d21582e42c89cdcfba4210657b1e9662bb344b205c27
+Size: 3854161
+SHA256sum: 414cfe80b9eac381866782ea6ca75eb973f4968bd6ecca95bf8c7e56750e2eb9
 Description:  Geosite List for V2Ray
 
 Package: v2ray-plugin

@@ -658,6 +658,24 @@ Size: 528551
 SHA256sum: fcc77e2988a4c37e9f5eda42d7c830b828a85761098bd1bdfc7ef3289395e910
 Description:  LuCI support for SSR-Plus (Multi-protocol Proxy)
 
+Package: luci-app-taskmanager
+Version: 1.4.5-r1
+Depends: libc, luci-base, rpcd-mod-ucode
+Source: feeds/base/custom_packages/luci-app-taskmanager
+SourceName: luci-app-taskmanager
+License: Apache-2.0
+Section: luci
+SourceDateEpoch: 1797563069
+Maintainer: nuo12138 <41539650+nuo12138@users.noreply.github.com>
+Architecture: all
+Installed-Size: 143360
+Filename: luci-app-taskmanager_1.4.5-r1_all.ipk
+Size: 32960
+SHA256sum: dec9387f2710cb2fc76cc9c0746dfc4d335e04b14f8e1b1fed280a2a7666a2e2
+Description:  Windows 11-style real-time Task Manager for OpenWrt 24.10 / 25.x LuCI.
+ Displays real-time CPU (overall & per-core with kernel times), Memory composition,
+ Network throughput graphs, and a live sortable Process manager powered by ucode rpcd.
+
 Package: luci-app-ua2f
 Version: 26.166.28689~7af0cf3
 Depends: libc, ua2f

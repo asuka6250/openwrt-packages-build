@@ -36,8 +36,8 @@ URL: https://github.com/zfl9/chinadns-ng
 Architecture: aarch64_generic
 Installed-Size: 593920
 Filename: chinadns-ng_2025.08.09-r1_aarch64_generic.ipk
-Size: 287120
-SHA256sum: 4dbf69c9faa7017b7b814a7298e22522c305205e93a9d392aeac1d8f1182b8c8
+Size: 287109
+SHA256sum: 118f4abae5d4dd4a4c2988c51831f2457894bd26d33b5f70886c3fc57dab4c14
 Description:  ChinaDNS next generation, refactoring with epoll and ipset.
 
 Package: clashoo
@@ -101,8 +101,8 @@ URL: http://dns2socks.sourceforge.net/
 Architecture: aarch64_generic
 Installed-Size: 71680
 Filename: dns2socks_2.1-r3_aarch64_generic.ipk
-Size: 11839
-SHA256sum: 4a1111c20cb36091813e2dfa74f880b1c1df0f508d33d5f5cffd8869ffccc633
+Size: 11833
+SHA256sum: f2c293c958d3de8dd32ac4bda115d79dec2cd61df096df59c21d111d03776e03
 Description:  This is a command line utility to resolve DNS requests via
  a SOCKS tunnel like Tor or a HTTP proxy.
 
@@ -398,8 +398,8 @@ Section: luci
 Architecture: aarch64_generic
 Installed-Size: 337920
 Filename: luci-app-maofan_1.3.1-r1_aarch64_generic.ipk
-Size: 83144
-SHA256sum: 9e2ffbdacdf889d46ead9ad6f6939b883d5a88ea0bb3333f675f0dce71daab37
+Size: 83222
+SHA256sum: 7af651a40dfe9119f022a95796277debdb325e1fb3b3c100e24d77785f1a25dc
 Description:  Maofan app
 
 Package: luci-app-momo
@@ -469,8 +469,8 @@ URL: https://github.com/openwrt/luci
 Architecture: all
 Installed-Size: 3307520
 Filename: luci-app-passwall_26.12.13-r1_all.ipk
-Size: 882267
-SHA256sum: 88ae25bb8c523c1319b1b479b447df65147410925c371802f37a769ec9c4b836
+Size: 885050
+SHA256sum: ed6f04168a3f12f34779a69027f4b89e90ce1a65b74daec285bfb4257ff63830
 Description:  LuCI support for PassWall
 
 Package: luci-app-pon-status
@@ -847,8 +847,8 @@ Section: luci
 Architecture: all
 Installed-Size: 51200
 Filename: luci-i18n-passwall-zh-cn_26.12.13_all.ipk
-Size: 17912
-SHA256sum: 5665c4ec43ea72ecbf65d2e56a046aa55567a5b41374be5ce2bec2ac54f32f84
+Size: 18037
+SHA256sum: 907ed80fbaedc7e7bef6e427decb8f085be784a6d24327c23b877fd44f89cc4c
 Description:  Translation for luci-app-passwall - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-passwall2-zh-cn
@@ -976,16 +976,17 @@ SHA256sum: e304161a2b4542cea99038f507825174cac4ea0583ec6cc96c14b4e885e038b2
 Description:  Aurora Theme (A modern browser theme built with Vite and Tailwind CSS)
 
 Package: luci-theme-design
-Version: 7.1-r20261216
-Depends: libc
+Version: 7.2-r20261217
+Depends: libc, luci-base
+Provides: luci-app-design-config
 License: Apache-2.0
 Section: luci
 URL: https://github.com/openwrt/luci
 Architecture: all
-Installed-Size: 655360
-Filename: luci-theme-design_7.1-r20261216_all.ipk
-Size: 317503
-SHA256sum: 12af6e8372dc3c0820099e7e0cb75f805782dd51816a729b44eacb3c043a5bba
+Installed-Size: 665600
+Filename: luci-theme-design_7.2-r20261217_all.ipk
+Size: 321374
+SHA256sum: cc0c4ea1a3ee77425bd885abc546c36d625900bcf2593e4301dc6e57b705c699
 Description:  Design Theme
 
 Package: luci-theme-fluent-lite
@@ -1059,8 +1060,8 @@ Section: luci
 Architecture: aarch64_generic
 Installed-Size: 174080
 Filename: luci-theme-maofan_1.3.1-r1_aarch64_generic.ipk
-Size: 37652
-SHA256sum: 8ce23f47fc7603c435559d3d86619eaa56256bd8f7d96a5c7545442af873bd88
+Size: 37645
+SHA256sum: 2a174bf5cdcf392ab6bb023569bc46eb8133f4f9fe5d2be6abb912190a9f6347
 Description:  Maofan theme
 
 Package: luci-theme-material3
@@ -1124,8 +1125,8 @@ Section: luci
 Architecture: aarch64_generic
 Installed-Size: 245760
 Filename: maofan-data_1.3.1-r1_aarch64_generic.ipk
-Size: 66644
-SHA256sum: 9dc2d40715fd48f435361747bdf69ae79b3625c26044735f4bfd3a85bc35f3e1
+Size: 66625
+SHA256sum: ad4ba95df84adb20e4a10374c662103185083c0a461acdce184c481619ff453a
 Description:  MaoFan OpenWrt telemetry collector & backend
 
 Package: maofan-stun
@@ -1137,8 +1138,8 @@ URL: https://github.com/huladabang/luci-theme-maofan
 Architecture: aarch64_generic
 Installed-Size: 71680
 Filename: maofan-stun_1.3.1-r1_aarch64_generic.ipk
-Size: 9047
-SHA256sum: e1be20968be77ca446b278fa15e6c35fa74a207d502bec3c48af1dde26df6855
+Size: 9044
+SHA256sum: ae4652e32dcac0e8c625d98296a7f02db6787f67dfcb7b27527c034b6e249bc5
 Description:  Lightweight standalone C RFC 5780 dual-socket STUN NAT classifier
  used by MaoFan OpenWrt dashboard (luci-app-maofan / maofan-data).
 
@@ -1151,8 +1152,8 @@ URL: https://github.com/rofl0r/microsocks
 Architecture: aarch64_generic
 Installed-Size: 71680
 Filename: microsocks_1.0.5-r2_aarch64_generic.ipk
-Size: 7205
-SHA256sum: 729e6b47358b0ace93b6552b7fd5351ef8713edde81eeeea8882ecdcb83ca922
+Size: 7206
+SHA256sum: 35e28870052d69d4795cf96a4e1cca906d02e85a3dac96bb0d68047337f8ed65
 Description:  A SOCKS5 service that you can run on your remote boxes to tunnel connections
  through them, if for some reason SSH doesn't cut it for you.
  This version supports forwarding rules.
@@ -1687,8 +1688,8 @@ URL: https://github.com/jlyo/tcping
 Architecture: aarch64_generic
 Installed-Size: 71680
 Filename: tcping_0.3-r1_aarch64_generic.ipk
-Size: 4319
-SHA256sum: 8d9b9df8be81d1738c0222ef92859cf314c9ef122eca30207b1d02fce00945b9
+Size: 4317
+SHA256sum: 6ec330fa678832a84f8a1babb24a4bba25ebc10ef1bd4832134126afe04e30e7
 Description:  tcping measures the latency of a tcp-connection
 
 Package: ua2f

@@ -512,18 +512,18 @@ SHA256sum: dab61c7d3974c2fab0dd64afe3a75c4fe557b1cc5d62c5ec2eca7d4eac9cfc75
 Description:  Manage the Lucky service and its basic web settings.
 
 Package: luci-app-maofan
-Version: 1.3.0-r1
+Version: 1.3.1-r1
 Depends: libc, luci-base, maofan-data
 Source: feeds/base/custom_packages/packages/luci-app-maofan
 SourceName: luci-app-maofan
 License: Apache-2.0
 Section: luci
-SourceDateEpoch: 1797163596
+SourceDateEpoch: 1797653827
 Architecture: aarch64_cortex-a53
 Installed-Size: 337920
-Filename: luci-app-maofan_1.3.0-r1_aarch64_cortex-a53.ipk
-Size: 82999
-SHA256sum: 32f6d2b4915be38fa66d0e3382289a0bed5e49e2e332bc61ee6376834bb3afae
+Filename: luci-app-maofan_1.3.1-r1_aarch64_cortex-a53.ipk
+Size: 83146
+SHA256sum: b3a5450182ac1e29ec0635c34fa92ec16a8da1e955a647ff35dd279d28739000
 Description:  Maofan app
 
 Package: luci-app-momo
@@ -1370,18 +1370,18 @@ SHA256sum: a11098b89ba84edc7ba2f52e087a0f9a4f3565c72bf6a8b17eb092aca6003cbd
 Description:  Kucat Theme by sirpdboy
 
 Package: luci-theme-maofan
-Version: 1.3.0-r1
+Version: 1.3.1-r1
 Depends: libc, luci-base
 Source: feeds/base/custom_packages/packages/luci-theme-maofan
 SourceName: luci-theme-maofan
 License: Apache-2.0
 Section: luci
-SourceDateEpoch: 1797163596
+SourceDateEpoch: 1797653827
 Architecture: aarch64_cortex-a53
 Installed-Size: 174080
-Filename: luci-theme-maofan_1.3.0-r1_aarch64_cortex-a53.ipk
-Size: 37660
-SHA256sum: 8a7214509d6b4e7371a5fb0bb54b08ad2c086de44fda21ce504a6b15dacfd235
+Filename: luci-theme-maofan_1.3.1-r1_aarch64_cortex-a53.ipk
+Size: 37655
+SHA256sum: a8ecbfa5c8c9b2ebe5bf0f18b793489498d931e830bebbab03f88afa8fe2f641
 Description:  Maofan theme
 
 Package: luci-theme-material3
@@ -1455,34 +1455,34 @@ Description:  Lucky provides IPv4/IPv6 port forwarding, DDNS, Wake-on-LAN,
  reverse proxy, ACME automation and related network services.
 
 Package: maofan-data
-Version: 1.3.0-r1
+Version: 1.3.1-r1
 Depends: libc, ucode, ucode-mod-fs, ucode-mod-ubus, ucode-mod-uci, rpcd
 Source: feeds/base/custom_packages/packages/maofan-data
 SourceName: maofan-data
 License: Apache-2.0
 Section: luci
-SourceDateEpoch: 1797163596
+SourceDateEpoch: 1797653827
 Architecture: aarch64_cortex-a53
-Installed-Size: 235520
-Filename: maofan-data_1.3.0-r1_aarch64_cortex-a53.ipk
-Size: 64123
-SHA256sum: ef3b5ba26f91dd8f0e8e0dd5f43cac0d43265a374aa7b932315560983db75468
+Installed-Size: 245760
+Filename: maofan-data_1.3.1-r1_aarch64_cortex-a53.ipk
+Size: 66650
+SHA256sum: 0315ded1392b94c3e60a59b6836a8b204417e75f6a6d900b0fd081a849e6849c
 Description:  MaoFan OpenWrt telemetry collector & backend
 
 Package: maofan-stun
-Version: 1.3.0-r1
+Version: 1.3.1-r1
 Depends: libc
 Source: feeds/base/custom_packages/packages/maofan-stun
 SourceName: maofan-stun
 License: Apache-2.0
 Section: net
-SourceDateEpoch: 1797163596
+SourceDateEpoch: 1797653827
 URL: https://github.com/huladabang/luci-theme-maofan
 Architecture: aarch64_cortex-a53
 Installed-Size: 71680
-Filename: maofan-stun_1.3.0-r1_aarch64_cortex-a53.ipk
-Size: 7215
-SHA256sum: e4d321efdd5ff7cdfd3ff4f878eceb4e01ce70d9050a27b93aaec012d5f1519c
+Filename: maofan-stun_1.3.1-r1_aarch64_cortex-a53.ipk
+Size: 9030
+SHA256sum: 0dc6b8b90748c7ff8496001177660069001e2d4d10ac6b0a8b6f8a24a0722157
 Description:  Lightweight standalone C RFC 5780 dual-socket STUN NAT classifier
  used by MaoFan OpenWrt dashboard (luci-app-maofan / maofan-data).
 

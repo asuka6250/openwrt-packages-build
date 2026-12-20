@@ -56,20 +56,20 @@ SHA256sum: 0d852097c23b3a28e121c352e3d8a54567a90347513fb8ca070f45c453e202f7
 Description:  ChinaDNS next generation, refactoring with epoll and ipset.
 
 Package: clashoo
-Version: 2026.12.14.1.19.35-r1
-Depends: libc, ca-bundle, curl, yq, firewall4, ip-full, coreutils-nohup, coreutils-timeout, kmod-inet-diag, kmod-nft-socket, kmod-nft-tproxy, kmod-tun, kmod-dummy, unzip
+Version: 2026.12.20.1.19.35-r1
+Depends: libc, ca-bundle, curl, yq, firewall4, ucode, ucode-mod-fs, ucode-mod-uci, ip-full, coreutils-nohup, coreutils-timeout, kmod-inet-diag, kmod-nft-socket, kmod-nft-tproxy, kmod-tun, kmod-dummy, unzip
 Provides: mihomo, clash-meta
 Source: feeds/base/custom_packages/openwrt-clashoo/clashoo
 SourceName: clashoo
 License: GPL3.0+
 Section: net
-SourceDateEpoch: 1797309439
+SourceDateEpoch: 1797760673
 Maintainer: kenzok8
 Architecture: aarch64_cortex-a53
-Installed-Size: 58480640
-Filename: clashoo_2026.12.14.1.19.35-r1_aarch64_cortex-a53.ipk
-Size: 21454178
-SHA256sum: 51356ee55bdd9e3694b54ee2a85d3db5b4276342c552b4e3c6ec0ffb1151334b
+Installed-Size: 58470400
+Filename: clashoo_2026.12.20.1.19.35-r1_aarch64_cortex-a53.ipk
+Size: 21450127
+SHA256sum: 947134477726be3a9e9ae5a8d7fd4f71ddf24d171857a98aec32405e916aa646
 Description:  Mihomo proxy core with runtime environment for Clashoo.
 
 Package: cpufreq
@@ -367,18 +367,18 @@ SHA256sum: 362e0ce581602d75228a585856bbcde28a25d2e1d6dc25d3547d4ff5a4ab15c9
 Description:  LuCI configuration UI for the Aurora theme
 
 Package: luci-app-clashoo
-Version: 1.32.1-r1
+Version: 1.33.2-r1
 Depends: libc, luci-base, clashoo
 Source: feeds/base/custom_packages/openwrt-clashoo/luci-app-clashoo
 SourceName: luci-app-clashoo
 Section: luci
-SourceDateEpoch: 1797309439
+SourceDateEpoch: 1797760673
 Maintainer: kenzok8
 Architecture: all
-Installed-Size: 972800
-Filename: luci-app-clashoo_1.32.1-r1_all.ipk
-Size: 406241
-SHA256sum: 82f219dcb5c70889afec8e57a7eff6867aed541a5bacf6f2894eca2df61ec37d
+Installed-Size: 962560
+Filename: luci-app-clashoo_1.33.2-r1_all.ipk
+Size: 401834
+SHA256sum: 6202ee2f46cc968f802ad448bfac8f4017689d185b6f54e2e38a628531085df0
 Description:  LuCI web interface for Clashoo
 
 Package: luci-app-cpufreq
@@ -904,18 +904,18 @@ SHA256sum: ad0b439c069de9811cd16d8ed08f9c92681ef15b4454da2df4ec7f64961d26e7
 Description:  Translation for luci-app-aurora-config - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-clashoo-zh-cn
-Version: 1.32.1-r1
+Version: 1.33.2-r1
 Depends: libc, luci-app-clashoo
 Source: feeds/base/custom_packages/openwrt-clashoo/luci-app-clashoo
 SourceName: luci-app-clashoo
 Section: luci
-SourceDateEpoch: 1797309439
+SourceDateEpoch: 1797760673
 Maintainer: kenzok8
 Architecture: all
 Installed-Size: 30720
-Filename: luci-i18n-clashoo-zh-cn_1.32.1-r1_all.ipk
-Size: 12957
-SHA256sum: 6a3d0a7cf14fc2a36a0bee328a0e80ef3187dea8cf44d10d5ce1900edcf63979
+Filename: luci-i18n-clashoo-zh-cn_1.33.2-r1_all.ipk
+Size: 10876
+SHA256sum: 70f6ac0529d8dcfb4aa59af0dd4809ed99c209de37ae9cebada6f4c70d1f07e5
 Description:  luci-app-clashoo - Simplified Chinese (zh-cn)
 
 Package: luci-i18n-cpufreq-zh-cn
@@ -1321,21 +1321,21 @@ SHA256sum: b0ff86f9fbbe6529d137c8b6708416b3ed73dac8a087cccdefce436cb1c00c6e
 Description:  Fluent Theme for LuCI
 
 Package: luci-theme-footstrap
-Version: 26.339.23562~6ec2b8a
+Version: 26.354.35873~448e525
 Depends: libc, luci-base
 Source: feeds/base/custom_packages/luci-theme-footstrap/luci-theme-footstrap
 SourceName: luci-theme-footstrap
 License: Apache-2.0
 LicenseFiles: LICENSE
 Section: luci
-SourceDateEpoch: 1796452362
+SourceDateEpoch: 1797760673
 URL: https://github.com/VizzleTF/luci-theme-footstrap
 Maintainer: Ivan Kvashonkin <vizzlef@gmail.com>
 Architecture: all
 Installed-Size: 307200
-Filename: luci-theme-footstrap_26.339.23562~6ec2b8a_all.ipk
-Size: 74578
-SHA256sum: b3fe7075f32ac84ebbd0931bdf031d9067c2d59f269e0477b2d68b2b5a770e88
+Filename: luci-theme-footstrap_26.354.35873~448e525_all.ipk
+Size: 74671
+SHA256sum: b8ffc3768446713bf23fef0712add4a363ee5ea17423514457711e91c32352f1
 Description:  Footstrap Theme
 
 Package: luci-theme-glass

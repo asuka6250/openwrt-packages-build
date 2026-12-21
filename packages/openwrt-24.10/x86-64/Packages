@@ -41,16 +41,16 @@ SHA256sum: d9f597b743d884264e3e880e799c87dbb91cdc27febc739d74ef60727f7c6eea
 Description:  ChinaDNS next generation, refactoring with epoll and ipset.
 
 Package: clashoo
-Version: 2026.12.20.1.19.35-r2
+Version: 2026.12.20.1.19.35-r3
 Depends: libc, ca-bundle, curl, yq, firewall4, ucode, ucode-mod-fs, ucode-mod-uci, ip-full, coreutils-nohup, coreutils-timeout, kmod-inet-diag, kmod-nft-socket, kmod-nft-tproxy, kmod-tun, kmod-dummy, unzip
 Provides: mihomo, clash-meta
 License: GPL3.0+
 Section: net
 Architecture: x86_64
 Installed-Size: 63180800
-Filename: clashoo_2026.12.20.1.19.35-r2_x86_64.ipk
-Size: 23531998
-SHA256sum: 04fd7a52ca9e6c17f7291a41c99e0a61c7148505e0d597c5e462cdb802af5c8f
+Filename: clashoo_2026.12.20.1.19.35-r3_x86_64.ipk
+Size: 23528031
+SHA256sum: e6ed5cebac0dbbc7d61f17458c9f777bd05e1d3b5308d46762c4f9ba13b1a798
 Description:  Mihomo proxy core with runtime environment for Clashoo.
 
 Package: dae
@@ -276,8 +276,8 @@ Section: luci
 Architecture: all
 Installed-Size: 962560
 Filename: luci-app-clashoo_1.33.2-r1_all.ipk
-Size: 401807
-SHA256sum: 2068b8c79ab8176f6aabf35846e4f163e5325fc765147ffbe75a19b5cf205a1b
+Size: 401828
+SHA256sum: 7302b5671c601aa046d4e76bcc615f23074fb11a61693588995e59bf11aa132d
 Description:  LuCI web interface for Clashoo
 
 Package: luci-app-dae
@@ -679,7 +679,7 @@ Architecture: all
 Installed-Size: 30720
 Filename: luci-i18n-clashoo-zh-cn_1.33.2-r1_all.ipk
 Size: 10874
-SHA256sum: 540db861f6427ff35d2c2d8a9fefd3d72890d816be6a6601f1de3f04d28124a4
+SHA256sum: 1f5749173cd6db8999eb94eff134150a0e6943fe1b23f9281383f33ccd7b08ee
 Description:  luci-app-clashoo - Simplified Chinese (zh-cn)
 
 Package: luci-i18n-dae-zh-cn
@@ -1693,8 +1693,8 @@ URL: https://www.v2fly.org
 Architecture: all
 Installed-Size: 16435200
 Filename: v2ray-geoip_202612100020.1_all.ipk
-Size: 3427676
-SHA256sum: e5af793f29a7ae2e08fd8d6304436d7c5965388b283f1e6973571b35e1df9445
+Size: 3427926
+SHA256sum: bf35d973e05907f5a0d51882a8ddf4eb209eb5861fe692f1982638707543c636
 Description:  GeoIP List for V2Ray
 
 Package: v2ray-geosite
@@ -1706,8 +1706,8 @@ URL: https://www.v2fly.org
 Architecture: all
 Installed-Size: 11735040
 Filename: v2ray-geosite_202612102204.1_all.ipk
-Size: 3854167
-SHA256sum: 0962fc59b040d91d46b63c3b418ed5c7702560bb4dc5746140cc97e61573681e
+Size: 3854144
+SHA256sum: e16376e0eeb40a589a9dd8a56823eae155c226113264499b4bc86e6c3c3f7b8d
 Description:  Geosite List for V2Ray
 
 Package: v2ray-plugin
@@ -1730,8 +1730,8 @@ Section: kernel
 Architecture: x86_64
 Installed-Size: 1003520
 Filename: vmlinux-btf_6.6.119-r10_x86_64.ipk
-Size: 345813
-SHA256sum: 5f69c6cc307b7d5dd0f145c86979990216e4bbd73f809caee401500a1f64a98b
+Size: 345744
+SHA256sum: b030de31eb5b4f901c754d1f29aea653df111964bf79aa41305ecfef4c3d5554
 Description:  Generates detached kernel BTF from target kernel headers and config,
  enabling CO-RE eBPF programs on OpenWrt without rebuilding the kernel.
 

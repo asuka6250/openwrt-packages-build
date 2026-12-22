@@ -45,14 +45,14 @@ SourceName: chinadns-ng
 License: AGPL-3.0-only
 LicenseFiles: LICENSE
 Section: net
-SourceDateEpoch: 1797785892
+SourceDateEpoch: 1797874803
 URL: https://github.com/zfl9/chinadns-ng
 Maintainer: sbwml <admin@cooluc.com>
 Architecture: aarch64_cortex-a53
 Installed-Size: 522240
 Filename: chinadns-ng_2025.08.09-r1_aarch64_cortex-a53.ipk
-Size: 269730
-SHA256sum: fdf293d03f2289817d6f18b17c6a61a5b918d49e5cd9783ca28603da88773797
+Size: 269740
+SHA256sum: 918339b0020cd9c18dc0fb93e5c6cfaa5f3a7e6e4fa8cdef0685670c1b612a2d
 Description:  ChinaDNS next generation, refactoring with epoll and ipset.
 
 Package: clashoo
@@ -63,13 +63,13 @@ Source: feeds/base/custom_packages/openwrt-clashoo/clashoo
 SourceName: clashoo
 License: GPL3.0+
 Section: net
-SourceDateEpoch: 1797827366
+SourceDateEpoch: 1797874803
 Maintainer: kenzok8
 Architecture: aarch64_cortex-a53
 Installed-Size: 58470400
 Filename: clashoo_2026.12.20.1.19.35-r3_aarch64_cortex-a53.ipk
-Size: 21451171
-SHA256sum: 81c2448a0137567c0ccb2dcbbb9a68e00ddee47fa24408b3192641357fc237d9
+Size: 21447462
+SHA256sum: a6d80b0b07f317a36bf2276cdcc207ae39238af91e898cad2d6009cce769c86b
 Description:  Mihomo proxy core with runtime environment for Clashoo.
 
 Package: cpufreq
@@ -130,14 +130,14 @@ Source: feeds/base/custom_packages/dns2socks
 SourceName: dns2socks
 License: BSD-3-Clause
 Section: net
-SourceDateEpoch: 1797785892
+SourceDateEpoch: 1797874803
 URL: http://dns2socks.sourceforge.net/
 Maintainer: ghostmaker
 Architecture: aarch64_cortex-a53
 Installed-Size: 71680
 Filename: dns2socks_2.1-r3_aarch64_cortex-a53.ipk
-Size: 11822
-SHA256sum: 2321040d570c8dc9d188543b09cccce86817c6e6c2170e7b012429473278875a
+Size: 11823
+SHA256sum: 786e0f1ee968c44261c120043cb6ad9ed0b999b57307eba503321d8c8574c3fd
 Description:  This is a command line utility to resolve DNS requests via
  a SOCKS tunnel like Tor or a HTTP proxy.
 
@@ -203,14 +203,14 @@ SourceName: geoview
 License: Apache-2.0
 LicenseFiles: LICENSE
 Section: net
-SourceDateEpoch: 1797785892
+SourceDateEpoch: 1797874803
 URL: https://github.com/snowie2000/geoview
 Maintainer: snowie2000
 Architecture: aarch64_cortex-a53
 Installed-Size: 7208960
 Filename: geoview_0.2.9-r1_aarch64_cortex-a53.ipk
-Size: 2755037
-SHA256sum: aaa56c18762f5f1e023f8076bf611dc846b816e5a30f06d06de8698a11bda061
+Size: 2755147
+SHA256sum: 42d137214281b189a44e0ac817b0c3bb383cb1ccedc5ae8dd3c2bc45e812e40d
 Description:  geoview is a handy tool to extract useful information from geo* files.
 
 Package: hysteria
@@ -372,13 +372,13 @@ Depends: libc, luci-base, clashoo
 Source: feeds/base/custom_packages/openwrt-clashoo/luci-app-clashoo
 SourceName: luci-app-clashoo
 Section: luci
-SourceDateEpoch: 1797827366
+SourceDateEpoch: 1797874803
 Maintainer: kenzok8
 Architecture: all
 Installed-Size: 962560
 Filename: luci-app-clashoo_1.33.2-r1_all.ipk
-Size: 401828
-SHA256sum: 7302b5671c601aa046d4e76bcc615f23074fb11a61693588995e59bf11aa132d
+Size: 401834
+SHA256sum: bdec2ac959e4325ab13e3dc23e83be7c2950f866e0aa534970518d414976a09b
 Description:  LuCI web interface for Clashoo
 
 Package: luci-app-cpufreq
@@ -431,18 +431,18 @@ SHA256sum: b2687d4572f224e9819da2d44742ef6b77876d588a0cae5450557ddad4b654bf
 Description:  LuCI app for dae dashboard
 
 Package: luci-app-daede
-Version: 1.17.1-r1
+Version: 1.18.0-r1
 Depends: libc, luci-base, curl, ucode-mod-socket, daed
 Source: feeds/base/custom_packages/luci-app-daede
 SourceName: luci-app-daede
 Section: luci
-SourceDateEpoch: 1797785892
+SourceDateEpoch: 1797874803
 Maintainer: kenzok8
 Architecture: all
 Installed-Size: 481280
-Filename: luci-app-daede_1.17.1-r1_all.ipk
-Size: 129498
-SHA256sum: 2753ac040b7bed1f4dac8495ee6341efa5881a501c40b7e88bce33f847227725
+Filename: luci-app-daede_1.18.0-r1_all.ipk
+Size: 132465
+SHA256sum: 9a5855b3df136fa96d2c09d2461c881edfe49504c19c30fc38bfa8f19ce0d98d
 Description:  LuCI web interface for managing dae or daed backends.
 
 Package: luci-app-homeproxy
@@ -512,18 +512,18 @@ SHA256sum: dab61c7d3974c2fab0dd64afe3a75c4fe557b1cc5d62c5ec2eca7d4eac9cfc75
 Description:  Manage the Lucky service and its basic web settings.
 
 Package: luci-app-maofan
-Version: 1.3.1-r1
+Version: 1.3.2-r1
 Depends: libc, luci-base, maofan-data
 Source: feeds/base/custom_packages/packages/luci-app-maofan
 SourceName: luci-app-maofan
 License: Apache-2.0
 Section: luci
-SourceDateEpoch: 1797708936
+SourceDateEpoch: 1797874803
 Architecture: aarch64_cortex-a53
 Installed-Size: 337920
-Filename: luci-app-maofan_1.3.1-r1_aarch64_cortex-a53.ipk
-Size: 83225
-SHA256sum: 5808f3ab8edb8c93c4e0222e28fd2ee03abbab03a820e226113ad5b2f214469c
+Filename: luci-app-maofan_1.3.2-r1_aarch64_cortex-a53.ipk
+Size: 84676
+SHA256sum: b23ef1ccefe1cd12a609833dadb89397acbd221f6a8bb756008e8e47554d41bc
 Description:  Maofan app
 
 Package: luci-app-momo
@@ -595,14 +595,14 @@ Depends: libc, coreutils, coreutils-base64, coreutils-nohup, coreutils-timeout, 
 Source: feeds/base/custom_packages/luci-app-passwall2
 SourceName: luci-app-passwall2
 Section: luci
-SourceDateEpoch: 1797785892
+SourceDateEpoch: 1797874803
 URL: https://github.com/openwrt/luci
 Maintainer: OpenWrt LuCI community
 Architecture: all
 Installed-Size: 1525760
 Filename: luci-app-passwall2_26.12.1-r1_all.ipk
-Size: 393319
-SHA256sum: bf9927cadbc5dc4a2e8d4923d4ca97953684cf5d05402efc91eb3517a04ce8e4
+Size: 393306
+SHA256sum: 4a706c5cdc6c504b2028bbad90e6a3e5fdd6236b2d91b4cb1374db079579cf4e
 Description:  LuCI support for PassWall 2
 
 Package: luci-app-passwall
@@ -611,14 +611,14 @@ Depends: libc, coreutils, coreutils-base64, coreutils-nohup, coreutils-timeout, 
 Source: feeds/base/custom_packages/luci-app-passwall
 SourceName: luci-app-passwall
 Section: luci
-SourceDateEpoch: 1797785892
+SourceDateEpoch: 1797874803
 URL: https://github.com/openwrt/luci
 Maintainer: OpenWrt LuCI community
 Architecture: all
 Installed-Size: 3317760
 Filename: luci-app-passwall_26.12.13-r1_all.ipk
-Size: 890693
-SHA256sum: 4964d746d01168518f706f93c319363da5eb751e55d93f5dcc63de8b3414ae57
+Size: 890825
+SHA256sum: 39eed7750b887c6b0ad47326aa3b315f15d77aacfcb44a3eb121cb339eae0ea2
 Description:  LuCI support for PassWall
 
 Package: luci-app-pon-status
@@ -909,13 +909,13 @@ Depends: libc, luci-app-clashoo
 Source: feeds/base/custom_packages/openwrt-clashoo/luci-app-clashoo
 SourceName: luci-app-clashoo
 Section: luci
-SourceDateEpoch: 1797827366
+SourceDateEpoch: 1797874803
 Maintainer: kenzok8
 Architecture: all
 Installed-Size: 30720
 Filename: luci-i18n-clashoo-zh-cn_1.33.2-r1_all.ipk
-Size: 10874
-SHA256sum: 1f5749173cd6db8999eb94eff134150a0e6943fe1b23f9281383f33ccd7b08ee
+Size: 10879
+SHA256sum: be9e1dab36e9c4d17ad4f21226f33c33001e6773f718fd301abe222ae5499c1a
 Description:  luci-app-clashoo - Simplified Chinese (zh-cn)
 
 Package: luci-i18n-cpufreq-zh-cn
@@ -1098,12 +1098,12 @@ Depends: libc, luci-app-passwall
 Source: feeds/base/custom_packages/luci-app-passwall
 SourceName: luci-app-passwall
 Section: luci
-SourceDateEpoch: 1797785892
+SourceDateEpoch: 1797874803
 Architecture: all
 Installed-Size: 51200
 Filename: luci-i18n-passwall-zh-cn_26.12.13_all.ipk
-Size: 18036
-SHA256sum: a0d679d1403ff46c407184ca6ca813b006403957c2438dfc36991edf138711fb
+Size: 18043
+SHA256sum: 2f62617c739cf2fddb897c629bd228696549c755ad8ee9585a985d1430defa6c
 Description:  Translation for luci-app-passwall - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-passwall2-zh-cn
@@ -1112,12 +1112,12 @@ Depends: libc, luci-app-passwall2
 Source: feeds/base/custom_packages/luci-app-passwall2
 SourceName: luci-app-passwall2
 Section: luci
-SourceDateEpoch: 1797785892
+SourceDateEpoch: 1797874803
 Architecture: all
 Installed-Size: 61440
 Filename: luci-i18n-passwall2-zh-cn_26.12.1_all.ipk
-Size: 21975
-SHA256sum: d1a326b6d9e4bf841ec890cc3c6e54853dbd92c719892979360dd371ed5e53ae
+Size: 21977
+SHA256sum: 80c69474067bc6308420c68d8fbed9f171f721b8c82cb517fdc61eb258f7cdc7
 Description:  Translation for luci-app-passwall2 - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-quickfile-zh-cn
@@ -1241,14 +1241,14 @@ Source: feeds/base/custom_packages/luci-theme-argon
 SourceName: luci-theme-argon
 License: Apache-2.0 MIT
 Section: luci
-SourceDateEpoch: 1797433715
+SourceDateEpoch: 1797874803
 URL: https://github.com/openwrt/luci
 Maintainer: OpenWrt LuCI community
 Architecture: all
 Installed-Size: 778240
 Filename: luci-theme-argon_3.2.2-r20261214_all.ipk
-Size: 302606
-SHA256sum: 4e9d476a085732336cb42772bc3aa375f182c0c3bd10a0e2c9aa0098fcee4573
+Size: 303042
+SHA256sum: 05979de492de59a838450287928af2b1cea75fa05b59a87edc76acfb93699a2d
 Description:  Argon Theme
 
 Package: luci-theme-aurora
@@ -1371,18 +1371,18 @@ SHA256sum: a11098b89ba84edc7ba2f52e087a0f9a4f3565c72bf6a8b17eb092aca6003cbd
 Description:  Kucat Theme by sirpdboy
 
 Package: luci-theme-maofan
-Version: 1.3.1-r1
+Version: 1.3.2-r1
 Depends: libc, luci-base
 Source: feeds/base/custom_packages/packages/luci-theme-maofan
 SourceName: luci-theme-maofan
 License: Apache-2.0
 Section: luci
-SourceDateEpoch: 1797708936
+SourceDateEpoch: 1797874803
 Architecture: aarch64_cortex-a53
 Installed-Size: 174080
-Filename: luci-theme-maofan_1.3.1-r1_aarch64_cortex-a53.ipk
-Size: 37656
-SHA256sum: 5fee39f17bb4c788e932ec46105dc7dd5e5bbcaeb432b16fcb75e9e69b3a06eb
+Filename: luci-theme-maofan_1.3.2-r1_aarch64_cortex-a53.ipk
+Size: 37899
+SHA256sum: bd292f8bd1dbf220556e360ad517094377cdeabf8be42c6083ba47a259867c85
 Description:  Maofan theme
 
 Package: luci-theme-material3
@@ -1456,18 +1456,18 @@ Description:  Lucky provides IPv4/IPv6 port forwarding, DDNS, Wake-on-LAN,
  reverse proxy, ACME automation and related network services.
 
 Package: maofan-data
-Version: 1.3.1-r1
+Version: 1.3.2-r1
 Depends: libc, ucode, ucode-mod-fs, ucode-mod-ubus, ucode-mod-uci, rpcd
 Source: feeds/base/custom_packages/packages/maofan-data
 SourceName: maofan-data
 License: Apache-2.0
 Section: luci
-SourceDateEpoch: 1797708936
+SourceDateEpoch: 1797874803
 Architecture: aarch64_cortex-a53
-Installed-Size: 245760
-Filename: maofan-data_1.3.1-r1_aarch64_cortex-a53.ipk
-Size: 66627
-SHA256sum: 956976e3ba83efca08790e5b4f7ebf537709662341c7c5846d0766b833465379
+Installed-Size: 276480
+Filename: maofan-data_1.3.2-r1_aarch64_cortex-a53.ipk
+Size: 74372
+SHA256sum: afdad5a3dbd9092b407221e15e7ca8ac572b06f99cfd076f2713d15602b386b5
 Description:  MaoFan OpenWrt telemetry collector & backend
 
 Package: maofan-stun
@@ -1477,13 +1477,13 @@ Source: feeds/base/custom_packages/packages/maofan-stun
 SourceName: maofan-stun
 License: Apache-2.0
 Section: net
-SourceDateEpoch: 1797708936
+SourceDateEpoch: 1797874803
 URL: https://github.com/huladabang/luci-theme-maofan
 Architecture: aarch64_cortex-a53
 Installed-Size: 71680
 Filename: maofan-stun_1.3.1-r1_aarch64_cortex-a53.ipk
-Size: 9027
-SHA256sum: ef0626d8beb5ac04dbf06f3e5aac7b1553241a054daa32f62efa7ea80cb6ed2b
+Size: 9026
+SHA256sum: 69090c55baee0b608ec095b4a37355ccbf725b57c4706bb59422f081a7596dca
 Description:  Lightweight standalone C RFC 5780 dual-socket STUN NAT classifier
  used by MaoFan OpenWrt dashboard (luci-app-maofan / maofan-data).
 
@@ -1495,14 +1495,14 @@ SourceName: microsocks
 License: MIT
 LicenseFiles: COPYING
 Section: net
-SourceDateEpoch: 1797785892
+SourceDateEpoch: 1797874803
 URL: https://github.com/rofl0r/microsocks
 Maintainer: lean
 Architecture: aarch64_cortex-a53
 Installed-Size: 71680
 Filename: microsocks_1.0.5-r2_aarch64_cortex-a53.ipk
-Size: 7197
-SHA256sum: 04aabbd9815bf9f1e903f33335185e722adda03d9232a1c86ecd266c771adb62
+Size: 7217
+SHA256sum: dddb6499264a62c5dd0d0e6fcb8a94627847408bb8deaa59ed03a19ddf473ae0
 Description:  A SOCKS5 service that you can run on your remote boxes to tunnel connections
  through them, if for some reason SSH doesn't cut it for you.
  This version supports forwarding rules.
@@ -1991,14 +1991,14 @@ SourceName: shadow-tls
 License: MIT
 LicenseFiles: LICENSE
 Section: net
-SourceDateEpoch: 1781510289
+SourceDateEpoch: 1797874803
 URL: https://github.com/ihciah/shadow-tls
 Maintainer: Tianling Shen <cnsztl@immortalwrt.org>
 Architecture: aarch64_cortex-a53
 Installed-Size: 3092480
 Filename: shadow-tls_0.2.25-r1_aarch64_cortex-a53.ipk
-Size: 1535592
-SHA256sum: b34c1712aa7138bf52d924fc29606a8d0c8c2af7d85ffe3cc366c23b89fd498c
+Size: 1528033
+SHA256sum: dfdce0424b3ffb624bb8b842cb7c0101bf493ce8993b875177a0bf62dbe82630
 Description:  A proxy to expose real tls handshake to the firewall.
  
  It works like trojan but it does not require signing certificate.
@@ -2013,14 +2013,14 @@ SourceName: shadowsocks-rust
 License: MIT
 LicenseFiles: LICENSE
 Section: net
-SourceDateEpoch: 1787817814
+SourceDateEpoch: 1797874803
 URL: https://github.com/shadowsocks/shadowsocks-rust
 Maintainer: Tianling Shen <cnsztl@immortalwrt.org>
 Architecture: aarch64_cortex-a53
-Installed-Size: 8079360
+Installed-Size: 8017920
 Filename: shadowsocks-rust-sslocal_1.25.0-r1_aarch64_cortex-a53.ipk
-Size: 3885572
-SHA256sum: e15efb9b87cf17941e3f230a3864d6fe3c62568b202959bbb35f08f5885ed0c9
+Size: 3858981
+SHA256sum: da8206254572d10194d78e90a9e8546673b9b885d0016d4cbcba52b40d69cf13
 Description:  shadowsocks-rust sslocal
 
 Package: shadowsocks-rust-ssserver
@@ -2031,14 +2031,14 @@ SourceName: shadowsocks-rust
 License: MIT
 LicenseFiles: LICENSE
 Section: net
-SourceDateEpoch: 1787817814
+SourceDateEpoch: 1797874803
 URL: https://github.com/shadowsocks/shadowsocks-rust
 Maintainer: Tianling Shen <cnsztl@immortalwrt.org>
 Architecture: aarch64_cortex-a53
 Installed-Size: 6379520
 Filename: shadowsocks-rust-ssserver_1.25.0-r1_aarch64_cortex-a53.ipk
-Size: 3074905
-SHA256sum: 5ce435fc24544196ae7c67b01cde430682097b2205fd2d7fc212c52e27975983
+Size: 3060178
+SHA256sum: ba7673bef36362c9cfa2c17d8215d4aa9a7c8ca286b7b457534c00526f5b6dfa
 Description:  shadowsocks-rust ssserver
 
 Package: shadowsocksr-libev-ssr-local
@@ -2195,13 +2195,13 @@ SourceName: tcping
 License: GPL-2.0-only
 LicenseFiles: license.txt
 Section: net
-SourceDateEpoch: 1797785892
+SourceDateEpoch: 1797874803
 URL: https://github.com/jlyo/tcping
 Architecture: aarch64_cortex-a53
 Installed-Size: 71680
 Filename: tcping_0.3-r1_aarch64_cortex-a53.ipk
-Size: 4320
-SHA256sum: 13946f938863491a643e0b1b4c12b236e73b9befe1c19733f86d3913b6c293d3
+Size: 4327
+SHA256sum: 465d57c94a6426cf2ec18c5097149a0cd6e98797ddfd20f1122eed15bf80d6e0
 Description:  tcping measures the latency of a tcp-connection
 
 Package: ua2f
@@ -2247,14 +2247,14 @@ SourceName: v2ray-geodata
 License: CC-BY-SA-4.0
 LicenseFiles: LICENSE
 Section: net
-SourceDateEpoch: 1797827366
+SourceDateEpoch: 1797874803
 URL: https://www.v2fly.org
 Maintainer: Tianling Shen <cnsztl@immortalwrt.org>
 Architecture: all
 Installed-Size: 16435200
 Filename: v2ray-geoip_202612100020.1_all.ipk
-Size: 3427926
-SHA256sum: bf35d973e05907f5a0d51882a8ddf4eb209eb5861fe692f1982638707543c636
+Size: 3427917
+SHA256sum: d12ae9811b20afaf7282d4aa1e172f0f82f72af3630a02fef60cacfe79d35a7d
 Description:  GeoIP List for V2Ray
 
 Package: v2ray-geosite
@@ -2265,14 +2265,14 @@ SourceName: v2ray-geodata
 License: MIT
 LicenseFiles: LICENSE
 Section: net
-SourceDateEpoch: 1797827366
+SourceDateEpoch: 1797874803
 URL: https://www.v2fly.org
 Maintainer: Tianling Shen <cnsztl@immortalwrt.org>
 Architecture: all
 Installed-Size: 11735040
 Filename: v2ray-geosite_202612102204.1_all.ipk
-Size: 3854144
-SHA256sum: e16376e0eeb40a589a9dd8a56823eae155c226113264499b4bc86e6c3c3f7b8d
+Size: 3854136
+SHA256sum: 88666dd7dc73088250f8cab860ebde538cce74304686b3066394eaa9c62b04d7
 Description:  Geosite List for V2Ray
 
 Package: v2ray-plugin
@@ -2299,12 +2299,12 @@ Depends: libc
 Source: feeds/base/custom_packages/vmlinux-btf
 SourceName: vmlinux-btf
 Section: kernel
-SourceDateEpoch: 1797827366
+SourceDateEpoch: 1797874803
 Architecture: aarch64_cortex-a53
 Installed-Size: 962560
 Filename: vmlinux-btf_6.6.119-r10_aarch64_cortex-a53.ipk
-Size: 332412
-SHA256sum: 901f6450a458d54a3d0347cd5c1b2a32ef8e8fa0017e5474af4424387dce4e77
+Size: 332420
+SHA256sum: d32296a9be4a9d61682da4e08eac5960b96f2f045e687fbf1859078d9a3c31f2
 Description:  Generates detached kernel BTF from target kernel headers and config,
  enabling CO-RE eBPF programs on OpenWrt without rebuilding the kernel.
 

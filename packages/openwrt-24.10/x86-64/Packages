@@ -41,16 +41,16 @@ SHA256sum: c9abc0ee9a7a6ef9899843ca18df1cedbce5327ec17c95428323ee15059184b1
 Description:  ChinaDNS next generation, refactoring with epoll and ipset.
 
 Package: clashoo
-Version: 2026.12.20.1.19.35-r3
+Version: 2026.12.22.1.19.35-r3
 Depends: libc, ca-bundle, curl, yq, firewall4, ucode, ucode-mod-fs, ucode-mod-uci, ip-full, coreutils-nohup, coreutils-timeout, kmod-inet-diag, kmod-nft-socket, kmod-nft-tproxy, kmod-tun, kmod-dummy, unzip
 Provides: mihomo, clash-meta
 License: GPL3.0+
 Section: net
 Architecture: x86_64
 Installed-Size: 63180800
-Filename: clashoo_2026.12.20.1.19.35-r3_x86_64.ipk
-Size: 23524971
-SHA256sum: 5dd73fe55c2a8df79ace004de96ded78576ea9be93ac7c6851f7e6a8fa70fc10
+Filename: clashoo_2026.12.22.1.19.35-r3_x86_64.ipk
+Size: 23525322
+SHA256sum: 829aef8cbe630391d8819dc1a9adca745399231b3e37677a18e29e1037c63ec8
 Description:  Mihomo proxy core with runtime environment for Clashoo.
 
 Package: dae
@@ -270,14 +270,14 @@ SHA256sum: 362e0ce581602d75228a585856bbcde28a25d2e1d6dc25d3547d4ff5a4ab15c9
 Description:  LuCI configuration UI for the Aurora theme
 
 Package: luci-app-clashoo
-Version: 1.33.2-r1
+Version: 1.33.4-r1
 Depends: libc, luci-base, clashoo
 Section: luci
 Architecture: all
 Installed-Size: 962560
-Filename: luci-app-clashoo_1.33.2-r1_all.ipk
-Size: 401834
-SHA256sum: bdec2ac959e4325ab13e3dc23e83be7c2950f866e0aa534970518d414976a09b
+Filename: luci-app-clashoo_1.33.4-r1_all.ipk
+Size: 402140
+SHA256sum: b209ceb91f60fab776f87a541623576acd2db4b21a39666f63306d4e4e3aaf0c
 Description:  LuCI web interface for Clashoo
 
 Package: luci-app-dae
@@ -684,14 +684,14 @@ SHA256sum: ad0b439c069de9811cd16d8ed08f9c92681ef15b4454da2df4ec7f64961d26e7
 Description:  Translation for luci-app-aurora-config - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-clashoo-zh-cn
-Version: 1.33.2-r1
+Version: 1.33.4-r1
 Depends: libc, luci-app-clashoo
 Section: luci
 Architecture: all
 Installed-Size: 30720
-Filename: luci-i18n-clashoo-zh-cn_1.33.2-r1_all.ipk
-Size: 10879
-SHA256sum: be9e1dab36e9c4d17ad4f21226f33c33001e6773f718fd301abe222ae5499c1a
+Filename: luci-i18n-clashoo-zh-cn_1.33.4-r1_all.ipk
+Size: 10880
+SHA256sum: a590ca5081a41f742ed58ae4671b825b0fd437e421006b1af87eebdf5e3c3c6d
 Description:  luci-app-clashoo - Simplified Chinese (zh-cn)
 
 Package: luci-i18n-dae-zh-cn
@@ -1697,29 +1697,29 @@ SHA256sum: e7a2eb0e336b5be8af167dc43d13ca668fa59103de55d326aa3f660094a31c67
 Description:  V2ray geo/ip data unpack tools
 
 Package: v2ray-geoip
-Version: 202612100020.1
+Version: 202612170015.1
 Depends: libc
 License: CC-BY-SA-4.0
 Section: net
 URL: https://www.v2fly.org
 Architecture: all
-Installed-Size: 16435200
-Filename: v2ray-geoip_202612100020.1_all.ipk
-Size: 3427606
-SHA256sum: f78c7a79aad9fe0f37b012ef007553902d067d3902de2cf5bdd408af81abb448
+Installed-Size: 16701440
+Filename: v2ray-geoip_202612170015.1_all.ipk
+Size: 3469238
+SHA256sum: c2581aaf4d6028d8c425ecf24557da0c4be530047c723593fc90fbdbaad09fad
 Description:  GeoIP List for V2Ray
 
 Package: v2ray-geosite
-Version: 202612102204.1
+Version: 202612212203.1
 Depends: libc
 License: MIT
 Section: net
 URL: https://www.v2fly.org
 Architecture: all
-Installed-Size: 11735040
-Filename: v2ray-geosite_202612102204.1_all.ipk
-Size: 3854124
-SHA256sum: 9c726243c7685402b27be99d375fdba6fab4f7d493a02125f9e78cdbece14fdc
+Installed-Size: 11888640
+Filename: v2ray-geosite_202612212203.1_all.ipk
+Size: 3866478
+SHA256sum: c4c988bafdf515a512dc41e896af9032f2838ff4691a9577f832d946a5141948
 Description:  Geosite List for V2Ray
 
 Package: v2ray-plugin

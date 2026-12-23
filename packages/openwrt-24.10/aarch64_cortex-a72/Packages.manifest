@@ -149,14 +149,14 @@ SourceName: dns2tcp
 License: AGPL-3.0-only
 LicenseFiles: LICENSE
 Section: net
-SourceDateEpoch: 1797163596
+SourceDateEpoch: 1798051565
 URL: https://github.com/zfl9/dns2tcp
 Maintainer: Tianling Shen <cnsztl@immortalwrt.org>
 Architecture: aarch64_cortex-a72
 Installed-Size: 71680
 Filename: dns2tcp_1.1.2-r1_aarch64_cortex-a72.ipk
-Size: 11405
-SHA256sum: e32f09da4514d11ddcab1e37ed5e128639adb3d0037e37889ae0dc67a0726dfb
+Size: 11412
+SHA256sum: 1577ea9f74812de533dd6330a5f2218605dd99a1f49f630e884cc14c68196a89
 Description:  utility to convert dns query from udp to tcp
 
 Package: flock
@@ -240,13 +240,13 @@ Source: feeds/base/custom_packages/ipt2socks
 SourceName: ipt2socks
 License: AGPL-3.0
 Section: net
-SourceDateEpoch: 1797163596
+SourceDateEpoch: 1798051565
 URL: https://github.com/zfl9/ipt2socks
 Architecture: aarch64_cortex-a72
 Installed-Size: 143360
 Filename: ipt2socks_1.1.4-r3_aarch64_cortex-a72.ipk
-Size: 26144
-SHA256sum: 0aa42bfe3567e40894d47feb75d7083a38d093dbe8ce5a1e6434677e49e8ba4b
+Size: 26142
+SHA256sum: 197bd957bf5c470fa24f5e69a4fb6c1d02105eca2db4f006909b68ca02b03a49
 Description:  Utility for converting iptables (redirect/tproxy) to socks5.
 
 Package: lanspeedd-bpf
@@ -288,14 +288,14 @@ Source: feeds/base/custom_packages/lua-neturl
 SourceName: neturl
 License: MIT
 Section: lang
-SourceDateEpoch: 1797163596
+SourceDateEpoch: 1798051565
 URL: https://github.com/golgote/neturl
 Maintainer: Tianling Shen <cnsztl@immortalwrt.org>
 Architecture: all
 Installed-Size: 20480
 Filename: lua-neturl_1.2.1-r1_all.ipk
-Size: 5335
-SHA256sum: 9bc0ba2fd5da82102c38af4bbb556763dac3bc66e2f316dc82049fa534742647
+Size: 5341
+SHA256sum: 4a36dde18dec453e1c3181ea5dc76f8f2df556d7dc1c2f37770c6687fac8656c
 Description:  This small Lua library provides a few functions to parse URL with
  querystring and build new URL easily.
 
@@ -678,14 +678,14 @@ Depends: libc, libuci-lua, lua, luci-compat, dns2tcp, dnsmasq-full, ip-full, lua
 Source: feeds/base/custom_packages/luci-app-ssr-plus
 SourceName: luci-app-ssr-plus
 Section: luci
-SourceDateEpoch: 1797163596
+SourceDateEpoch: 1798051565
 URL: https://github.com/openwrt/luci
 Maintainer: OpenWrt LuCI community
 Architecture: all
 Installed-Size: 2590720
 Filename: luci-app-ssr-plus_198-r7_all.ipk
-Size: 528532
-SHA256sum: 06a12c0c8c36f63723ecb5daa06d9c5f8c78d41b9a217878ae7c6a9dad96e308
+Size: 528636
+SHA256sum: 257c558667227dc063143d9a5862768cca6bd967e25ce7fbccbe9a1dc2d50354
 Description:  LuCI support for SSR-Plus (Multi-protocol Proxy)
 
 Package: luci-app-taskmanager
@@ -1168,17 +1168,17 @@ SHA256sum: a38bb7c3f995e4b8a39e51b201e11ea0918479550731c7197da229aa78ec4f0d
 Description:  Translation for luci-app-smartdns - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-ssr-plus-zh-cn
-Version: 26.347.43596~34427cd
+Version: 26.357.67565~281a08c
 Depends: libc, luci-app-ssr-plus
 Source: feeds/base/custom_packages/luci-app-ssr-plus
 SourceName: luci-app-ssr-plus
 Section: luci
-SourceDateEpoch: 1797163596
+SourceDateEpoch: 1798051565
 Architecture: all
 Installed-Size: 40960
-Filename: luci-i18n-ssr-plus-zh-cn_26.347.43596~34427cd_all.ipk
-Size: 15425
-SHA256sum: 78800034f4fe2e4706007a0b8f443fde9844a300384542f5ba69434c1818ddf7
+Filename: luci-i18n-ssr-plus-zh-cn_26.357.67565~281a08c_all.ipk
+Size: 15432
+SHA256sum: b1a3784f3ef97ed1ec4708d7d341bd4d6e3284809032477e93ad55360db0bb3e
 Description:  Translation for luci-app-ssr-plus - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-ua2f-zh-cn
@@ -1510,14 +1510,14 @@ SourceName: microsocks
 License: MIT
 LicenseFiles: COPYING
 Section: net
-SourceDateEpoch: 1798024500
+SourceDateEpoch: 1798051565
 URL: https://github.com/rofl0r/microsocks
 Maintainer: lean
 Architecture: aarch64_cortex-a72
 Installed-Size: 71680
 Filename: microsocks_1.0.5-r2_aarch64_cortex-a72.ipk
-Size: 7205
-SHA256sum: 67b4507b75781db9233d04fe1b3afaaec87477a68d4cc4f8cb5e58b08683965b
+Size: 7204
+SHA256sum: 6a14fffaaa3e3b1ae07d986a1e9af8d0f967d9b8fe5e9ce1d83a186a9ea4ad91
 Description:  A SOCKS5 service that you can run on your remote boxes to tunnel connections
  through them, if for some reason SSH doesn't cut it for you.
  This version supports forwarding rules.
@@ -2145,7 +2145,7 @@ SHA256sum: eb2aa793767a106990c890121a0d45ea2add569e49f983786f95258048c1c6a0
 Description:  Simple-obfs is a simple obfusacting tool, designed as plugin server of shadowsocks.
 
 Package: sing-box
-Version: 1.14.10-r1
+Version: 1.14.11-r1
 Depends: libc, ca-bundle, kmod-inet-diag, kmod-netlink-diag, kmod-tun
 Source: feeds/base/custom_packages/sing-box
 SourceName: sing-box
@@ -2153,14 +2153,14 @@ License: GPL-3.0-or-later
 LicenseFiles: LICENSE
 Section: net
 Require-User: sing-box=5566:sing-box=5566
-SourceDateEpoch: 1797625613
+SourceDateEpoch: 1798051565
 URL: https://sing-box.sagernet.org/
 Maintainer: Tianling Shen <cnsztl@immortalwrt.org>
 Architecture: aarch64_cortex-a72
-Installed-Size: 58142720
-Filename: sing-box_1.14.10-r1_aarch64_cortex-a72.ipk
-Size: 20070633
-SHA256sum: 91625429817165471b5345decee92fee09fa5fddc4dcef282e4b985ccfe7197a
+Installed-Size: 58081280
+Filename: sing-box_1.14.11-r1_aarch64_cortex-a72.ipk
+Size: 20053300
+SHA256sum: 4e55416d755c777080efc98a4154b2b76bed1e4809424e3263834f32e86ef2bd
 Description:  Sing-box is a universal proxy platform which supports hysteria, SOCKS, Shadowsocks,
  ShadowTLS, Tor, trojan, VLess, VMess, WireGuard and so on.
 

@@ -135,14 +135,14 @@ SourceName: dns2tcp
 License: AGPL-3.0-only
 LicenseFiles: LICENSE
 Section: net
-SourceDateEpoch: 1797163596
+SourceDateEpoch: 1798051565
 URL: https://github.com/zfl9/dns2tcp
 Maintainer: Tianling Shen <cnsztl@immortalwrt.org>
 Architecture: x86_64
 Installed-Size: 40960
 Filename: dns2tcp_1.1.2-r1_x86_64.ipk
-Size: 11099
-SHA256sum: 04c4e9e7c8f8994261698b046b927408cc81a57d8a42fed94ac14e99cdb5476e
+Size: 11093
+SHA256sum: 0b4f623f43865f176d2097343ed8e225b1c2a11d0db8110546717cff198f4bc8
 Description:  utility to convert dns query from udp to tcp
 
 Package: flock
@@ -226,13 +226,13 @@ Source: feeds/base/custom_packages/ipt2socks
 SourceName: ipt2socks
 License: AGPL-3.0
 Section: net
-SourceDateEpoch: 1797163596
+SourceDateEpoch: 1798051565
 URL: https://github.com/zfl9/ipt2socks
 Architecture: x86_64
 Installed-Size: 81920
 Filename: ipt2socks_1.1.4-r3_x86_64.ipk
-Size: 27258
-SHA256sum: 31e58dc25b3c30838c791604a05b11e33bfeabc2ebfc20ff8d21a9988c7837d8
+Size: 27260
+SHA256sum: 5addf32dcdd1eea85b98e33e545160b0c954f42bc7cf30f648ca55ca45e48203
 Description:  Utility for converting iptables (redirect/tproxy) to socks5.
 
 Package: lanspeedd-bpf
@@ -274,14 +274,14 @@ Source: feeds/base/custom_packages/lua-neturl
 SourceName: neturl
 License: MIT
 Section: lang
-SourceDateEpoch: 1797163596
+SourceDateEpoch: 1798051565
 URL: https://github.com/golgote/neturl
 Maintainer: Tianling Shen <cnsztl@immortalwrt.org>
 Architecture: all
 Installed-Size: 20480
 Filename: lua-neturl_1.2.1-r1_all.ipk
-Size: 5335
-SHA256sum: 9bc0ba2fd5da82102c38af4bbb556763dac3bc66e2f316dc82049fa534742647
+Size: 5341
+SHA256sum: 4a36dde18dec453e1c3181ea5dc76f8f2df556d7dc1c2f37770c6687fac8656c
 Description:  This small Lua library provides a few functions to parse URL with
  querystring and build new URL easily.
 
@@ -648,14 +648,14 @@ Depends: libc, libuci-lua, lua, luci-compat, dns2tcp, dnsmasq-full, ip-full, lua
 Source: feeds/base/custom_packages/luci-app-ssr-plus
 SourceName: luci-app-ssr-plus
 Section: luci
-SourceDateEpoch: 1797163596
+SourceDateEpoch: 1798051565
 URL: https://github.com/openwrt/luci
 Maintainer: OpenWrt LuCI community
 Architecture: all
 Installed-Size: 2590720
 Filename: luci-app-ssr-plus_198-r7_all.ipk
-Size: 528551
-SHA256sum: fcc77e2988a4c37e9f5eda42d7c830b828a85761098bd1bdfc7ef3289395e910
+Size: 528657
+SHA256sum: 8f904d234b5f19fff87c0bad35417efd9c2277bf398372ac114e60c09450bf13
 Description:  LuCI support for SSR-Plus (Multi-protocol Proxy)
 
 Package: luci-app-taskmanager
@@ -1124,17 +1124,17 @@ SHA256sum: a38bb7c3f995e4b8a39e51b201e11ea0918479550731c7197da229aa78ec4f0d
 Description:  Translation for luci-app-smartdns - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-ssr-plus-zh-cn
-Version: 26.347.43596~34427cd
+Version: 26.357.67565~281a08c
 Depends: libc, luci-app-ssr-plus
 Source: feeds/base/custom_packages/luci-app-ssr-plus
 SourceName: luci-app-ssr-plus
 Section: luci
-SourceDateEpoch: 1797163596
+SourceDateEpoch: 1798051565
 Architecture: all
 Installed-Size: 40960
-Filename: luci-i18n-ssr-plus-zh-cn_26.347.43596~34427cd_all.ipk
-Size: 15425
-SHA256sum: 78800034f4fe2e4706007a0b8f443fde9844a300384542f5ba69434c1818ddf7
+Filename: luci-i18n-ssr-plus-zh-cn_26.357.67565~281a08c_all.ipk
+Size: 15432
+SHA256sum: b1a3784f3ef97ed1ec4708d7d341bd4d6e3284809032477e93ad55360db0bb3e
 Description:  Translation for luci-app-ssr-plus - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-ua2f-zh-cn
@@ -1466,14 +1466,14 @@ SourceName: microsocks
 License: MIT
 LicenseFiles: COPYING
 Section: net
-SourceDateEpoch: 1798024500
+SourceDateEpoch: 1798051565
 URL: https://github.com/rofl0r/microsocks
 Maintainer: lean
 Architecture: x86_64
 Installed-Size: 30720
 Filename: microsocks_1.0.5-r2_x86_64.ipk
-Size: 6743
-SHA256sum: 7b1c621682d337f0c24d37919af205f29338fb37ae104e895e237cda5669ce45
+Size: 6744
+SHA256sum: 310a467973c853e9142fc7d969c09c28f66ddab1c89fd5f90a8422f878290110
 Description:  A SOCKS5 service that you can run on your remote boxes to tunnel connections
  through them, if for some reason SSH doesn't cut it for you.
  This version supports forwarding rules.
@@ -1508,14 +1508,14 @@ Source: feeds/base/custom_packages/mihomo-meta
 SourceName: mihomo-meta
 License: GPL3.0+
 Section: net
-SourceDateEpoch: 1797163596
+SourceDateEpoch: 1798051565
 URL: https://wiki.metacubex.one
 Maintainer: Joseph Mory <morytyann@gmail.com>
 Architecture: x86_64
 Installed-Size: 61890560
 Filename: mihomo-meta_1.19.35_x86_64.ipk
-Size: 22648290
-SHA256sum: 024b020d0ab1b39d1a82a7dafa066a3d1f8c622167b1172a8159489e7096894d
+Size: 22651997
+SHA256sum: 3ea5067c6cf47df1ab8fd852869758fbd1dc684705ee06d46f29a94b4f7b2c8d
 Description:  A rule based proxy in Go.
 
 Package: momo
@@ -2101,7 +2101,7 @@ SHA256sum: 2712fcefd1131c3bac9cab11778fe7321b1b059b7a11fc64bf8a18b9edc54391
 Description:  Simple-obfs is a simple obfusacting tool, designed as plugin server of shadowsocks.
 
 Package: sing-box
-Version: 1.14.10-r1
+Version: 1.14.11-r1
 Depends: libc, ca-bundle, kmod-inet-diag, kmod-netlink-diag, kmod-tun
 Source: feeds/base/custom_packages/sing-box
 SourceName: sing-box
@@ -2109,14 +2109,14 @@ License: GPL-3.0-or-later
 LicenseFiles: LICENSE
 Section: net
 Require-User: sing-box=5566:sing-box=5566
-SourceDateEpoch: 1797625613
+SourceDateEpoch: 1798051565
 URL: https://sing-box.sagernet.org/
 Maintainer: Tianling Shen <cnsztl@immortalwrt.org>
 Architecture: x86_64
-Installed-Size: 62371840
-Filename: sing-box_1.14.10-r1_x86_64.ipk
-Size: 22179965
-SHA256sum: 0e72e55fb743d0d92f257ea358fc3f2cf50ac297bd04dc53f064551f2a1201bd
+Installed-Size: 62259200
+Filename: sing-box_1.14.11-r1_x86_64.ipk
+Size: 22157139
+SHA256sum: 2aa8f5ed51f5619eb3e1c82b946f53ad18ca46471bac1cf5272ab3f83496ee7e
 Description:  Sing-box is a universal proxy platform which supports hysteria, SOCKS, Shadowsocks,
  ShadowTLS, Tor, trojan, VLess, VMess, WireGuard and so on.
 
@@ -2218,14 +2218,14 @@ SourceName: v2ray-geodata
 License: CC-BY-SA-4.0
 LicenseFiles: LICENSE
 Section: net
-SourceDateEpoch: 1798024500
+SourceDateEpoch: 1798051565
 URL: https://www.v2fly.org
 Maintainer: Tianling Shen <cnsztl@immortalwrt.org>
 Architecture: all
 Installed-Size: 16701440
 Filename: v2ray-geoip_202612170015.1_all.ipk
-Size: 3469552
-SHA256sum: 793b3d5376cd74865ddf308493567b749e6f14efcf2100bc61a2f890e7bc2481
+Size: 3470832
+SHA256sum: 244dd3bee86d7c0b503d29f3c80ad6fb42be671c3a7ffdb12b4e77c585cf02f3
 Description:  GeoIP List for V2Ray
 
 Package: v2ray-geosite
@@ -2236,14 +2236,14 @@ SourceName: v2ray-geodata
 License: MIT
 LicenseFiles: LICENSE
 Section: net
-SourceDateEpoch: 1798024500
+SourceDateEpoch: 1798051565
 URL: https://www.v2fly.org
 Maintainer: Tianling Shen <cnsztl@immortalwrt.org>
 Architecture: all
 Installed-Size: 11888640
 Filename: v2ray-geosite_202612212203.1_all.ipk
-Size: 3866469
-SHA256sum: 8a0e2c17662e35765e19307eba9ef17dc353c57903804ac51aabc66e343cf946
+Size: 3866502
+SHA256sum: ccea25846ac9d2eafffd187b42e2b62c501922bfa5826765bf92777d84ca4d04
 Description:  Geosite List for V2Ray
 
 Package: v2ray-plugin

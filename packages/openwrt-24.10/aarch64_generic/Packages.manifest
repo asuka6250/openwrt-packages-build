@@ -45,14 +45,14 @@ SourceName: chinadns-ng
 License: AGPL-3.0-only
 LicenseFiles: LICENSE
 Section: net
-SourceDateEpoch: 1798024500
+SourceDateEpoch: 1798089285
 URL: https://github.com/zfl9/chinadns-ng
 Maintainer: sbwml <admin@cooluc.com>
 Architecture: aarch64_generic
 Installed-Size: 593920
 Filename: chinadns-ng_2025.08.09-r1_aarch64_generic.ipk
-Size: 287105
-SHA256sum: 18a0e6283bc212ab6a19eab07ec83223764cd2d22fbce57e5c905f11d7583f52
+Size: 287074
+SHA256sum: 5255f6700db9d9804df907dac7f9e3764514831d93c07864dc4467102e6a5e20
 Description:  ChinaDNS next generation, refactoring with epoll and ipset.
 
 Package: clashoo
@@ -130,14 +130,14 @@ Source: feeds/base/custom_packages/dns2socks
 SourceName: dns2socks
 License: BSD-3-Clause
 Section: net
-SourceDateEpoch: 1798024500
+SourceDateEpoch: 1798089285
 URL: http://dns2socks.sourceforge.net/
 Maintainer: ghostmaker
 Architecture: aarch64_generic
 Installed-Size: 71680
 Filename: dns2socks_2.1-r3_aarch64_generic.ipk
-Size: 11839
-SHA256sum: cfd04f7f90a0bf1c84f4c6a24f8b09341e342063b142ccf85d60278444a257b2
+Size: 11830
+SHA256sum: faa886654e5d74648fdb5a7b730be0f2650a843e616aa619b6612e7b592dd4e7
 Description:  This is a command line utility to resolve DNS requests via
  a SOCKS tunnel like Tor or a HTTP proxy.
 
@@ -203,14 +203,14 @@ SourceName: geoview
 License: Apache-2.0
 LicenseFiles: LICENSE
 Section: net
-SourceDateEpoch: 1798024500
+SourceDateEpoch: 1798089285
 URL: https://github.com/snowie2000/geoview
 Maintainer: snowie2000
 Architecture: aarch64_generic
 Installed-Size: 7208960
 Filename: geoview_0.2.9-r1_aarch64_generic.ipk
-Size: 2755282
-SHA256sum: 7347c00ad3fdbb72fd47cec7b67d555a5eac9e1cb610be0cce3bef6cc666796e
+Size: 2755127
+SHA256sum: 210e86a39661a851f3758962a99461bc007bbdc336013dab36d61fef54949c03
 Description:  geoview is a handy tool to extract useful information from geo* files.
 
 Package: hysteria
@@ -595,14 +595,14 @@ Depends: libc, coreutils, coreutils-base64, coreutils-nohup, coreutils-timeout, 
 Source: feeds/base/custom_packages/luci-app-passwall2
 SourceName: luci-app-passwall2
 Section: luci
-SourceDateEpoch: 1798024500
+SourceDateEpoch: 1798089285
 URL: https://github.com/openwrt/luci
 Maintainer: OpenWrt LuCI community
 Architecture: all
-Installed-Size: 1525760
+Installed-Size: 1536000
 Filename: luci-app-passwall2_26.12.1-r1_all.ipk
-Size: 393649
-SHA256sum: 57d4c4339883fb6c2244e563337387a75b861ca9d265b488a20f24d11cf9ef44
+Size: 393832
+SHA256sum: ebd6fc15e340021999f31725d301990c5fae316998bac9b810f4576f36042959
 Description:  LuCI support for PassWall 2
 
 Package: luci-app-passwall
@@ -611,14 +611,14 @@ Depends: libc, coreutils, coreutils-base64, coreutils-nohup, coreutils-timeout, 
 Source: feeds/base/custom_packages/luci-app-passwall
 SourceName: luci-app-passwall
 Section: luci
-SourceDateEpoch: 1798024500
+SourceDateEpoch: 1798089285
 URL: https://github.com/openwrt/luci
 Maintainer: OpenWrt LuCI community
 Architecture: all
 Installed-Size: 3317760
 Filename: luci-app-passwall_26.12.13-r1_all.ipk
-Size: 891228
-SHA256sum: dfc3f60a73256c526421bedde07e3c9d791f702c7630b0a7645db99d93b781fc
+Size: 891337
+SHA256sum: 52aa790a5aa2c0a10aae261ad476e3f83603509cc3a365a79ecc6edd960e1cf0
 Description:  LuCI support for PassWall
 
 Package: luci-app-pon-status
@@ -1113,12 +1113,12 @@ Depends: libc, luci-app-passwall
 Source: feeds/base/custom_packages/luci-app-passwall
 SourceName: luci-app-passwall
 Section: luci
-SourceDateEpoch: 1798024500
+SourceDateEpoch: 1798089285
 Architecture: all
 Installed-Size: 51200
 Filename: luci-i18n-passwall-zh-cn_26.12.13_all.ipk
 Size: 18036
-SHA256sum: dbe04ef63f48dbf5ecabdc9804396d3148c529a1c848daf31139ef34c92085cb
+SHA256sum: a140e6c206d95ef8ed821a6a94921688b5dca247c15055c1e7373dae53534d29
 Description:  Translation for luci-app-passwall - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-passwall2-zh-cn
@@ -1127,12 +1127,12 @@ Depends: libc, luci-app-passwall2
 Source: feeds/base/custom_packages/luci-app-passwall2
 SourceName: luci-app-passwall2
 Section: luci
-SourceDateEpoch: 1798024500
+SourceDateEpoch: 1798089285
 Architecture: all
 Installed-Size: 61440
 Filename: luci-i18n-passwall2-zh-cn_26.12.1_all.ipk
-Size: 21977
-SHA256sum: f31681643ac07b17d302cda9ea4cdd5faa4cb3f59bd0abf31c45748e112d56b8
+Size: 21938
+SHA256sum: 42eadcc60a80f36f82656121f014683033468b4bac987ba2303d5e1ebafca3ea
 Description:  Translation for luci-app-passwall2 - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-quickfile-zh-cn
@@ -1510,14 +1510,14 @@ SourceName: microsocks
 License: MIT
 LicenseFiles: COPYING
 Section: net
-SourceDateEpoch: 1798051565
+SourceDateEpoch: 1798089285
 URL: https://github.com/rofl0r/microsocks
 Maintainer: lean
 Architecture: aarch64_generic
 Installed-Size: 71680
 Filename: microsocks_1.0.5-r2_aarch64_generic.ipk
-Size: 7204
-SHA256sum: be93d2fe35717371e6fd586781c84ed91370746abb003e6813e48556f8290cfa
+Size: 7201
+SHA256sum: c8f1c6b46d1586cc172cdc6926d21ede3f42879c65ac97cea1fa02b2d6465a34
 Description:  A SOCKS5 service that you can run on your remote boxes to tunnel connections
  through them, if for some reason SSH doesn't cut it for you.
  This version supports forwarding rules.
@@ -2210,13 +2210,13 @@ SourceName: tcping
 License: GPL-2.0-only
 LicenseFiles: license.txt
 Section: net
-SourceDateEpoch: 1798024500
+SourceDateEpoch: 1798089285
 URL: https://github.com/jlyo/tcping
 Architecture: aarch64_generic
 Installed-Size: 71680
 Filename: tcping_0.3-r1_aarch64_generic.ipk
-Size: 4322
-SHA256sum: 8e52f340ebc631fbafd23bed5d5adea7a047229a52350369f2a7c422135a624f
+Size: 4315
+SHA256sum: 98693b5d37838454a884a97ae9223860e81b337d13d967f17c1776e751d6366e
 Description:  tcping measures the latency of a tcp-connection
 
 Package: ua2f
@@ -2262,14 +2262,14 @@ SourceName: v2ray-geodata
 License: CC-BY-SA-4.0
 LicenseFiles: LICENSE
 Section: net
-SourceDateEpoch: 1798024500
+SourceDateEpoch: 1798089285
 URL: https://www.v2fly.org
 Maintainer: Tianling Shen <cnsztl@immortalwrt.org>
 Architecture: all
 Installed-Size: 16701440
 Filename: v2ray-geoip_202612170015.1_all.ipk
-Size: 3469552
-SHA256sum: 793b3d5376cd74865ddf308493567b749e6f14efcf2100bc61a2f890e7bc2481
+Size: 3470497
+SHA256sum: 235ac8aed595c2367490d8218b8e5614a2d106d516f2112aafc8f02114d8cb99
 Description:  GeoIP List for V2Ray
 
 Package: v2ray-geosite
@@ -2280,14 +2280,14 @@ SourceName: v2ray-geodata
 License: MIT
 LicenseFiles: LICENSE
 Section: net
-SourceDateEpoch: 1798024500
+SourceDateEpoch: 1798089285
 URL: https://www.v2fly.org
 Maintainer: Tianling Shen <cnsztl@immortalwrt.org>
 Architecture: all
 Installed-Size: 11888640
 Filename: v2ray-geosite_202612212203.1_all.ipk
-Size: 3866469
-SHA256sum: 8a0e2c17662e35765e19307eba9ef17dc353c57903804ac51aabc66e343cf946
+Size: 3866449
+SHA256sum: 9a28f73a7b70ac12c27a295917c0eed3f896758917824caa9c5569e76f2eb18c
 Description:  Geosite List for V2Ray
 
 Package: v2ray-plugin

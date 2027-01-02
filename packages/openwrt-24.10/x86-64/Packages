@@ -74,8 +74,8 @@ Section: net
 Architecture: x86_64
 Installed-Size: 69365760
 Filename: clashoo_2027.01.01.1.19.36-r2_x86_64.ipk
-Size: 25912106
-SHA256sum: e227abc7c6eaf6eb73d34792944d7583fc30a49ed988a073577630d4fb29a521
+Size: 25912112
+SHA256sum: 7a95c29e1b969bbcece55e91dca758df6e4b4135799fa2d797dbef829c5498bf
 Description:  Mihomo proxy core with runtime environment for Clashoo.
 
 Package: dae
@@ -301,8 +301,8 @@ Section: luci
 Architecture: all
 Installed-Size: 972800
 Filename: luci-app-clashoo_1.34.0-r1_all.ipk
-Size: 403120
-SHA256sum: 7d2824eb3badd976487addc26939f4c794dd6e88a8c07fd9e601d214171eb516
+Size: 403115
+SHA256sum: 51e0a679427c372164121cd61aef14629e7509d98be36ebc1f87ae76c2fc07f3
 Description:  LuCI web interface for Clashoo
 
 Package: luci-app-dae
@@ -715,8 +715,8 @@ Section: luci
 Architecture: all
 Installed-Size: 30720
 Filename: luci-i18n-clashoo-zh-cn_1.34.0-r1_all.ipk
-Size: 10896
-SHA256sum: 991c3df71ad155e5b3c616bfdc88c23dfeebe69c349fb50797888427caee5457
+Size: 10905
+SHA256sum: 65e905132ed0ba153a2c78172596461fff7dc2ec6b66f9758bf0988372c17c7d
 Description:  luci-app-clashoo - Simplified Chinese (zh-cn)
 
 Package: luci-i18n-dae-zh-cn
@@ -1063,8 +1063,8 @@ URL: https://github.com/openwrt/luci
 Architecture: all
 Installed-Size: 952320
 Filename: luci-theme-kucat_3.4.5-r20270101_all.ipk
-Size: 599262
-SHA256sum: 3f022bbecdfbcd900bf26e0ecbca3862b86f9c6876f71d9cbcc86e726eabe075
+Size: 599247
+SHA256sum: 5bd6292b1d350a3d9c8c708bf4b53bdd672cb83fd785ba509643d773828502af
 Description:  Kucat Theme by sirpdboy
 
 Package: luci-theme-maofan
